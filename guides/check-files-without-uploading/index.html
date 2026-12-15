@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How browser tools process files without a server | TOOL KRAFT</title>
+  <meta name="description" content="How Web Crypto, Canvas, and Web Audio handle hashes, files, and media directly on your machine." />
+  <meta name="theme-color" content="#FFE135" />
+  <link rel="canonical" href="https://toolkraft.app/guides/check-files-without-uploading/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Tool Kraft" />
+  <meta property="og:title" content="How browser tools process files without a server | TOOL KRAFT" />
+  <meta property="og:description" content="How Web Crypto, Canvas, and Web Audio handle hashes, files, and media directly on your machine." />
+  <meta property="og:url" content="https://toolkraft.app/guides/check-files-without-uploading/" />
+  <meta property="og:image" content="https://toolkraft.app/og-image.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How browser tools process files without a server", "description": "How Web Crypto, Canvas, and Web Audio handle hashes, files, and media directly on your machine.", "url": "https://toolkraft.app/guides/check-files-without-uploading/", "publisher": {"@type": "Organization", "name": "Tool Kraft"}}</script>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <link rel="stylesheet" href="../../styles.css?v=12" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="../../" class="brand" aria-label="Tool Kraft Home">
+        <span class="brand-title">TOOL KRAFT</span>
+        <span class="brand-sub">[ 100% CLIENT-SIDE ]</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../" class="nav-link">ALL TOOLS</a>
+        <a href="../../pdf/" class="nav-link">PDF</a>
+        <a href="../../image/" class="nav-link">IMAGES</a>
+        <a href="../../developer/" class="nav-link">DEV UTILS</a>
+        <a href="../../utilities/" class="nav-link">UTILITIES</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">MENU</button>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">DARK</button>
+        <div class="badge-starburst" aria-label="No signup required">
+          <svg viewBox="0 0 120 120" class="star-svg" aria-hidden="true">
+            <polygon points="60,2 72,18 92,10 92,30 112,34 102,52 118,64 100,76 106,96 86,94 82,114 64,102 48,118 42,98 22,104 26,84 6,80 18,62 2,50 20,38 14,18 34,20 40,2" fill="#FF6B6B" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+          <span class="star-text">NO SIGNUP<br />REQUIRED!</span>
+        </div>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav hidden" aria-label="Mobile navigation">
+      <a href="../../" class="nav-link">ALL TOOLS</a>
+      <a href="../../pdf/" class="nav-link">PDF</a>
+      <a href="../../image/" class="nav-link">IMAGES</a>
+      <a href="../../developer/" class="nav-link">DEV UTILS</a>
+      <a href="../../utilities/" class="nav-link">UTILITIES</a>
+    </nav>
+  </header>
+  <main class="main-wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">Home</a> / <a href="../">Guides</a> / <span>How browser tools process files without a server</span>
+    </nav>
+    <article class="guide-article">
+      <h1 class="hero-title" style="text-align:left;margin-bottom:10px;">How browser tools process files without a server</h1>
+      <p class="hero-sub" style="text-align:left;">How Web Crypto, Canvas, and Web Audio handle hashes, files, and media directly on your machine.</p>
+      <p>When you drop a file onto a Tool Kraft page, the browser hands JavaScript a local File handle. Reading that handle stays inside your computer&#x27;s RAM, much like opening a file in a desktop text editor.</p>
+      <p>Cryptographic tools such as Hash Generator and File SHA-256 Verifier pass those local bytes to the browser&#x27;s built-in Web Crypto API (crypto.subtle.digest). Image editors draw pixels onto a local Canvas element, and audio tools decode waveforms through Web Audio.</p>
+      <p>You can verify this yourself in your browser&#x27;s Developer Tools Network tab: once the page scripts finish loading, running a hash, formatting JSON, or compressing a photo triggers zero outbound upload requests.</p>
+      <div class="modal-actions" style="margin-top:20px;">
+        <a href="../../tools/file-inspector/" class="btn btn-yellow">Open File Inspector</a>
+        <a href="../../tools/hash-generator/" class="btn btn-white">Hash Generator</a> <a href="../../tools/password-generator/" class="btn btn-white">Password Generator</a> <a href="../../tools/json-formatter/" class="btn btn-white">JSON Formatter</a>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-cat-bar"><a href="../../image/">Image (87)</a> <a href="../../pdf/">PDF (63)</a> <a href="../../data/">Data (25)</a> <a href="../../developer/">Developer (101)</a> <a href="../../text/">Text (61)</a> <a href="../../design/">Design (38)</a> <a href="../../files/">File (12)</a> <a href="../../utilities/">Utilities (85)</a> <a href="../../business/">Business (24)</a> <a href="../../social/">Social (17)</a> <a href="../../security/">Security (21)</a> <a href="../../media/">Media (42)</a></div>
+    <div class="footer-inner">
+      <span class="footer-brand">TOOL KRAFT</span>
+      <div class="footer-links">
+        <a href="../../guides/">Guides</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../sitemap.xml">sitemap.xml</a>
+        <a href="../../robots.txt">robots.txt</a>
+      </div>
+      <span class="footer-note">576 Tools · 12 Categories · Zero Bloat · 100% Client-Side</span>
+    </div>
+  </footer>
+  <script type="module" src="../../js/tool-page.js?v=12"></script>
+</body>
+</html>

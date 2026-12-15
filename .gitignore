@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs (none committed; the site itself is source-controlled)
+build/
+dist/
+out/
+*.tsbuildinfo
+
+# Python bytecode from build_seo.py
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

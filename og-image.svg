@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F7F7F5"/>
+  <rect x="0" y="0" width="1200" height="110" fill="#FFE135"/>
+  <line x1="0" y1="110" x2="1200" y2="110" stroke="#000" stroke-width="6"/>
+  <text x="64" y="68" font-family="Arial Black, Inter, sans-serif" font-weight="900" font-size="40" fill="#000">TOOL KRAFT</text>
+  <text x="360" y="66" font-family="monospace" font-weight="700" font-size="22" fill="#000">[ 100% CLIENT-SIDE ]</text>
+  <rect x="900" y="24" width="240" height="62" rx="12" fill="#FF6B6B" stroke="#000" stroke-width="4"/>
+  <text x="1020" y="63" text-anchor="middle" font-family="Arial Black, Inter, sans-serif" font-weight="900" font-size="20" fill="#000">NO SIGNUP!</text>
+  <rect x="64" y="170" width="1072" height="390" rx="20" fill="#FFFFFF" stroke="#000" stroke-width="6"/>
+  <rect x="100" y="210" width="320" height="48" rx="10" fill="#FFE135" stroke="#000" stroke-width="4"/>
+  <text x="260" y="242" text-anchor="middle" font-family="monospace" font-weight="900" font-size="22" fill="#000">576 FREE TOOLS</text>
+  <text x="100" y="330" font-family="Arial Black, Inter, sans-serif" font-weight="900" font-size="56" fill="#000">ALL THE TOOLS YOU NEED.</text>
+  <text x="100" y="398" font-family="Arial Black, Inter, sans-serif" font-weight="900" font-size="56" fill="#000">ZERO BLOAT.</text>
+  <text x="100" y="470" font-family="Inter, sans-serif" font-weight="600" font-size="28" fill="#525252">PDFs · Images · Data · Developer · Text · Design · Security · Media</text>
+  <text x="100" y="520" font-family="monospace" font-weight="700" font-size="22" fill="#00A8B5">Runs 100% locally in your browser. Nothing leaves your device.</text>
+</svg>

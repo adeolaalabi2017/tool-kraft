@@ -1,0 +1,55 @@
+# Tool Kraft
+
+> Tool Kraft (https://toolkraft.app) is a free collection of 576 100% client-side online tools for PDFs, images, data, code, text, design, files, utilities, business, social media, security, and audio/video. Every tool runs locally in your browser with zero uploads and no sign-up.
+
+## Key facts
+- Price: free. No account or sign-up required.
+- Privacy: files and text are processed locally in the browser and never uploaded.
+- Scope: 576 tools across 12 categories and 4 guides.
+- Each tool has a dedicated static page at https://toolkraft.app/tools/<tool-id>/
+
+## Categories
+- [Image](https://toolkraft.app/image/): 87 tools.
+- [PDF](https://toolkraft.app/pdf/): 63 tools.
+- [Data](https://toolkraft.app/data/): 25 tools.
+- [Developer](https://toolkraft.app/developer/): 101 tools.
+- [Text](https://toolkraft.app/text/): 61 tools.
+- [Design](https://toolkraft.app/design/): 38 tools.
+- [File](https://toolkraft.app/files/): 12 tools.
+- [Utilities](https://toolkraft.app/utilities/): 85 tools.
+- [Business](https://toolkraft.app/business/): 24 tools.
+- [Social](https://toolkraft.app/social/): 17 tools.
+- [Security](https://toolkraft.app/security/): 21 tools.
+- [Media](https://toolkraft.app/media/): 42 tools.
+
+## Guides
+- [How to merge PDF files without uploading them](https://toolkraft.app/guides/merge-pdf-offline/): Combine multiple PDFs on your own device using your browser, with control over page order and rotation.
+- [How to shrink PNG and JPEG files in your browser](https://toolkraft.app/guides/compress-images-locally/): Reduce image file size with HTML5 Canvas quality controls and format conversion before uploading to the web.
+- [How to calculate work hours, breaks, and decimal time](https://toolkraft.app/guides/calculate-work-hours-and-breaks/): Turn clock-in and clock-out times into net shift hours, overtime totals, and decimal numbers for timesheets.
+- [How browser tools process files without a server](https://toolkraft.app/guides/check-files-without-uploading/): How Web Crypto, Canvas, and Web Audio handle hashes, files, and media directly on your machine.
+
+## Featured & Popular Tools
+- [Photo Editor](https://toolkraft.app/tools/photo-editor/): Crop, adjust, filter, annotate and layer photos.
+- [Screenshot Studio](https://toolkraft.app/tools/screenshot-studio/): Frame screenshots with backgrounds, shadows and annotations.
+- [Image Compressor](https://toolkraft.app/tools/image-compress/): Make images smaller with a live quality preview.
+- [Image Converter](https://toolkraft.app/tools/image-convert/): Convert between PNG, JPEG, WebP and AVIF.
+- [Image Resizer](https://toolkraft.app/tools/image-resize/): Resize by pixels or percentage with aspect lock.
+- [Image Cropper](https://toolkraft.app/tools/image-crop/): Crop to any aspect ratio, then export.
+- [Image Rotator](https://toolkraft.app/tools/image-rotate/): Rotate, flip and straighten images.
+- [Image Metadata](https://toolkraft.app/tools/image-metadata/): Inspect EXIF, camera, GPS and dimensions.
+- [Remove Metadata](https://toolkraft.app/tools/remove-metadata/): Strip EXIF and GPS data, losslessly for JPEG, PNG and WebP.
+- [Image Optimizer](https://toolkraft.app/tools/image-optimizer/): One-click WebP optimization for the web.
+- [Batch Resize](https://toolkraft.app/tools/batch-resize/): Resize dozens of images at once.
+- [Batch Converter](https://toolkraft.app/tools/batch-convert/): Convert many images to one format.
+- [Batch Compressor](https://toolkraft.app/tools/batch-compress/): Compress a whole folder of images.
+- [Blur & Redact](https://toolkraft.app/tools/image-redact/): Hide faces, names and numbers before sharing.
+- [Pixelate](https://toolkraft.app/tools/image-pixelate/): Pixelate selected areas of an image.
+- [Image Splitter](https://toolkraft.app/tools/image-split/): Cut an image into a grid of tiles.
+- [Image Combiner](https://toolkraft.app/tools/image-combine/): Join images side by side or stacked.
+- [Contact Sheet](https://toolkraft.app/tools/contact-sheet/): Lay out many images in a captioned grid.
+- [Color Extractor](https://toolkraft.app/tools/color-extractor/): Pull the dominant colors out of an image.
+- [Palette from Image](https://toolkraft.app/tools/image-palette/): Turn a photo into a CSS-ready palette.
+
+## Full Catalog & Sitemap
+- [All 576 tools with descriptions](https://toolkraft.app/llms-full.txt)
+- [XML Sitemap](https://toolkraft.app/sitemap.xml)

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calorie Calculator (TDEE) | Free Local Browser Tool | TOOL KRAFT</title>
+  <meta name="description" content="Daily calories to maintain, lose or gain weight. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="theme-color" content="#FFE135" />
+  <link rel="canonical" href="https://toolkraft.app/tools/calorie-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tool Kraft" />
+  <meta property="og:title" content="Calorie Calculator (TDEE) | Free Local Browser Tool | TOOL KRAFT" />
+  <meta property="og:description" content="Daily calories to maintain, lose or gain weight. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta property="og:url" content="https://toolkraft.app/tools/calorie-calculator/" />
+  <meta property="og:image" content="https://toolkraft.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Calorie Calculator (TDEE) | Free Local Browser Tool | TOOL KRAFT" />
+  <meta name="twitter:description" content="Daily calories to maintain, lose or gain weight. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="twitter:image" content="https://toolkraft.app/og-image.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Calorie Calculator (TDEE)", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.app/tools/calorie-calculator/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Daily calories to maintain, lose or gain weight. Runs 100% locally in your browser with zero uploads and no signup."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolkraft.app/"}, {"@type": "ListItem", "position": 2, "name": "Utilities", "item": "https://toolkraft.app/utilities/"}, {"@type": "ListItem", "position": 3, "name": "Calorie Calculator (TDEE)", "item": "https://toolkraft.app/tools/calorie-calculator/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate are the calculations in Calorie Calculator (TDEE)?", "acceptedAnswer": {"@type": "Answer", "text": "Conversions and date math run directly in JavaScript using standard formulas and your browser Intl API."}}, {"@type": "Question", "name": "Does this calculator require an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "Once loaded, all unit conversions, time math, and timers run offline."}}]}</script>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="../../manifest.webmanifest" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <link rel="stylesheet" href="../../fonts/fonts.css" />
+  <link rel="stylesheet" href="../../styles.css?v=12" />
+</head>
+<body data-tool-id="calorie-calculator">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="../../" class="brand" aria-label="Tool Kraft Home">
+        <span class="brand-title">TOOL KRAFT</span>
+        <span class="brand-sub">[ 100% CLIENT-SIDE ]</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../" class="nav-link">ALL TOOLS</a>
+        <a href="../../pdf/" class="nav-link">PDF</a>
+        <a href="../../image/" class="nav-link">IMAGES</a>
+        <a href="../../developer/" class="nav-link">DEV UTILS</a>
+        <a href="../../utilities/" class="nav-link">UTILITIES</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">MENU</button>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">DARK</button>
+        <div class="badge-starburst" aria-label="No signup required">
+          <svg viewBox="0 0 120 120" class="star-svg" aria-hidden="true">
+            <polygon points="60,2 72,18 92,10 92,30 112,34 102,52 118,64 100,76 106,96 86,94 82,114 64,102 48,118 42,98 22,104 26,84 6,80 18,62 2,50 20,38 14,18 34,20 40,2" fill="#FF6B6B" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+          <span class="star-text">NO SIGNUP<br />REQUIRED!</span>
+        </div>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav hidden" aria-label="Mobile navigation">
+      <a href="../../" class="nav-link">ALL TOOLS</a>
+      <a href="../../pdf/" class="nav-link">PDF</a>
+      <a href="../../image/" class="nav-link">IMAGES</a>
+      <a href="../../developer/" class="nav-link">DEV UTILS</a>
+      <a href="../../utilities/" class="nav-link">UTILITIES</a>
+    </nav>
+  </header>
+  <main class="main-wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">Home</a> / <a href="../../utilities/">Utilities</a> / <span>Calorie Calculator (TDEE)</span>
+    </nav>
+    <div class="tool-page-head">
+      <div>
+        <h1 class="hero-title" style="text-align:left;margin-bottom:8px;">Calorie Calculator (TDEE)</h1>
+        <p class="hero-sub" style="text-align:left;margin-bottom:0;">Daily calories to maintain, lose or gain weight.</p>
+      </div>
+      <button type="button" id="shareToolBtn" class="modal-share" aria-label="Copy shareable tool link">SHARE</button>
+    </div>
+    <section aria-label="Calorie Calculator (TDEE) workspace" class="tool-workspace-card">
+      <div id="toolWorkspace" class="modal-body" style="padding:0;">Loading workspace...</div>
+    </section>
+    <section class="about-strip" style="margin-top:32px;">
+      <div class="pillar-card">
+        <span class="pillar-num">HOW TO USE</span>
+        <h2>How to use Calorie Calculator (TDEE)</h2>
+        <ol class="steps-list">
+          <li>Enter your starting values, dates, or time inputs in Calorie Calculator (TDEE).</li>
+          <li>Switch units or adjust options to see updated numbers immediately.</li>
+          <li>Copy any calculated value or save the generated output.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <h2 class="section-heading">Common questions</h2>
+      <div class="faq-grid">
+        <div class="faq-card"><h3>How accurate are the calculations in Calorie Calculator (TDEE)?</h3><p>Conversions and date math run directly in JavaScript using standard formulas and your browser Intl API.</p></div>
+        <div class="faq-card"><h3>Does this calculator require an internet connection?</h3><p>Once loaded, all unit conversions, time math, and timers run offline.</p></div>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <h2 class="section-heading">RELATED UTILITIES TOOLS</h2>
+      <div class="related-grid">
+        <a href="../unix-timestamp/" class="related-link"><strong>Unix Timestamp</strong><span>Current epoch time and conversions.</span></a>
+        <a href="../aspect-ratio/" class="related-link"><strong>Aspect Ratio Calculator</strong><span>Calculate and scale dimensions by ratio.</span></a>
+        <a href="../scientific-calculator-pro/" class="related-link"><strong>Scientific Calculator Pro</strong><span>Full scientific calculator: trig, logs, powers, roots, factorials, nCr, memory and history.</span></a>
+        <a href="../unit-converter/" class="related-link"><strong>Unit Converter</strong><span>Length, mass, temperature, data, speed and more.</span></a>
+        <a href="../length-converter/" class="related-link"><strong>Length Converter</strong><span>Convert length units instantly.</span></a>
+        <a href="../weight-converter/" class="related-link"><strong>Weight Converter</strong><span>Convert weight units instantly.</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-cat-bar"><a href="../../image/">Image (87)</a> <a href="../../pdf/">PDF (63)</a> <a href="../../data/">Data (25)</a> <a href="../../developer/">Developer (101)</a> <a href="../../text/">Text (61)</a> <a href="../../design/">Design (38)</a> <a href="../../files/">File (12)</a> <a href="../../utilities/">Utilities (85)</a> <a href="../../business/">Business (24)</a> <a href="../../social/">Social (17)</a> <a href="../../security/">Security (21)</a> <a href="../../media/">Media (42)</a></div>
+    <div class="footer-inner">
+      <span class="footer-brand">TOOL KRAFT</span>
+      <div class="footer-links">
+        <a href="../../guides/">Guides</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../sitemap.xml">sitemap.xml</a>
+        <a href="../../robots.txt">robots.txt</a>
+      </div>
+      <span class="footer-note">576 Tools · 12 Categories · Zero Bloat · 100% Client-Side</span>
+    </div>
+  </footer>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">Copied to clipboard!</div>
+  <script type="module" src="../../js/tool-page.js?v=12"></script>
+</body>
+</html>

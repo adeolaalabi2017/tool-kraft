@@ -1,0 +1,593 @@
+# Tool Kraft | Complete Catalog (576 Tools)
+
+> Every tool runs 100% locally in your web browser.
+
+## Tools
+### Image (87)
+- [Photo Editor](https://toolkraft.app/tools/photo-editor/): Crop, adjust, filter, annotate and layer photos.
+- [Screenshot Studio](https://toolkraft.app/tools/screenshot-studio/): Frame screenshots with backgrounds, shadows and annotations.
+- [Image Compressor](https://toolkraft.app/tools/image-compress/): Make images smaller with a live quality preview.
+- [Image Converter](https://toolkraft.app/tools/image-convert/): Convert between PNG, JPEG, WebP and AVIF.
+- [Image Resizer](https://toolkraft.app/tools/image-resize/): Resize by pixels or percentage with aspect lock.
+- [Image Cropper](https://toolkraft.app/tools/image-crop/): Crop to any aspect ratio, then export.
+- [Image Rotator](https://toolkraft.app/tools/image-rotate/): Rotate, flip and straighten images.
+- [Image Metadata](https://toolkraft.app/tools/image-metadata/): Inspect EXIF, camera, GPS and dimensions.
+- [Remove Metadata](https://toolkraft.app/tools/remove-metadata/): Strip EXIF and GPS data, losslessly for JPEG, PNG and WebP.
+- [Image Optimizer](https://toolkraft.app/tools/image-optimizer/): One-click WebP optimization for the web.
+- [Batch Resize](https://toolkraft.app/tools/batch-resize/): Resize dozens of images at once.
+- [Batch Converter](https://toolkraft.app/tools/batch-convert/): Convert many images to one format.
+- [Batch Compressor](https://toolkraft.app/tools/batch-compress/): Compress a whole folder of images.
+- [Blur & Redact](https://toolkraft.app/tools/image-redact/): Hide faces, names and numbers before sharing.
+- [Pixelate](https://toolkraft.app/tools/image-pixelate/): Pixelate selected areas of an image.
+- [Image Splitter](https://toolkraft.app/tools/image-split/): Cut an image into a grid of tiles.
+- [Image Combiner](https://toolkraft.app/tools/image-combine/): Join images side by side or stacked.
+- [Contact Sheet](https://toolkraft.app/tools/contact-sheet/): Lay out many images in a captioned grid.
+- [Color Extractor](https://toolkraft.app/tools/color-extractor/): Pull the dominant colors out of an image.
+- [Palette from Image](https://toolkraft.app/tools/image-palette/): Turn a photo into a CSS-ready palette.
+- [Image Dimensions](https://toolkraft.app/tools/image-dimensions/): Width, height, aspect ratio and megapixels.
+- [Image Compare](https://toolkraft.app/tools/image-compare/): Compare two images with a slider or difference view.
+- [Image Watermark](https://toolkraft.app/tools/image-watermark/): Stamp text across one or many images.
+- [Remove Watermark from Image](https://toolkraft.app/tools/image-watermark-remover/): Paint over a watermark, logo or object and fill it from the surrounding pixels.
+- [Image Filters](https://toolkraft.app/tools/image-filters/): Apply film looks like Noir, Warm and Matte.
+- [Image Effects](https://toolkraft.app/tools/image-effects/): 21 effects: duotone, halftone, sketch, emboss, edges, posterize and more.
+- [Grayscale Image](https://toolkraft.app/tools/grayscale-image/): Convert a photo to black and white.
+- [Sepia Filter](https://toolkraft.app/tools/sepia-filter/): Warm vintage brown tones.
+- [Invert Colors](https://toolkraft.app/tools/invert-image/): Negative of an image.
+- [Duotone Effect](https://toolkraft.app/tools/duotone-generator/): Map shadows and highlights to two colors.
+- [Posterize Image](https://toolkraft.app/tools/posterize-image/): Reduce to a few color levels.
+- [Black & White Threshold](https://toolkraft.app/tools/threshold-image/): Pure black and white, adjustable cutoff.
+- [Emboss Effect](https://toolkraft.app/tools/emboss-image/): Raised relief look.
+- [Edge Detection](https://toolkraft.app/tools/edge-detection/): Sobel edges: outlines of an image.
+- [Photo to Pencil Sketch](https://toolkraft.app/tools/photo-to-sketch/): Turn a photo into a pencil drawing.
+- [Halftone Generator](https://toolkraft.app/tools/halftone-generator/): Comic-style dot screens.
+- [Pixelate Image](https://toolkraft.app/tools/pixel-art-maker/): Blocky pixel-art look for the whole image.
+- [Colorize Image](https://toolkraft.app/tools/colorize-image/): Tint a whole image with one color.
+- [Vignette](https://toolkraft.app/tools/vignette-effect/): Darken the edges to focus attention.
+- [Film Grain](https://toolkraft.app/tools/film-grain/): Add analog grain and noise.
+- [Blur Image](https://toolkraft.app/tools/blur-image/): Blur a whole image (for backgrounds).
+- [Sharpen Image](https://toolkraft.app/tools/sharpen-image/): Crisper detail.
+- [Gamma Correction](https://toolkraft.app/tools/gamma-correction/): Brighten or darken midtones.
+- [Hue Shift](https://toolkraft.app/tools/hue-shift/): Rotate every color around the color wheel.
+- [Solarize](https://toolkraft.app/tools/solarize-image/): Partially inverted, surreal tones.
+- [Color Blindness Check (Image)](https://toolkraft.app/tools/image-color-blindness/): Preview a screenshot or chart under four types of color blindness.
+- [Image Viewer](https://toolkraft.app/tools/image-viewer/): Zoom, pan and flip through images with the keyboard.
+- [Rotate, Flip & Crop (Batch)](https://toolkraft.app/tools/image-transform/): Rotate, flip, crop to a ratio and frame, one image or hundreds.
+- [Image Flipper](https://toolkraft.app/tools/image-flip/): Mirror an image horizontally or vertically.
+- [Batch Rotate](https://toolkraft.app/tools/batch-rotate/): Rotate or flip many images at once.
+- [Batch Crop to Ratio](https://toolkraft.app/tools/batch-crop/): Crop many images to 1:1, 4:5, 16:9 and more.
+- [Add Border & Frame](https://toolkraft.app/tools/image-border/): Borders, padding, shadows and a background around photos.
+- [Rounded Corners](https://toolkraft.app/tools/rounded-corners/): Round the corners of any image (transparent PNG).
+- [Circle Crop](https://toolkraft.app/tools/circle-crop/): Crop to a circle, for avatars and profile photos.
+- [Stitch Screenshots (Vertical)](https://toolkraft.app/tools/screenshot-stitch-vertical/): Combine screenshots into one long image.
+- [Stitch Images (Side by Side)](https://toolkraft.app/tools/screenshot-stitch-horizontal/): Join images left to right.
+- [Browser Mockup](https://toolkraft.app/tools/browser-mockup/): Put a screenshot in a browser window.
+- [macOS Window Frame](https://toolkraft.app/tools/macos-window-frame/): Screenshot in a macOS window with traffic lights.
+- [Windows Window Frame](https://toolkraft.app/tools/windows-window-frame/): Screenshot in a Windows-style title bar.
+- [Phone Mockup](https://toolkraft.app/tools/phone-mockup/): Screenshot inside a modern phone frame.
+- [Laptop Mockup](https://toolkraft.app/tools/laptop-mockup/): Screenshot on a laptop screen.
+- [JPG to PNG](https://toolkraft.app/tools/jpg-to-png/): Convert JPG images to PNG, one or many.
+- [PNG to JPG](https://toolkraft.app/tools/png-to-jpg/): Convert PNG images to JPG, one or many.
+- [JPG to WebP](https://toolkraft.app/tools/jpg-to-webp/): Convert JPG images to WebP, one or many.
+- [PNG to WebP](https://toolkraft.app/tools/png-to-webp/): Convert PNG images to WebP, one or many.
+- [WebP to JPG](https://toolkraft.app/tools/webp-to-jpg/): Convert WebP images to JPG, one or many.
+- [WebP to PNG](https://toolkraft.app/tools/webp-to-png/): Convert WebP images to PNG, one or many.
+- [AVIF to JPG](https://toolkraft.app/tools/avif-to-jpg/): Convert AVIF images to JPG, one or many.
+- [AVIF to PNG](https://toolkraft.app/tools/avif-to-png/): Convert AVIF images to PNG, one or many.
+- [BMP to PNG](https://toolkraft.app/tools/bmp-to-png/): Convert BMP images to PNG, one or many.
+- [GIF to PNG](https://toolkraft.app/tools/gif-to-png/): Convert GIF images to PNG, one or many.
+- [GIF Maker](https://toolkraft.app/tools/gif-maker/): Animated GIFs from a sequence of images.
+- [Favicon Generator](https://toolkraft.app/tools/favicon-generator/): favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter.
+- [Letter / Emoji Favicon](https://toolkraft.app/tools/text-favicon/): A favicon from a letter, initials or an emoji.
+- [Image to ICO](https://toolkraft.app/tools/image-to-ico/): Convert PNG, JPG or SVG to a multi-size .ico file.
+- [App Icon Generator](https://toolkraft.app/tools/app-icon-generator/): Every iOS and Android launcher icon size from one image.
+- [Remove Solid Background](https://toolkraft.app/tools/remove-background/): Make plain or white backgrounds transparent, logos, products, signatures.
+- [Remove White Background](https://toolkraft.app/tools/remove-white-background/): Turn white pixels transparent, including inside letters.
+- [Signature Extractor](https://toolkraft.app/tools/signature-extractor/): Lift a handwritten signature off paper as a transparent PNG.
+- [Green Screen Remover](https://toolkraft.app/tools/green-screen-remover/): Chroma-key green or blue backgrounds with spill suppression.
+- [Meme Generator](https://toolkraft.app/tools/meme-generator/): Classic top and bottom text on any image.
+- [Add Caption to Image](https://toolkraft.app/tools/add-caption/): A clean caption bar above or below an image.
+- [Add Text to Image](https://toolkraft.app/tools/add-text-to-image/): Place text with outline, font and position on a photo.
+- [Image to ASCII Art](https://toolkraft.app/tools/image-to-ascii/): Text art from an image, plain, Unicode blocks or coloured HTML.
+- [Sprite Sheet Generator](https://toolkraft.app/tools/sprite-sheet-generator/): Pack icons or frames into one PNG with CSS and JSON.
+- [Placeholder Image Generator](https://toolkraft.app/tools/placeholder-image/): Dummy images of any size as PNG, JPG, WebP or SVG.
+- [Image to Base64](https://toolkraft.app/tools/image-to-base64/): Encode an image as a Base64 data URI for HTML or CSS.
+### PDF (63)
+- [Images to PDF](https://toolkraft.app/tools/images-to-pdf/): Combine images into a single PDF.
+- [PDF Editor](https://toolkraft.app/tools/pdf-editor/): Add text, images and signatures, fill forms, organize pages and redact PDFs.
+- [PDF Studio](https://toolkraft.app/tools/pdf-studio/): Organize, annotate, sign and watermark, all in one workspace.
+- [PDF Viewer](https://toolkraft.app/tools/pdf-viewer/): Fast, private PDF reading with zoom and search.
+- [Compress PDF](https://toolkraft.app/tools/pdf-compress/): Reduce PDF file size locally.
+- [Merge PDF](https://toolkraft.app/tools/pdf-merge/): Combine multiple PDFs in any order.
+- [Split PDF](https://toolkraft.app/tools/pdf-split/): Split by ranges, every page or every N pages.
+- [Extract Pages](https://toolkraft.app/tools/pdf-extract/): Pick pages and save them as a new PDF.
+- [Delete Pages](https://toolkraft.app/tools/pdf-delete-pages/): Remove unwanted pages.
+- [Reorder Pages](https://toolkraft.app/tools/pdf-reorder/): Drag pages into a new order.
+- [Rotate Pages](https://toolkraft.app/tools/pdf-rotate/): Turn individual pages or all of them.
+- [Duplicate Pages](https://toolkraft.app/tools/pdf-duplicate/): Copy pages within a document.
+- [Reverse Pages](https://toolkraft.app/tools/pdf-reverse/): Flip the page order.
+- [Page Organizer](https://toolkraft.app/tools/pdf-organizer/): Visual page grid for any document.
+- [PDF Annotator](https://toolkraft.app/tools/pdf-annotate/): Highlight, underline, draw and comment.
+- [Sign PDF](https://toolkraft.app/tools/pdf-sign/): Draw or type a signature and place it.
+- [PDF to Images](https://toolkraft.app/tools/pdf-to-images/): Render pages to PNG, JPEG or WebP at up to 300 DPI.
+- [PDF to Text](https://toolkraft.app/tools/pdf-to-text/): Extract the text layer from every page.
+- [PDF Metadata](https://toolkraft.app/tools/pdf-inspector/): View and edit title, author and document info.
+- [Remove PDF Metadata](https://toolkraft.app/tools/pdf-remove-metadata/): Strip author, software and XMP metadata.
+- [PDF Size Analyzer](https://toolkraft.app/tools/pdf-size-analyzer/): See what makes a PDF large: images, fonts, pages.
+- [Add Watermark](https://toolkraft.app/tools/pdf-watermark/): Stamp text diagonally across pages.
+- [Remove PDF Watermark](https://toolkraft.app/tools/pdf-watermark-remover/): Find and remove watermarks, stamps and overlays added to PDF pages.
+- [Add Page Numbers](https://toolkraft.app/tools/pdf-page-numbers/): Number pages with your choice of format and position.
+- [Extract PDF Images](https://toolkraft.app/tools/pdf-images/): Save the images embedded inside a PDF.
+- [PDF Screenshot](https://toolkraft.app/tools/pdf-screenshot/): Capture a region of a page as a crisp PNG.
+- [Remove Pages by Range](https://toolkraft.app/tools/pdf-delete-blank/): Drop page ranges like 2-4, 9.
+- [Compare PDFs](https://toolkraft.app/tools/pdf-compare/): Side-by-side, overlay, blink and difference views with per-page change scores.
+- [Redact PDF (secure)](https://toolkraft.app/tools/pdf-redact/): Black out text so it’s truly removed, search or draw, then flatten.
+- [PDF Header & Footer](https://toolkraft.app/tools/pdf-header-footer/): Add file name, dates and page numbers to the top and bottom.
+- [Add Date to PDF](https://toolkraft.app/tools/pdf-add-date/): Stamp today’s (or any) date on every page.
+- [Bates Numbering](https://toolkraft.app/tools/pdf-bates/): Sequential legal numbering like ACME-000001.
+- [Flatten PDF Form](https://toolkraft.app/tools/pdf-flatten/): Turn filled-in form fields into fixed page content.
+- [PDF Structure Inspector](https://toolkraft.app/tools/pdf-structure/): Version, pages, fonts, attachments, color spaces and annotations.
+- [PDF Page Counter](https://toolkraft.app/tools/pdf-page-counter/): How many pages: plus paper sizes and orientation.
+- [PDF Page Size & Orientation](https://toolkraft.app/tools/pdf-page-dimensions/): Exact size, paper name, rotation and boxes for every page.
+- [PDF Version Checker](https://toolkraft.app/tools/pdf-version/): PDF version, encryption, tagging and fast web view.
+- [PDF Font Inspector](https://toolkraft.app/tools/pdf-fonts/): Which fonts are used, embedded or substituted.
+- [PDF Attachment Extractor](https://toolkraft.app/tools/pdf-attachments/): List and save files embedded inside a PDF.
+- [PDF Color Space Inspector](https://toolkraft.app/tools/pdf-color-space/): Image color spaces (RGB, CMYK, gray) and annotation types.
+- [Text to PDF](https://toolkraft.app/tools/text-to-pdf/): Turn plain text into a clean, paginated PDF.
+- [Markdown to PDF](https://toolkraft.app/tools/markdown-to-pdf/): Print Markdown as a styled PDF (any language).
+- [Word to PDF](https://toolkraft.app/tools/docx-to-pdf/): Convert Word documents (DOCX) to PDF with selectable text.
+- [PowerPoint to PDF](https://toolkraft.app/tools/pptx-to-pdf/): Convert PowerPoint slides (PPTX) to a PDF, one slide per page.
+- [Excel to PDF](https://toolkraft.app/tools/xlsx-to-pdf/): Convert Excel spreadsheets (XLSX) and CSV files to PDF.
+- [HTML to PDF](https://toolkraft.app/tools/html-to-pdf/): Print sanitized HTML as a PDF via your browser.
+- [PDF Word Counter](https://toolkraft.app/tools/pdf-word-counter/): Words, characters, reading time and per-page counts.
+- [PDF to HTML](https://toolkraft.app/tools/pdf-to-html/): Convert the text layer into simple semantic HTML.
+- [PDF Presentation Mode](https://toolkraft.app/tools/pdf-presentation/): Full-screen slides with keyboard navigation.
+- [PDF to WebP](https://toolkraft.app/tools/pdf-to-webp/): Render pages as WebP images (where the browser supports it).
+- [PDF to JPG](https://toolkraft.app/tools/pdf-to-jpg/): Render pages as JPEG images.
+- [PDF to PNG](https://toolkraft.app/tools/pdf-to-png/): Render pages as lossless PNG images.
+- [Extract Odd or Even Pages](https://toolkraft.app/tools/pdf-extract-odd-even/): Split out odd or even pages (e.g. for duplex scans).
+- [Unlock PDF](https://toolkraft.app/tools/pdf-unlock/): Remove a PDF’s password or printing/copying restrictions.
+- [Protect PDF](https://toolkraft.app/tools/pdf-protect/): Encrypt a PDF with a password (AES-256).
+- [Change PDF Password](https://toolkraft.app/tools/pdf-change-password/): Replace the password or permissions of a protected PDF.
+- [Restrict PDF Permissions](https://toolkraft.app/tools/pdf-restrict/): Block copying, editing or printing without an open password.
+- [N-up PDF (Pages per Sheet)](https://toolkraft.app/tools/pdf-n-up/): Put 2, 4, 6, 9 or 16 pages on each sheet to save paper.
+- [PDF Booklet Maker](https://toolkraft.app/tools/pdf-booklet/): Impose pages for printing and folding into a booklet.
+- [Crop PDF](https://toolkraft.app/tools/pdf-crop/): Trim page margins, with automatic white-space detection.
+- [Resize PDF Pages](https://toolkraft.app/tools/pdf-resize/): Scale pages to A4, Letter, A3, A5 or Legal.
+- [Add Margins to PDF](https://toolkraft.app/tools/pdf-margins/): Add white space around pages for binding or notes.
+- [Merge Front & Back Scans](https://toolkraft.app/tools/pdf-interleave/): Interleave two PDFs: front 1, back 1, front 2….
+### Data (25)
+- [CSV Studio](https://toolkraft.app/tools/csv-studio/): Explore, profile, clean, chart and export tabular data.
+- [JSON Studio](https://toolkraft.app/tools/json-studio/): Format, validate, explore and convert JSON.
+- [CSV Analyzer](https://toolkraft.app/tools/csv-analyzer/): Column types, statistics, distributions and outliers.
+- [CSV Cleaner](https://toolkraft.app/tools/csv-cleaner/): Trim, dedupe, rename, split and convert columns.
+- [CSV Charts](https://toolkraft.app/tools/csv-chart/): Bar, line, histogram, scatter and pie charts.
+- [Duplicate Row Finder](https://toolkraft.app/tools/csv-duplicates/): Count and remove exact duplicate rows.
+- [Missing Value Analyzer](https://toolkraft.app/tools/csv-missing/): Find empty cells per column at a glance.
+- [Column Splitter](https://toolkraft.app/tools/csv-split-column/): Split one column into several by a delimiter.
+- [Column Merger](https://toolkraft.app/tools/csv-merge-columns/): Join columns into one with a separator.
+- [Sort & Filter Data](https://toolkraft.app/tools/csv-sort-filter/): Sort by any column and filter rows instantly.
+- [CSV to JSON](https://toolkraft.app/tools/csv-to-json/): Turn CSV rows into a JSON array of objects.
+- [JSON to CSV](https://toolkraft.app/tools/json-to-csv/): Flatten JSON arrays into a spreadsheet.
+- [JSON Formatter](https://toolkraft.app/tools/json-formatter/): Beautify or minify JSON with your indentation.
+- [JSON Validator](https://toolkraft.app/tools/json-validator/): Find syntax errors with exact line and column.
+- [JSON Viewer](https://toolkraft.app/tools/json-viewer/): Collapsible tree view for large documents.
+- [JSON Schema Generator](https://toolkraft.app/tools/json-schema/): Infer a JSON Schema from sample data.
+- [JSON Diff](https://toolkraft.app/tools/json-diff/): Compare two JSON documents, key order ignored.
+- [TSV to CSV](https://toolkraft.app/tools/tsv-to-csv/): Tab-separated to comma-separated, with correct quoting.
+- [CSV to TSV](https://toolkraft.app/tools/csv-to-tsv/): Comma-separated to tab-separated.
+- [CSV Delimiter Converter](https://toolkraft.app/tools/csv-delimiter-converter/): Switch between comma, semicolon, tab and pipe.
+- [CSV Validator](https://toolkraft.app/tools/csv-validator/): Find ragged rows, duplicate headers and parse errors.
+- [CSV Formatter](https://toolkraft.app/tools/csv-formatter/): Normalize quoting, trim cells and fix line endings.
+- [Statistics Calculator](https://toolkraft.app/tools/statistics-calculator/): Mean, median, mode, standard deviation, percentiles and outliers.
+- [Standard Deviation Calculator](https://toolkraft.app/tools/standard-deviation/): Sample and population standard deviation and variance.
+- [Percentile Calculator](https://toolkraft.app/tools/percentile-calculator/): Quartiles, IQR and P10–P99.
+### Developer (101)
+- [Regex Tester](https://toolkraft.app/tools/regex-tester/): Live matching, capture groups and replace.
+- [Regex Patterns](https://toolkraft.app/tools/regex-library/): Ready-made patterns for emails, URLs, dates and more.
+- [Diff Checker](https://toolkraft.app/tools/diff-checker/): Compare text, JSON or code side by side.
+- [JWT Decoder](https://toolkraft.app/tools/jwt-decoder/): Decode header and claims, verify HMAC signatures.
+- [Base64 Encoder](https://toolkraft.app/tools/base64/): Encode text or files as Base64 and data URLs.
+- [Base64 Decoder](https://toolkraft.app/tools/base64-decode/): Decode Base64 back to text or a file.
+- [URL Encoder](https://toolkraft.app/tools/url-encoder/): Percent-encode text and parse query strings.
+- [URL Decoder](https://toolkraft.app/tools/url-decoder/): Decode percent-encoded URLs and parameters.
+- [HTML Encoder](https://toolkraft.app/tools/html-entities/): Escape text as HTML entities.
+- [HTML Decoder](https://toolkraft.app/tools/html-decode/): Turn &amp; and &#x27; back into characters.
+- [Hash Generator](https://toolkraft.app/tools/hash-generator/): SHA-1, SHA-256, SHA-384, SHA-512 and HMAC.
+- [UUID Generator](https://toolkraft.app/tools/uuid-generator/): Generate UUID v4 and time-ordered v7 IDs.
+- [Nano ID Generator](https://toolkraft.app/tools/nanoid-generator/): Short, URL-safe random IDs with custom alphabets.
+- [Timestamp Converter](https://toolkraft.app/tools/timestamp-converter/): Unix time, ISO 8601 and time zones.
+- [SQL Formatter](https://toolkraft.app/tools/sql-formatter/): Format and highlight SQL for many dialects.
+- [SQL Minifier](https://toolkraft.app/tools/sql-minifier/): Collapse SQL onto a single line.
+- [YAML Formatter](https://toolkraft.app/tools/yaml-formatter/): Validate and format YAML, convert to JSON.
+- [YAML ⇄ JSON](https://toolkraft.app/tools/yaml-json/): Convert between YAML and JSON both ways.
+- [XML Formatter](https://toolkraft.app/tools/xml-formatter/): Pretty-print, minify and validate XML.
+- [XML Validator](https://toolkraft.app/tools/xml-validator/): Check that XML is well-formed.
+- [Cron Expression Helper](https://toolkraft.app/tools/cron-helper/): Explain cron schedules and preview next runs.
+- [HTTP Status Codes](https://toolkraft.app/tools/http-status/): Every status code with meaning and usage.
+- [MIME Type Lookup](https://toolkraft.app/tools/mime-lookup/): Find the MIME type for an extension, or the reverse.
+- [User-Agent Inspector](https://toolkraft.app/tools/user-agent/): Parse browser, engine, OS and device from a UA string.
+- [Browser Info](https://toolkraft.app/tools/browser-info/): Screen, features and capabilities of this browser.
+- [Keyboard Inspector](https://toolkraft.app/tools/keyboard-tester/): See key, code and modifiers for any keypress, plus app shortcuts.
+- [Hex Encoder](https://toolkraft.app/tools/hex-encoder/): Text to hexadecimal UTF-8 bytes.
+- [Hex Decoder](https://toolkraft.app/tools/hex-decoder/): Hexadecimal bytes back to text.
+- [Text ⇄ Binary](https://toolkraft.app/tools/binary-converter/): Text to 8-bit binary and back.
+- [Text ⇄ ASCII Codes](https://toolkraft.app/tools/ascii-converter/): Characters to decimal byte values and back.
+- [Text ⇄ Octal](https://toolkraft.app/tools/octal-converter/): Characters to octal byte values.
+- [Unicode Escape Converter](https://toolkraft.app/tools/unicode-converter/): Text ⇄ \u escapes, code points and back.
+- [Text ⇄ Unicode Code Points](https://toolkraft.app/tools/code-point-converter/): U+0041 notation for every character.
+- [Base32 Encode / Decode](https://toolkraft.app/tools/base32-encoder/): RFC 4648 Base32 (used by TOTP secrets).
+- [ROT13](https://toolkraft.app/tools/rot13/): The classic letter-rotation cipher.
+- [Morse Code Translator](https://toolkraft.app/tools/morse-code/): Text ⇄ Morse code.
+- [Unicode Character Inspector](https://toolkraft.app/tools/unicode-inspector/): Code point, UTF-8/16 bytes and type of every character.
+- [JSON Minifier](https://toolkraft.app/tools/json-minifier/): Remove whitespace and see the size saved.
+- [JSON Sort Keys](https://toolkraft.app/tools/json-sort-keys/): Alphabetize keys at every level.
+- [JSON Flatten](https://toolkraft.app/tools/json-flatten/): Nested objects to dot-path keys.
+- [JSON Unflatten](https://toolkraft.app/tools/json-unflatten/): Dot-path keys back to nested JSON.
+- [JSON Escape](https://toolkraft.app/tools/json-escape/): Turn text into a JSON string literal.
+- [JSON Unescape](https://toolkraft.app/tools/json-unescape/): Turn a JSON string literal back into text.
+- [JSONPath Tester](https://toolkraft.app/tools/json-path/): Query JSON with $.store.book[*].title and filters.
+- [JSON to TypeScript](https://toolkraft.app/tools/json-to-typescript/): Generate interfaces from a JSON sample.
+- [URL Parser](https://toolkraft.app/tools/url-parser/): Break a URL into protocol, host, path, query and fragment.
+- [URL Cleaner](https://toolkraft.app/tools/url-cleaner/): Strip utm_, fbclid, gclid and other tracking from links.
+- [UTM Cleaner](https://toolkraft.app/tools/utm-cleaner/): Remove UTM campaign parameters from a link.
+- [Query String Builder](https://toolkraft.app/tools/query-string-builder/): Build properly encoded ?key=value strings.
+- [Query String Parser](https://toolkraft.app/tools/query-string-parser/): See every parameter in a URL, decoded.
+- [UTM Link Builder](https://toolkraft.app/tools/utm-builder/): Campaign URLs with utm_source, medium and campaign.
+- [HTTP Client](https://toolkraft.app/tools/http-client/): Send GET, POST, PUT, PATCH and DELETE requests from your browser.
+- [cURL Converter](https://toolkraft.app/tools/curl-converter/): Turn a cURL command into fetch, Axios, Python, Go or PHP.
+- [cURL Generator](https://toolkraft.app/tools/curl-generator/): Build a cURL command from a request form.
+- [fetch() Code Generator](https://toolkraft.app/tools/fetch-generator/): JavaScript fetch code for any request.
+- [Axios Code Generator](https://toolkraft.app/tools/axios-generator/): Axios request code for any request.
+- [HTTPie Command Generator](https://toolkraft.app/tools/httpie-generator/): HTTPie commands for any request.
+- [HTTP Headers Reference](https://toolkraft.app/tools/http-headers-reference/): What every common request and response header does.
+- [Git Command Reference](https://toolkraft.app/tools/git-commands/): Everyday git commands, with undo recipes.
+- [ASCII Table](https://toolkraft.app/tools/ascii-table/): All 128 ASCII characters with decimal, hex, octal and binary.
+- [Gitignore Generator](https://toolkraft.app/tools/gitignore-generator/): Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes.
+- [Conventional Commit Builder](https://toolkraft.app/tools/conventional-commit/): Well-formed commit messages with type, scope and breaking changes.
+- [Git Branch Name Generator](https://toolkraft.app/tools/git-branch-name/): Clean branch names from a ticket and description.
+- [SemVer Calculator](https://toolkraft.app/tools/semver-calculator/): Parse, compare and bump versions; check npm ranges.
+- [SemVer Parser](https://toolkraft.app/tools/semver-parser/): Major, minor, patch, pre-release and build parts.
+- [GitHub URL Parser](https://toolkraft.app/tools/github-url-parser/): Owner, repo, branch and path, plus raw, clone and ZIP links.
+- [CSV to SQL INSERT](https://toolkraft.app/tools/csv-to-sql/): INSERT statements (and CREATE TABLE) from CSV.
+- [JSON to SQL INSERT](https://toolkraft.app/tools/json-to-sql/): INSERT statements from an array of JSON objects.
+- [SQL INSERT Generator](https://toolkraft.app/tools/sql-insert-generator/): Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server.
+- [SQL IN Clause Generator](https://toolkraft.app/tools/sql-in-clause/): Turn a list of values into IN (…).
+- [Mock Data Generator](https://toolkraft.app/tools/mock-data-generator/): Synthetic users, orders and more, JSON, CSV, SQL or TypeScript.
+- [Mock JSON Generator](https://toolkraft.app/tools/mock-json/): Synthetic JSON records from a schema.
+- [Mock CSV Generator](https://toolkraft.app/tools/mock-csv/): Synthetic CSV datasets from a schema.
+- [HTML Formatter](https://toolkraft.app/tools/html-formatter/): Beautify HTML with consistent indentation.
+- [HTML Minifier](https://toolkraft.app/tools/html-minifier/): Remove whitespace and comments from HTML.
+- [CSS Formatter](https://toolkraft.app/tools/css-formatter/): Beautify CSS rules and media queries.
+- [CSS Minifier](https://toolkraft.app/tools/css-minifier/): Smaller CSS with strings and comments handled safely.
+- [HTML / CSS / JS Playground](https://toolkraft.app/tools/html-playground/): Write code and see it run in a locked-down sandbox.
+- [CSS Playground](https://toolkraft.app/tools/css-playground/): Try CSS against live HTML.
+- [JavaScript Playground](https://toolkraft.app/tools/javascript-playground/): Run JavaScript with a console, no network access.
+- [Regex Escape](https://toolkraft.app/tools/regex-escape/): Escape special characters so text matches literally.
+- [Regex Splitter](https://toolkraft.app/tools/regex-splitter/): Split text on a regular expression.
+- [Regex Match Extractor](https://toolkraft.app/tools/regex-match-extractor/): Pull every match or capture group into a list.
+- [JWT Generator / Signer](https://toolkraft.app/tools/jwt-generator/): Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA.
+- [Subnet / CIDR Calculator](https://toolkraft.app/tools/subnet-calculator/): Network, broadcast, host range and mask for any IPv4 CIDR.
+- [Subnet Splitter](https://toolkraft.app/tools/cidr-splitter/): Divide a network into equal smaller subnets.
+- [IP Range to CIDR](https://toolkraft.app/tools/ip-range-to-cidr/): The smallest set of CIDR blocks covering a range.
+- [IPv6 Calculator](https://toolkraft.app/tools/ipv6-calculator/): Compress, expand and analyse IPv6 addresses and prefixes.
+- [IP Address Converter](https://toolkraft.app/tools/ip-converter/): IPv4 as integer, hex, binary and IPv4-mapped IPv6.
+- [chmod Calculator](https://toolkraft.app/tools/chmod-calculator/): Unix permissions: checkboxes, octal, symbolic and umask.
+- [Code to Image](https://toolkraft.app/tools/code-to-image/): Beautiful highlighted code screenshots for slides and posts.
+- [LLM Token & Cost Counter](https://toolkraft.app/tools/llm-token-counter/): Estimate LLM tokens and API input cost across GPT-4o, Claude, and Gemini locally.
+- [.env File Editor & Converter](https://toolkraft.app/tools/env-file-editor/): Parse, sort, mask secrets, and convert .env files to JSON or Docker flags.
+- [JSON Schema Validator](https://toolkraft.app/tools/json-schema-validator/): Validate JSON payloads against a JSON Schema locally with error paths.
+- [Git Command Builder](https://toolkraft.app/tools/git-command-builder/): Build safe Git commands for rebase, undo, cherry-pick, stash, and branch cleanup.
+- [Docker Compose Generator](https://toolkraft.app/tools/docker-compose-gen/): Generate ready-to-run docker-compose.yml stacks for Postgres, Redis, Nginx, and Node.
+- [CORS Header Generator](https://toolkraft.app/tools/cors-header-generator/): Generate CORS headers for Express, Nginx, Cloudflare Workers, and Vercel.
+- [robots.txt Generator](https://toolkraft.app/tools/robots-txt-generator/): Create robots.txt rules for search engines, AI crawlers, and sitemaps.
+- [SEO & Open Graph Meta Builder](https://toolkraft.app/tools/meta-tag-generator/): Generate HTML meta, Open Graph, and Twitter Card tags in one click.
+- [README.md Generator](https://toolkraft.app/tools/readme-generator/): Build clean project README.md files with install, usage, and license sections.
+- [Changelog Generator](https://toolkraft.app/tools/changelog-generator/): Convert commit messages into structured Keep-a-Changelog Markdown.
+### Text (61)
+- [Markdown Editor](https://toolkraft.app/tools/markdown-editor/): Write Markdown with a live, sanitized preview.
+- [Markdown Preview](https://toolkraft.app/tools/markdown-preview/): Render a Markdown file full-width.
+- [LaTeX Editor](https://toolkraft.app/tools/latex-editor/): Write LaTeX and compile real PDFs in your browser with TeX Live.
+- [Text Cleaner](https://toolkraft.app/tools/text-cleaner/): Trim, dedupe, sort and clean up messy text.
+- [Text Analyzer](https://toolkraft.app/tools/text-analyzer/): Words, sentences, paragraphs, reading time.
+- [Word Counter](https://toolkraft.app/tools/word-counter/): Count words as you type or paste.
+- [Character Counter](https://toolkraft.app/tools/character-counter/): Characters with and without spaces, bytes.
+- [Reading Time](https://toolkraft.app/tools/reading-time/): Estimate reading and speaking time.
+- [Remove Duplicate Lines](https://toolkraft.app/tools/remove-duplicate-lines/): Keep the first of every repeated line.
+- [Sort Lines](https://toolkraft.app/tools/sort-lines/): Alphabetical, natural or by length.
+- [Reverse Lines](https://toolkraft.app/tools/reverse-lines/): Flip the order of lines.
+- [Remove Empty Lines](https://toolkraft.app/tools/remove-empty-lines/): Delete blank lines.
+- [Extract URLs](https://toolkraft.app/tools/extract-urls/): Pull every link out of text.
+- [Extract Emails](https://toolkraft.app/tools/extract-emails/): Find every email address.
+- [Extract Hashtags](https://toolkraft.app/tools/extract-hashtags/): Collect #hashtags from posts.
+- [Extract Mentions](https://toolkraft.app/tools/extract-mentions/): Collect @mentions from posts.
+- [Case Converter](https://toolkraft.app/tools/case-converter/): UPPER, lower, Title, Sentence and code cases.
+- [camelCase](https://toolkraft.app/tools/camel-case/): Convert text to camelCase.
+- [PascalCase](https://toolkraft.app/tools/pascal-case/): Convert text to PascalCase.
+- [snake_case](https://toolkraft.app/tools/snake-case/): Convert text to snake_case.
+- [kebab-case](https://toolkraft.app/tools/kebab-case/): Convert text to kebab-case.
+- [Slug Generator](https://toolkraft.app/tools/slug-generator/): Turn titles into clean URL slugs.
+- [Lorem Ipsum](https://toolkraft.app/tools/lorem-ipsum/): Placeholder paragraphs, sentences or words.
+- [Text Diff](https://toolkraft.app/tools/text-diff/): Compare two versions of any text.
+- [Find & Replace](https://toolkraft.app/tools/find-replace/): Replace text with plain or regex search.
+- [Line Numbers](https://toolkraft.app/tools/line-numbers/): Add or remove line numbers.
+- [Whitespace Visualizer](https://toolkraft.app/tools/whitespace-visualizer/): Reveal tabs, NBSPs and invisible characters.
+- [Markdown to HTML](https://toolkraft.app/tools/markdown-to-html/): Convert Markdown to clean, sanitized HTML.
+- [HTML to Markdown](https://toolkraft.app/tools/html-to-markdown/): Convert HTML (sanitized first) into Markdown.
+- [Markdown TOC Generator](https://toolkraft.app/tools/markdown-toc/): Table of contents with GitHub-style anchors.
+- [Markdown Link Extractor](https://toolkraft.app/tools/markdown-link-extractor/): Every link, image and reference in a Markdown file.
+- [Markdown Formatter](https://toolkraft.app/tools/markdown-formatter/): Consistent headings, bullets and spacing.
+- [Duplicate Word Finder](https://toolkraft.app/tools/duplicate-word-finder/): Overused words and accidental doubles like “the the”.
+- [Repeated Phrase Finder](https://toolkraft.app/tools/repeated-phrase-finder/): Phrases you used more than once.
+- [Shuffle Lines](https://toolkraft.app/tools/shuffle-lines/): Randomize the order of lines.
+- [Trim Whitespace](https://toolkraft.app/tools/trim-whitespace/): Remove spaces at the start and end of every line.
+- [Remove Extra Spaces](https://toolkraft.app/tools/remove-extra-spaces/): Collapse runs of spaces into one.
+- [Strip HTML Tags](https://toolkraft.app/tools/strip-html-tags/): Plain text from HTML markup.
+- [Smart Quotes to Straight](https://toolkraft.app/tools/smart-quotes/): Replace curly quotes and apostrophes with straight ones.
+- [Extract Numbers](https://toolkraft.app/tools/extract-numbers/): Pull every number out of text.
+- [Extract Phone Numbers](https://toolkraft.app/tools/extract-phone-numbers/): Find phone numbers in text.
+- [CONSTANT_CASE](https://toolkraft.app/tools/constant-case/): Convert text to CONSTANT_CASE.
+- [dot.case](https://toolkraft.app/tools/dot-case/): Convert text to dot.case.
+- [path/case](https://toolkraft.app/tools/path-case/): Convert text to path/case.
+- [lowercase](https://toolkraft.app/tools/lowercase/): Convert text to lowercase.
+- [UPPERCASE](https://toolkraft.app/tools/uppercase/): Convert text to UPPERCASE.
+- [Title Case](https://toolkraft.app/tools/title-case/): Convert text to Title Case.
+- [Sentence case](https://toolkraft.app/tools/sentence-case/): Convert text to Sentence case.
+- [Sentence Counter](https://toolkraft.app/tools/sentence-counter/): Sentences, average length and readability.
+- [Paragraph Counter](https://toolkraft.app/tools/paragraph-counter/): How many paragraphs, words per paragraph.
+- [Line Counter](https://toolkraft.app/tools/line-counter/): Lines, blank lines and the longest line.
+- [Markdown Diff](https://toolkraft.app/tools/markdown-diff/): Compare two Markdown documents line by line.
+- [Fancy Text Generator](https://toolkraft.app/tools/fancy-text-generator/): 30 Unicode styles: bold, script, bubbles, upside-down, that paste anywhere.
+- [Bold Text Generator](https://toolkraft.app/tools/bold-text-generator/): 𝐁𝐨𝐥𝐝 Unicode text for posts and bios.
+- [Italic Text Generator](https://toolkraft.app/tools/italic-text-generator/): 𝘐𝘵𝘢𝘭𝘪𝘤 Unicode text that pastes anywhere.
+- [Cursive Text Generator](https://toolkraft.app/tools/cursive-text-generator/): 𝒮𝒸𝓇𝒾𝓅𝓉 and cursive Unicode letters.
+- [Strikethrough Text](https://toolkraft.app/tools/strikethrough-text/): S̶t̶r̶i̶k̶e̶ through text with combining marks.
+- [Upside Down Text](https://toolkraft.app/tools/upside-down-text/): Flip text upside down (ʇxǝʇ uʍop ǝpısdn).
+- [Small Caps Text](https://toolkraft.app/tools/small-caps-text/): sᴍᴀʟʟ ᴄᴀᴘs Unicode text.
+- [Bubble Text](https://toolkraft.app/tools/bubble-text/): Ⓒⓘⓡⓒⓛⓔⓓ and squared letters.
+- [Fancy Text to Plain Text](https://toolkraft.app/tools/fancy-to-plain-text/): Turn Unicode-styled text back into normal letters.
+### Design (38)
+- [Color Picker](https://toolkraft.app/tools/color-tools/): Pick and convert HEX, RGB, HSL and HSV.
+- [Palette Generator](https://toolkraft.app/tools/palette-generator/): Harmonies, shades, tints and full scales.
+- [Gradient Generator](https://toolkraft.app/tools/gradient-generator/): Linear, radial and conic CSS gradients.
+- [Shadow Generator](https://toolkraft.app/tools/css-shadow/): Layered CSS box-shadows with live preview.
+- [Border Radius](https://toolkraft.app/tools/border-radius/): Per-corner border-radius CSS.
+- [Contrast Checker](https://toolkraft.app/tools/contrast-checker/): WCAG 2 contrast ratio for text and UI.
+- [Type Scale](https://toolkraft.app/tools/type-scale/): Modular typographic scale as CSS.
+- [Font Pairing](https://toolkraft.app/tools/font-pairing/): Try heading and body font combinations.
+- [Font Preview](https://toolkraft.app/tools/font-inspector/): Preview local font files and type specimens.
+- [SVG Viewer](https://toolkraft.app/tools/svg-tools/): Preview and inspect SVG safely.
+- [SVG Optimizer](https://toolkraft.app/tools/svg-optimizer/): Minify SVG and strip editor metadata.
+- [SVG to PNG](https://toolkraft.app/tools/svg-to-png/): Rasterize SVG at any size.
+- [SVG Inspector](https://toolkraft.app/tools/svg-inspector/): viewBox, dimensions, elements and safety report.
+- [Spacing Calculator](https://toolkraft.app/tools/spacing-calculator/): px ⇄ rem and spacing scales as CSS tokens.
+- [Text Shadow Generator](https://toolkraft.app/tools/text-shadow-generator/): Layered, 3D and neo-brutal text shadows.
+- [Glassmorphism Generator](https://toolkraft.app/tools/glassmorphism-generator/): Frosted-glass cards with backdrop blur.
+- [Neumorphism Generator](https://toolkraft.app/tools/neumorphism-generator/): Soft UI surfaces: flat, concave, convex, pressed.
+- [Neo-Brutalism Generator](https://toolkraft.app/tools/neo-brutalism-generator/): Thick borders, hard shadows and tactile states.
+- [CSS Button Generator](https://toolkraft.app/tools/css-button-generator/): Solid, outline, soft and neo-brutal buttons with hover states.
+- [CSS Blob Generator](https://toolkraft.app/tools/css-blob-generator/): Organic blob shapes with pure border-radius.
+- [CSS Noise Generator](https://toolkraft.app/tools/css-noise-generator/): Grain texture as a tiny inline SVG.
+- [CSS clamp() Generator](https://toolkraft.app/tools/clamp-generator/): Fluid font sizes and spacing between two viewport widths.
+- [Responsive Font Calculator](https://toolkraft.app/tools/responsive-font-calculator/): Font size that scales with the viewport, as clamp().
+- [Color Blindness Simulator](https://toolkraft.app/tools/color-blindness-simulator/): See images and palettes as people with color vision deficiencies do.
+- [Background Generator](https://toolkraft.app/tools/background-generator/): Wallpapers: mesh, gradients, noise and patterns at any size.
+- [Mesh Gradient Generator](https://toolkraft.app/tools/mesh-gradient-generator/): Soft, blended multi-color gradients.
+- [Pattern Generator](https://toolkraft.app/tools/pattern-generator/): Dots, grids, stripes, waves, checks and geometric patterns.
+- [Noise Texture Generator](https://toolkraft.app/tools/noise-texture-generator/): Grainy textures as PNG.
+- [CSS Pattern Generator](https://toolkraft.app/tools/css-pattern-generator/): Patterns you can copy as pure CSS backgrounds.
+- [px ⇄ rem / em Converter](https://toolkraft.app/tools/px-to-rem/): Pixels to rem and em (and back) for any root size.
+- [Viewport Unit Calculator](https://toolkraft.app/tools/viewport-calculator/): vw, vh, vmin and vmax to pixels.
+- [8px Grid Calculator](https://toolkraft.app/tools/grid-calculator/): Snap sizes to an 8-point (or any) grid.
+- [Golden Ratio Calculator](https://toolkraft.app/tools/golden-ratio/): Split a size by φ and build a golden type scale.
+- [CSS Grid Generator](https://toolkraft.app/tools/css-grid-generator/): Visually configure CSS Grid columns, rows, and gaps and copy the CSS.
+- [Flexbox Playground](https://toolkraft.app/tools/flexbox-playground/): Test flex-direction, justify-content, align-items, and gap with live CSS.
+- [Tailwind Color Matcher](https://toolkraft.app/tools/tailwind-color-matcher/): Match any HEX color to the closest Tailwind CSS palette shade and class.
+- [SVG to React JSX Converter](https://toolkraft.app/tools/svg-to-jsx/): Convert raw SVG markup into React JSX/TSX component code.
+- [Mermaid Diagram Editor](https://toolkraft.app/tools/mermaid-editor/): Write Mermaid flowcharts & sequence diagrams with live SVG preview.
+### File (12)
+- [Batch Image Processor](https://toolkraft.app/tools/batch-images/): Resize, convert and compress many images to a ZIP.
+- [File Inspector](https://toolkraft.app/tools/file-inspector/): Type, signature, metadata and hex for any file.
+- [ZIP Extractor](https://toolkraft.app/tools/zip-tool/): Browse a ZIP and extract selected files.
+- [ZIP Creator](https://toolkraft.app/tools/zip-create/): Bundle files and folders into a ZIP.
+- [File Type Detector](https://toolkraft.app/tools/file-type-detector/): Identify a file by its contents, not its name.
+- [File Size Analyzer](https://toolkraft.app/tools/file-size-analyzer/): See what takes up space in a folder.
+- [Batch Rename](https://toolkraft.app/tools/batch-rename/): Rename many files with patterns, then download as ZIP.
+- [Duplicate File Finder](https://toolkraft.app/tools/duplicate-files/): Find identical files by content hash.
+- [File Compare](https://toolkraft.app/tools/file-compare/): Check whether two files are byte-for-byte identical.
+- [Folder Overview](https://toolkraft.app/tools/folder-inspector/): Count files by type across a dropped folder.
+- [Archive Browser](https://toolkraft.app/tools/zip-browser/): Look inside ZIP files without extracting.
+- [Hex Viewer](https://toolkraft.app/tools/hex-viewer/): Raw bytes of any file in hex and ASCII, with search and an inspector.
+### Utilities (85)
+- [Unix Timestamp](https://toolkraft.app/tools/unix-timestamp/): Current epoch time and conversions.
+- [Aspect Ratio Calculator](https://toolkraft.app/tools/aspect-ratio/): Calculate and scale dimensions by ratio.
+- [Scientific Calculator Pro](https://toolkraft.app/tools/scientific-calculator-pro/): Full scientific calculator: trig, logs, powers, roots, factorials, nCr, memory and history.
+- [Unit Converter](https://toolkraft.app/tools/unit-converter/): Length, mass, temperature, data, speed and more.
+- [Length Converter](https://toolkraft.app/tools/length-converter/): Convert length units instantly.
+- [Weight Converter](https://toolkraft.app/tools/weight-converter/): Convert weight units instantly.
+- [Temperature Converter](https://toolkraft.app/tools/temperature-converter/): Convert temperature units instantly.
+- [Speed Converter](https://toolkraft.app/tools/speed-converter/): Convert speed units instantly.
+- [Area Converter](https://toolkraft.app/tools/area-converter/): Convert area units instantly.
+- [Volume Converter](https://toolkraft.app/tools/volume-converter/): Convert volume units instantly.
+- [Bytes Converter](https://toolkraft.app/tools/bytes-converter/): Convert bytes units instantly.
+- [Percentage Calculator](https://toolkraft.app/tools/percentage-calculator/): Percent of, what percent, change and difference.
+- [Percentage Change](https://toolkraft.app/tools/percentage-change/): Increase or decrease between two values.
+- [Ratio Calculator](https://toolkraft.app/tools/ratio-calculator/): Simplify ratios and solve a : b = c : x.
+- [Compound Interest](https://toolkraft.app/tools/compound-interest/): Growth with contributions, year by year.
+- [CAGR Calculator](https://toolkraft.app/tools/cagr-calculator/): Compound annual growth rate between two values.
+- [Loan Calculator](https://toolkraft.app/tools/loan-calculator/): Monthly payment, total interest and amortization.
+- [EMI Calculator](https://toolkraft.app/tools/emi-calculator/): Equated monthly installment for any loan.
+- [Discount Calculator](https://toolkraft.app/tools/discount-calculator/): Sale price, savings and stacked discounts.
+- [Tip Calculator](https://toolkraft.app/tools/tip-calculator/): Tip and split the bill.
+- [Time Calculator](https://toolkraft.app/tools/time-calculator/): Add and subtract hours, minutes and seconds.
+- [Date Difference](https://toolkraft.app/tools/date-difference/): Days, weeks and business days between dates.
+- [Time Zone Converter](https://toolkraft.app/tools/timezone-converter/): Compare a moment across time zones.
+- [DPI & Print Size](https://toolkraft.app/tools/dpi-calculator/): Pixels, inches and DPI for printing.
+- [Resolution Calculator](https://toolkraft.app/tools/resolution-calculator/): Megapixels, aspect ratio and pixel density.
+- [Scientific Calculator](https://toolkraft.app/tools/scientific-calculator/): Trigonometry, logs, powers, factorials and history.
+- [Simple Interest](https://toolkraft.app/tools/simple-interest/): Interest on a principal without compounding.
+- [SIP Calculator](https://toolkraft.app/tools/sip-calculator/): Future value of a monthly investment plan.
+- [Inflation Calculator](https://toolkraft.app/tools/inflation-calculator/): Future cost and purchasing power over time.
+- [Savings Goal Calculator](https://toolkraft.app/tools/savings-goal/): How long until you reach a savings target.
+- [Rule of 72](https://toolkraft.app/tools/rule-of-72/): Years for an investment to double.
+- [Unit Price Comparison](https://toolkraft.app/tools/unit-price/): Which pack is better value per gram, ml or piece.
+- [VAT / GST / Sales Tax](https://toolkraft.app/tools/vat-calculator/): Add or remove tax from a price.
+- [Average Calculator](https://toolkraft.app/tools/average-calculator/): Mean, sum and count of a list of numbers.
+- [Weighted Average](https://toolkraft.app/tools/weighted-average/): Average where each value has a weight.
+- [Prime Number Checker](https://toolkraft.app/tools/prime-checker/): Is it prime? Prime factorization and the next prime.
+- [GCD & LCM Calculator](https://toolkraft.app/tools/gcd-lcm/): Greatest common divisor and least common multiple.
+- [Factorial Calculator](https://toolkraft.app/tools/factorial-calculator/): Exact n! for large numbers.
+- [Exponent & Root Calculator](https://toolkraft.app/tools/exponent-calculator/): Powers and nth roots.
+- [Logarithm Calculator](https://toolkraft.app/tools/logarithm-calculator/): log in any base, ln and log₂.
+- [Modulo Calculator](https://toolkraft.app/tools/modulo-calculator/): Modulo vs. remainder, and the integer quotient.
+- [Quadratic Equation Solver](https://toolkraft.app/tools/quadratic-solver/): Real and complex roots of ax² + bx + c.
+- [Fraction Calculator](https://toolkraft.app/tools/fraction-calculator/): Add, subtract, multiply and divide fractions.
+- [Split Bill Calculator](https://toolkraft.app/tools/split-bill/): Split a bill and tip between people.
+- [Proportion Calculator](https://toolkraft.app/tools/proportion-calculator/): Solve a : b = c : x and simplify ratios.
+- [Mortgage Calculator](https://toolkraft.app/tools/mortgage-calculator/): Monthly payment, total interest and amortization.
+- [World Clock](https://toolkraft.app/tools/world-clock/): Current time across cities and time zones.
+- [QR Code Generator](https://toolkraft.app/tools/qr-generator/): Links, text, Wi-Fi, contacts and more, PNG or SVG.
+- [Wi-Fi QR Code](https://toolkraft.app/tools/wifi-qr/): Let guests join your Wi-Fi by scanning.
+- [Contact QR Code (vCard)](https://toolkraft.app/tools/vcard-qr/): A scannable business card.
+- [QR Code Scanner](https://toolkraft.app/tools/qr-scanner/): Read QR codes from images, screenshots or your camera.
+- [Barcode Generator](https://toolkraft.app/tools/barcode-generator/): Code 128, EAN-13, UPC-A, EAN-8 and Code 39.
+- [EAN-13 Barcode](https://toolkraft.app/tools/ean-barcode/): Retail product barcodes with automatic check digit.
+- [UPC-A Barcode](https://toolkraft.app/tools/upc-barcode/): US/Canada retail barcodes.
+- [Week Number](https://toolkraft.app/tools/week-number/): ISO week number, day of year and week date ranges.
+- [ISO 8601 Formatter](https://toolkraft.app/tools/iso-8601-formatter/): A date in ISO 8601, RFC 2822, Unix and more.
+- [Relative Time](https://toolkraft.app/tools/relative-time/): “3 days ago” or “in 2 hours” for any date.
+- [Countdown](https://toolkraft.app/tools/countdown-timer/): Live countdown to (or time since) any date.
+- [Duration Calculator](https://toolkraft.app/tools/duration-calculator/): Add durations like 1h 30m + 2:20:00, convert to ISO 8601.
+- [Working Days Calculator](https://toolkraft.app/tools/working-days/): Business days between dates, skipping weekends and holidays.
+- [Add / Subtract Days](https://toolkraft.app/tools/add-days/): The date N days before or after another.
+- [Random Number Generator](https://toolkraft.app/tools/random-number/): Secure random numbers in any range, unique or sorted.
+- [Random Color Generator](https://toolkraft.app/tools/random-color/): Random colors with HEX, RGB and HSL.
+- [Random Name Generator](https://toolkraft.app/tools/random-name/): Made-up names and usernames for testing.
+- [Random Picker](https://toolkraft.app/tools/random-picker/): Pick winners or shuffle a list fairly.
+- [Dice Roller & Coin Flip](https://toolkraft.app/tools/dice-roller/): Roll any dice (d4–d100) or flip a coin.
+- [Number Base Converter](https://toolkraft.app/tools/number-base-converter/): Binary, octal, decimal, hex and any base 2–36, any size.
+- [Roman Numeral Converter](https://toolkraft.app/tools/roman-numerals/): Numbers to Roman numerals and back (1–3999).
+- [Number to Words](https://toolkraft.app/tools/number-to-words/): Write any number out in English words.
+- [Amount in Words (Cheque Writer)](https://toolkraft.app/tools/amount-in-words/): Money amounts written out for cheques and invoices.
+- [Stopwatch](https://toolkraft.app/tools/stopwatch/): Precise stopwatch with lap times.
+- [Countdown Timer](https://toolkraft.app/tools/timer/): Minutes-and-seconds timer with an alarm.
+- [Pomodoro Timer](https://toolkraft.app/tools/pomodoro-timer/): Focus and break rounds (25/5/15) with sound.
+- [BMI Calculator](https://toolkraft.app/tools/bmi-calculator/): Body mass index and the healthy weight range for your height.
+- [Calorie Calculator (TDEE)](https://toolkraft.app/tools/calorie-calculator/): Daily calories to maintain, lose or gain weight.
+- [Age Calculator](https://toolkraft.app/tools/age-calculator/): Exact age in years, months and days, and the next birthday.
+- [Fuel Cost Calculator](https://toolkraft.app/tools/fuel-cost-calculator/): Trip fuel cost from distance, economy and price.
+- [Electricity Cost Calculator](https://toolkraft.app/tools/electricity-cost-calculator/): Running cost of a device per day, month and year.
+- [Running Pace Calculator](https://toolkraft.app/tools/pace-calculator/): Pace, speed and race-time predictions.
+- [Quick Whiteboard Sketchpad](https://toolkraft.app/tools/whiteboard-sketch/): Fast local canvas whiteboard for quick sketches with PNG export.
+- [Work Hours & Break Calculator](https://toolkraft.app/tools/work-hours-calculator/): Calculate net shift hours, unpaid break deductions, overtime, and estimated pay.
+- [Business Days Calculator](https://toolkraft.app/tools/business-days-calculator/): Add or subtract working days from any start date while skipping weekends.
+- [Global Meeting Time Planner](https://toolkraft.app/tools/meeting-time-planner/): Compare overlapping working hours across global IANA time zones.
+- [Decimal Time Converter](https://toolkraft.app/tools/decimal-time-converter/): Convert HH:MM:SS durations to decimal hours and back for timesheets.
+- [Sleep Cycle Calculator](https://toolkraft.app/tools/sleep-cycle-calculator/): Find optimal bedtimes in 90-minute sleep cycles for your target wake time.
+### Business (24)
+- [Invoice Generator](https://toolkraft.app/tools/invoice-generator/): Professional invoices with line items, tax and discounts, saved as PDF.
+- [Receipt Generator](https://toolkraft.app/tools/receipt-generator/): Payment receipts as printable PDFs.
+- [Quote / Estimate Generator](https://toolkraft.app/tools/quote-generator/): Price quotes with validity dates.
+- [Simple Bill Generator](https://toolkraft.app/tools/bill-generator/): A quick bill for a customer.
+- [Expense Report](https://toolkraft.app/tools/expense-report/): Itemized expenses for reimbursement.
+- [Packing Slip](https://toolkraft.app/tools/packing-slip/): Shipment contents without prices.
+- [Profit Margin Calculator](https://toolkraft.app/tools/profit-margin/): Margin, markup and profit from cost and price.
+- [Markup Calculator](https://toolkraft.app/tools/markup-calculator/): Selling price from cost and markup.
+- [Break-even Calculator](https://toolkraft.app/tools/break-even-calculator/): Units and revenue needed to cover costs.
+- [Revenue Calculator](https://toolkraft.app/tools/revenue-calculator/): Revenue now and projected with monthly growth.
+- [Commission Calculator](https://toolkraft.app/tools/commission-calculator/): Sales commission and total earnings.
+- [Hourly ↔ Annual Salary](https://toolkraft.app/tools/salary-calculator/): Convert between hourly, weekly, monthly and yearly pay.
+- [ROI Calculator](https://toolkraft.app/tools/roi-calculator/): Return on investment, with annualized return.
+- [ROAS Calculator](https://toolkraft.app/tools/roas-calculator/): Return on ad spend.
+- [Conversion Rate Calculator](https://toolkraft.app/tools/conversion-rate/): Conversions as a share of visitors.
+- [CTR Calculator](https://toolkraft.app/tools/ctr-calculator/): Click-through rate from impressions and clicks.
+- [CPM Calculator](https://toolkraft.app/tools/cpm-calculator/): Cost per thousand impressions.
+- [CPC Calculator](https://toolkraft.app/tools/cpc-calculator/): Cost per click.
+- [Timesheet to Invoice](https://toolkraft.app/tools/invoice-hours/): Turn hours × rate into an invoice.
+- [Purchase Order Generator](https://toolkraft.app/tools/purchase-order/): Purchase orders to send to suppliers.
+- [Proforma Invoice](https://toolkraft.app/tools/proforma-invoice/): A preliminary invoice for quotes and customs.
+- [Credit Note](https://toolkraft.app/tools/credit-note/): Credit notes for refunds and invoice corrections.
+- [Freelance Rate Calculator](https://toolkraft.app/tools/freelance-rate-calculator/): Hourly and day rate from your income goal, costs and tax.
+- [ATS Resume Builder](https://toolkraft.app/tools/resume-builder/): Build a clean, ATS-friendly resume locally and print or save as PDF.
+### Social (17)
+- [Social Image Maker](https://toolkraft.app/tools/social-image-maker/): Post images for every platform, photo, background, headline.
+- [Social Image Resizer](https://toolkraft.app/tools/social-image-resizer/): Fit a photo to any platform size with safe areas.
+- [Instagram Post (1080×1080)](https://toolkraft.app/tools/instagram-post-image/): Square posts.
+- [Instagram Story (1080×1920)](https://toolkraft.app/tools/instagram-story-image/): Stories and Reels covers with safe areas.
+- [X / Twitter Post Image (1600×900)](https://toolkraft.app/tools/x-post-image/): In-feed images that don’t get cropped.
+- [X / Twitter Header (1500×500)](https://toolkraft.app/tools/x-header-image/): Profile header with avatar overlap guide.
+- [LinkedIn Post (1200×627)](https://toolkraft.app/tools/linkedin-post-image/): Feed images and article covers.
+- [LinkedIn Banner (1584×396)](https://toolkraft.app/tools/linkedin-banner-image/): Profile background banner.
+- [YouTube Thumbnail (1280×720)](https://toolkraft.app/tools/youtube-thumbnail-image/): Bold thumbnails with big readable text.
+- [YouTube Banner (2560×1440)](https://toolkraft.app/tools/youtube-banner-image/): Channel art with the TV/desktop/mobile safe area.
+- [Open Graph Image (1200×630)](https://toolkraft.app/tools/og-image-maker/): Link-preview images for websites and blogs.
+- [Profile Picture Maker](https://toolkraft.app/tools/profile-picture-maker/): Square or round avatars from any photo.
+- [Social Character Counter](https://toolkraft.app/tools/social-character-counter/): Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS.
+- [Caption Formatter](https://toolkraft.app/tools/caption-formatter/): Instagram-safe line breaks and tidy hashtags.
+- [Line Break Formatter](https://toolkraft.app/tools/line-break-formatter/): Keep blank lines in Instagram and LinkedIn posts.
+- [Hashtag Formatter](https://toolkraft.app/tools/hashtag-formatter/): Turn words into clean, unique #CamelCase hashtags.
+- [Thread Splitter](https://toolkraft.app/tools/thread-splitter/): Split long text into numbered posts for X, Threads, Bluesky or Mastodon.
+### Security (21)
+- [Password Generator](https://toolkraft.app/tools/password-generator/): Strong random passwords with entropy estimate.
+- [Passphrase Generator](https://toolkraft.app/tools/passphrase-generator/): Memorable multi-word passphrases.
+- [Random String Generator](https://toolkraft.app/tools/random-string/): Random strings from any character set.
+- [Secret Key Generator](https://toolkraft.app/tools/secret-generator/): 256-bit keys as hex, Base64 or Base64URL.
+- [EXIF Viewer](https://toolkraft.app/tools/exif-viewer/): See exactly what your photos reveal.
+- [EXIF Remover](https://toolkraft.app/tools/exif-remover/): Remove location and camera data from photos.
+- [Text Redactor](https://toolkraft.app/tools/text-redactor/): Black out emails, phone numbers, cards and names.
+- [Token Inspector](https://toolkraft.app/tools/jwt-inspect/): Check a JWT’s claims and expiry before using it.
+- [Random Hex Generator](https://toolkraft.app/tools/random-hex/): Secure random hexadecimal strings.
+- [Random Base64 / Key Generator](https://toolkraft.app/tools/random-base64/): Secure random bytes as hex, Base64 and Base64URL.
+- [PIN Generator](https://toolkraft.app/tools/pin-generator/): Random numeric PINs.
+- [File Hash / Checksum](https://toolkraft.app/tools/file-hash/): SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads.
+- [Encrypt File](https://toolkraft.app/tools/encrypt-file/): Lock any file with a password (AES-256-GCM).
+- [Decrypt File](https://toolkraft.app/tools/decrypt-file/): Open a .enc file encrypted with Encrypt File.
+- [Encrypt Text](https://toolkraft.app/tools/encrypt-text/): Turn a message into password-protected Base64.
+- [Decrypt Text](https://toolkraft.app/tools/decrypt-text/): Read a message encrypted with Encrypt Text.
+- [2FA Code Generator (TOTP)](https://toolkraft.app/tools/totp-generator/): Live authenticator codes from a secret or otpauth:// link, plus setup QR codes.
+- [Key Pair Generator](https://toolkraft.app/tools/key-pair-generator/): Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK.
+- [SSH Key Generator](https://toolkraft.app/tools/ssh-key-generator/): id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub.
+- [RSA Key Generator](https://toolkraft.app/tools/rsa-key-generator/): 2048–4096-bit RSA keys in PEM (SPKI / PKCS#8).
+- [CSP Header Builder](https://toolkraft.app/tools/csp-header-builder/): Build and copy a Content-Security-Policy HTTP security header.
+### Media (42)
+- [Audio Inspector](https://toolkraft.app/tools/audio-inspector/): Format, duration, sample rate, tags and waveform.
+- [Waveform Viewer](https://toolkraft.app/tools/audio-waveform/): Render a waveform image for any audio file.
+- [Audio Trimmer](https://toolkraft.app/tools/audio-trimmer/): Cut a section of audio and save it as WAV.
+- [Video Metadata](https://toolkraft.app/tools/video-inspector/): Duration, resolution and frame preview.
+- [Video Frame Extractor](https://toolkraft.app/tools/video-frames/): Save frames at any time or interval as images.
+- [Video Thumbnails](https://toolkraft.app/tools/video-thumbnails/): A grid of evenly spaced thumbnails from a video.
+- [Video to GIF](https://toolkraft.app/tools/video-to-gif/): Turn a short clip into an animated GIF.
+- [GIF Frame Extractor](https://toolkraft.app/tools/gif-frames/): Split an animated GIF into individual frames.
+- [Audio Spectrogram](https://toolkraft.app/tools/audio-spectrogram/): See frequencies over time; find the dominant pitch.
+- [Extract Audio from Video](https://toolkraft.app/tools/extract-audio/): Save a video’s soundtrack as WAV (trim and fade optional).
+- [Change Audio Volume](https://toolkraft.app/tools/audio-volume/): Make audio louder or quieter, with fades.
+- [Audio Fade In / Out](https://toolkraft.app/tools/audio-fade/): Add smooth fades to a clip.
+- [Trim Video](https://toolkraft.app/tools/video-trim/): Cut a clip out of a video and save it (re-encoded in real time).
+- [Crop Video](https://toolkraft.app/tools/video-crop/): Crop to 1:1, 9:16, 4:5 or 16:9.
+- [Compress Video](https://toolkraft.app/tools/video-compress/): Smaller video by lowering resolution and bitrate.
+- [Resize Video](https://toolkraft.app/tools/video-resize/): Scale a video down to any size.
+- [Remove Audio from Video](https://toolkraft.app/tools/mute-video/): A silent copy of your video.
+- [Images to GIF](https://toolkraft.app/tools/gif-maker-media/): Turn a set of images into an animated GIF.
+- [Screen Recorder](https://toolkraft.app/tools/screen-recorder/): Record your screen, a window or a tab, with mic and system audio.
+- [Webcam Recorder](https://toolkraft.app/tools/webcam-recorder/): Record video from your camera and microphone.
+- [Voice Recorder](https://toolkraft.app/tools/voice-recorder/): Record audio from your microphone, save as WebM/M4A or WAV.
+- [Webcam Photo](https://toolkraft.app/tools/webcam-photo/): Take photos with your camera, with a countdown.
+- [Change Audio Speed](https://toolkraft.app/tools/audio-speed/): Speed up or slow down audio (pitch follows, like a tape).
+- [Change Tempo (Keep Pitch)](https://toolkraft.app/tools/audio-tempo/): Faster or slower audio without the chipmunk effect.
+- [Pitch Shifter](https://toolkraft.app/tools/audio-pitch/): Shift pitch up or down in semitones, keeping the length.
+- [Reverse Audio](https://toolkraft.app/tools/reverse-audio/): Play a recording backwards.
+- [Normalize Audio](https://toolkraft.app/tools/normalize-audio/): Raise the level so the loudest peak hits a target.
+- [Remove Silence](https://toolkraft.app/tools/remove-silence/): Cut long pauses and trim silent starts and ends.
+- [Stereo ↔ Mono](https://toolkraft.app/tools/stereo-to-mono/): Mix to mono, duplicate to stereo, swap or extract channels.
+- [Audio to WAV Converter](https://toolkraft.app/tools/audio-converter/): Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate).
+- [Audio Joiner](https://toolkraft.app/tools/audio-joiner/): Merge several audio files into one, with gaps or crossfades.
+- [Tone Generator](https://toolkraft.app/tools/tone-generator/): Sine, square, saw and triangle tones at any frequency.
+- [White / Pink / Brown Noise](https://toolkraft.app/tools/noise-generator/): Noise for focus, sleep or acoustic testing.
+- [Frequency Sweep](https://toolkraft.app/tools/frequency-sweep/): A tone gliding from low to high, test speakers and hearing.
+- [Binaural Beats](https://toolkraft.app/tools/binaural-beats/): Slightly different tones in each ear (headphones).
+- [DTMF Tone Generator](https://toolkraft.app/tools/dtmf-generator/): Telephone keypad tones for any number.
+- [Metronome](https://toolkraft.app/tools/metronome/): Accurate clicks with accents, 30–260 BPM.
+- [Rotate / Flip Video](https://toolkraft.app/tools/video-rotate/): Turn a sideways video upright or mirror it.
+- [Change Video Speed](https://toolkraft.app/tools/video-speed/): Speed up or slow down a video (audio pitch is kept).
+- [Video Converter (WebM / MP4)](https://toolkraft.app/tools/video-converter/): Re-encode a video to WebM or MP4, whatever this browser can encode.
+- [SRT Subtitle Time Shifter](https://toolkraft.app/tools/srt-subtitle-editor/): Shift and resync SRT subtitle timestamps forward or backward in milliseconds.
+- [VTT ↔ SRT Converter](https://toolkraft.app/tools/vtt-to-srt/): Convert WebVTT (.vtt) subtitles to SubRip (.srt) and back locally.

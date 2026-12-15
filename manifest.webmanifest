@@ -1,0 +1,16 @@
+{
+  "name": "Tool Kraft | 100% Client-Side Utility Tools",
+  "short_name": "Tool Kraft",
+  "description": "576 free, fast, client-side web utility tools for developers and creators.",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#FFE135",
+  "background_color": "#F7F7F5",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
