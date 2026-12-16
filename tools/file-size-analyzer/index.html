@@ -22,9 +22,10 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does file type detection work?", "acceptedAnswer": {"@type": "Answer", "text": "File Inspector reads the first bytes of your file locally to spot PNG, JPEG, PDF, and ZIP magic headers."}}, {"@type": "Question", "name": "Can I create a ZIP without uploading?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The ZIP builder packages selected files in browser memory and downloads a standard .zip file."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self' https://*.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'" />
   <link rel="stylesheet" href="../../fonts/fonts.css" />
   <link rel="stylesheet" href="../../styles.css?v=12" />
+  <script src="../../js/vendor/posthog-init.js" defer></script>
 </head>
 <body data-tool-id="file-size-analyzer">
   <header class="navbar">

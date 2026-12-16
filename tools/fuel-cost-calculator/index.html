@@ -22,9 +22,10 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate are the calculations in Fuel Cost Calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Conversions and date math run directly in JavaScript using standard formulas and your browser Intl API."}}, {"@type": "Question", "name": "Does this calculator require an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "Once loaded, all unit conversions, time math, and timers run offline."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self' https://*.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'" />
   <link rel="stylesheet" href="../../fonts/fonts.css" />
   <link rel="stylesheet" href="../../styles.css?v=12" />
+  <script src="../../js/vendor/posthog-init.js" defer></script>
 </head>
 <body data-tool-id="fuel-cost-calculator">
   <header class="navbar">

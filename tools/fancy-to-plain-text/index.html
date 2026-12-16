@@ -22,9 +22,10 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is pasted text stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Text stays in the active tab only and clears when you close or reload the page."}}, {"@type": "Question", "name": "How long can the input text be?", "acceptedAnswer": {"@type": "Answer", "text": "You can process articles, logs, or lists as large as your browser textarea comfortably handles."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self' https://*.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'" />
   <link rel="stylesheet" href="../../fonts/fonts.css" />
   <link rel="stylesheet" href="../../styles.css?v=12" />
+  <script src="../../js/vendor/posthog-init.js" defer></script>
 </head>
 <body data-tool-id="fancy-to-plain-text">
   <header class="navbar">

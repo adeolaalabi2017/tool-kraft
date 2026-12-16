@@ -22,9 +22,10 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which image formats can I use?", "acceptedAnswer": {"@type": "Answer", "text": "You can load PNG, JPEG, WebP, GIF, or SVG files supported by your browser and export to PNG, JPEG, or WebP."}}, {"@type": "Question", "name": "Does compressing or editing upload my photos?", "acceptedAnswer": {"@type": "Answer", "text": "No. All pixel operations run locally on an HTML5 Canvas element."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self' https://*.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'" />
   <link rel="stylesheet" href="../../fonts/fonts.css" />
   <link rel="stylesheet" href="../../styles.css?v=12" />
+  <script src="../../js/vendor/posthog-init.js" defer></script>
 </head>
 <body data-tool-id="gif-to-png">
   <header class="navbar">

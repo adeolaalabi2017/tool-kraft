@@ -30,6 +30,7 @@ const ASSETS = [
   './js/vendor/pdfjs/pdf.worker.min.mjs',
   './js/vendor/qrcode.esm.js',
   './js/vendor/mermaid.min.js',
+  './js/vendor/posthog-init.js',
   './fonts/fonts.css',
   './fonts/inter-latin.woff2',
   './fonts/inter-latin-ext.woff2',

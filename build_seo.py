@@ -13,20 +13,25 @@ BASE_URL = "https://toolkraft.app"
 # Content-Security-Policy applied to every generated page. Everything is
 # same-origin (app JS, vendored vendor libraries, self-hosted fonts); blob:
 # and data: are needed for in-browser file previews and canvas output.
+# PostHog (web analytics, EU): script loads from *.posthog.com CDN subdomains
+# (they rotate; docs recommend the wildcard) and events go to eu.i.posthog.com.
 CSP_POLICY = (
     "default-src 'self'; "
-    "script-src 'self'; "
+    "script-src 'self' https://*.posthog.com; "
     "style-src 'self' 'unsafe-inline'; "
     "img-src 'self' data: blob:; "
     "media-src 'self' blob:; "
     "font-src 'self'; "
     "worker-src 'self' blob:; "
-    "connect-src 'self'; "
+    "connect-src 'self' https://*.posthog.com; "
     "object-src 'none'; "
     "base-uri 'none'; "
     "form-action 'none'"
 )
 CSP_META = f'<meta http-equiv="Content-Security-Policy" content="{CSP_POLICY}" />'
+# PostHog loader lives in a local file so script-src can stay free of
+# 'unsafe-inline' (an inline snippet would be blocked by this CSP).
+POSTHOG_SCRIPT_TAG = '<script src="{prefix}js/vendor/posthog-init.js" defer></script>'
 
 # 5x7 crisp bitmap font for generating og-image.png without external libs
 FONT_5X7 = {
@@ -456,6 +461,7 @@ def main() -> None:
   {CSP_META}
   <link rel="stylesheet" href="../fonts/fonts.css" />
   <link rel="stylesheet" href="../styles.css?v=12" />
+  <script src="../js/vendor/posthog-init.js" defer></script>
 </head>
 <body>
 {nav_html("../", cid)}
@@ -557,6 +563,7 @@ def main() -> None:
   {CSP_META}
   <link rel="stylesheet" href="../../fonts/fonts.css" />
   <link rel="stylesheet" href="../../styles.css?v=12" />
+  <script src="../../js/vendor/posthog-init.js" defer></script>
 </head>
 <body data-tool-id="{html.escape(tid)}">
 {nav_html("../../", cid)}
@@ -645,6 +652,7 @@ def main() -> None:
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   {CSP_META}
   <link rel="stylesheet" href="../../styles.css?v=12" />
+  <script src="../../js/vendor/posthog-init.js" defer></script>
 </head>
 <body>
 {nav_html("../../")}
@@ -689,6 +697,7 @@ def main() -> None:
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   {CSP_META}
   <link rel="stylesheet" href="../styles.css?v=12" />
+  <script src="../js/vendor/posthog-init.js" defer></script>
 </head>
 <body>
 {nav_html("../")}
