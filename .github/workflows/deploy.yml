@@ -1,0 +1,54 @@
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install dependencies
+        run: bun install
+
+      - name: Build site
+        run: python3 build_seo.py
+
+      - name: Assemble dist/
+        run: |
+          rm -rf dist && mkdir dist
+          rsync -a \
+            --exclude .git \
+            --exclude .gitignore \
+            --exclude build_seo.py \
+            --exclude anti-slop \
+            --exclude tests \
+            --exclude DESIGN.md \
+            --exclude wrangler.jsonc \
+            --exclude wrangler.toml \
+            --exclude node_modules \
+            --exclude '.env*' \
+            --exclude .wrangler \
+            --exclude .github \
+            --exclude dist \
+            ./ dist/
+
+      - name: Deploy to Cloudflare Workers
+        run: bunx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 96e650cbe6d5dc690560d049f857e596
