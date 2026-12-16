@@ -1,0 +1,9 @@
+{
+  "name": "tool-kraft",
+  "private": true,
+  "description": "Tool Kraft: 100% client-side Neo-Brutalist utility workbench. All libraries are vendored under js/vendor/; there are no runtime dependencies.",
+  "scripts": {
+    "build": "python3 build_seo.py",
+    "deploy": "python3 build_seo.py && bunx wrangler deploy"
+  }
+}
