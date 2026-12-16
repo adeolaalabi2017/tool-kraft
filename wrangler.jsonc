@@ -1,0 +1,15 @@
+{
+  // Cloudflare Worker serving the Tool Kraft static site.
+  // No account_id, no secrets: wrangler reads credentials from local auth.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "tool-kraft",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "toolkraft.cc", "custom_domain": true }
+  ]
+}
