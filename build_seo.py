@@ -835,17 +835,12 @@ def patch_adsense_index() -> None:
         count=1,
     )
     if ADSENSE_TAG:
-        if ADSENSE_MARKER in page:
-            return
-        anchor = '<script src="js/vendor/posthog-init.js" defer></script>'
-        if anchor not in page:
-            raise SystemExit("adsense: posthog anchor not found in index.html")
-        page = page.replace(
-            anchor, anchor + "\n  " + ADSENSE_TAG, 1
-        )
-    else:
         if ADSENSE_MARKER not in page:
-            return
+            anchor = '<script src="js/vendor/posthog-init.js" defer></script>'
+            if anchor not in page:
+                raise SystemExit("adsense: posthog anchor not found in index.html")
+            page = page.replace(anchor, anchor + "\n  " + ADSENSE_TAG, 1)
+    elif ADSENSE_MARKER in page:
         page = re.sub(
             r"\n  <!-- adsense-loader -->.*?</script>",
             "",
