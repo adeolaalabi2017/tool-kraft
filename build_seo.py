@@ -1,5 +1,6 @@
 import html
 import json
+import os
 import re
 import struct
 import xml.etree.ElementTree as ET
@@ -15,15 +16,32 @@ BASE_URL = "https://toolkraft.app"
 # and data: are needed for in-browser file previews and canvas output.
 # PostHog (web analytics, EU): script loads from *.posthog.com CDN subdomains
 # (they rotate; docs recommend the wildcard) and events go to eu.i.posthog.com.
+# AdSense (when enabled via the ADSENSE_CLIENT build env variable): the loader
+# comes from pagead2.googlesyndication.com, ad creatives iframe in from
+# doubleclick/googlesyndication/adtrafficquality/fundingchoices hosts.
 CSP_POLICY = (
     "default-src 'self'; "
-    "script-src 'self' https://*.posthog.com; "
+    "script-src 'self' https://*.posthog.com "
+    "https://pagead2.googlesyndication.com "
+    "https://*.adtrafficquality.google "
+    "https://fundingchoicesmessages.google.com; "
     "style-src 'self' 'unsafe-inline'; "
-    "img-src 'self' data: blob:; "
+    "img-src 'self' data: blob: "
+    "https://*.googlesyndication.com "
+    "https://*.doubleclick.net; "
     "media-src 'self' blob:; "
     "font-src 'self'; "
     "worker-src 'self' blob:; "
-    "connect-src 'self' https://*.posthog.com; "
+    "frame-src 'self' "
+    "https://googleads.g.doubleclick.net "
+    "https://tpc.googlesyndication.com "
+    "https://*.adtrafficquality.google "
+    "https://fundingchoicesmessages.google.com; "
+    "connect-src 'self' https://*.posthog.com "
+    "https://pagead2.googlesyndication.com "
+    "https://*.adtrafficquality.google "
+    "https://fundingchoicesmessages.google.com "
+    "https://*.doubleclick.net; "
     "object-src 'none'; "
     "base-uri 'none'; "
     "form-action 'none'"
@@ -32,6 +50,19 @@ CSP_META = f'<meta http-equiv="Content-Security-Policy" content="{CSP_POLICY}" /
 # PostHog loader lives in a local file so script-src can stay free of
 # 'unsafe-inline' (an inline snippet would be blocked by this CSP).
 POSTHOG_SCRIPT_TAG = '<script src="{prefix}js/vendor/posthog-init.js" defer></script>'
+# AdSense is opt-in: the loader is only baked into pages when the
+# ADSENSE_CLIENT build-time env variable holds the publisher ID (e.g.
+# ca-pub-XXXX). The publisher ID is public by design (it ships in the
+# loader URL anyway), so no secret is involved here.
+ADSENSE_CLIENT = os.environ.get("ADSENSE_CLIENT", "").strip()
+ADSENSE_MARKER = "<!-- adsense-loader -->"
+ADSENSE_TAG = (
+    f'{ADSENSE_MARKER}<script async '
+    f'src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+    f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'
+    if ADSENSE_CLIENT
+    else ""
+)
 
 # 5x7 crisp bitmap font for generating og-image.png without external libs
 FONT_5X7 = {
@@ -461,7 +492,7 @@ def main() -> None:
   {CSP_META}
   <link rel="stylesheet" href="../fonts/fonts.css" />
   <link rel="stylesheet" href="../styles.css?v=12" />
-  <script src="../js/vendor/posthog-init.js" defer></script>
+  <script src="../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
 {nav_html("../", cid)}
@@ -563,7 +594,7 @@ def main() -> None:
   {CSP_META}
   <link rel="stylesheet" href="../../fonts/fonts.css" />
   <link rel="stylesheet" href="../../styles.css?v=12" />
-  <script src="../../js/vendor/posthog-init.js" defer></script>
+  <script src="../../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body data-tool-id="{html.escape(tid)}">
 {nav_html("../../", cid)}
@@ -652,7 +683,7 @@ def main() -> None:
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   {CSP_META}
   <link rel="stylesheet" href="../../styles.css?v=12" />
-  <script src="../../js/vendor/posthog-init.js" defer></script>
+  <script src="../../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
 {nav_html("../../")}
@@ -697,7 +728,7 @@ def main() -> None:
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   {CSP_META}
   <link rel="stylesheet" href="../styles.css?v=12" />
-  <script src="../js/vendor/posthog-init.js" defer></script>
+  <script src="../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
 {nav_html("../")}
@@ -777,10 +808,43 @@ def main() -> None:
 """
     (ROOT / "llms-full.txt").write_text(llms_full, encoding="utf-8")
 
+    patch_adsense_index()
+
     print("Generated tool pages:", len(tools))
     print("Generated category pages:", len([c for c in categories if c["id"] != "all"]))
     print("Sitemap <url> count:", len(tree))
     print("Sitemap has #:", "#" in sitemap_xml)
+
+
+def patch_adsense_index() -> None:
+    """Keep the hand-written root index.html in sync with the AdSense gate.
+
+    Root index.html is not generated, so the build rewrites its loader block:
+    ADSENSE_CLIENT set -> the loader tag is present; unset -> it is stripped.
+    Idempotent either way, so the repo copy stays the untagged source of truth.
+    """
+    index_path = ROOT / "index.html"
+    page = index_path.read_text(encoding="utf-8")
+    if ADSENSE_TAG:
+        if ADSENSE_MARKER in page:
+            return
+        anchor = '<script src="js/vendor/posthog-init.js" defer></script>'
+        if anchor not in page:
+            raise SystemExit("adsense: posthog anchor not found in index.html")
+        page = page.replace(
+            anchor, anchor + "\n  " + ADSENSE_TAG, 1
+        )
+    else:
+        if ADSENSE_MARKER not in page:
+            return
+        page = re.sub(
+            r"\n  <!-- adsense-loader -->.*?</script>",
+            "",
+            page,
+            count=1,
+            flags=re.DOTALL,
+        )
+    index_path.write_text(page, encoding="utf-8")
 
 
 if __name__ == "__main__":

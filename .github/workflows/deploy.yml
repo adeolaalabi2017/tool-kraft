@@ -27,6 +27,10 @@ jobs:
 
       - name: Build site
         run: python3 build_seo.py
+        env:
+          # Public AdSense publisher ID; gates the adsbygoogle loader at
+          # build time (pages have no loader when this is unset).
+          ADSENSE_CLIENT: ca-pub-8735412732348180
 
       - name: Assemble dist/
         run: |
