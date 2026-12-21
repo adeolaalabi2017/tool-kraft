@@ -27,7 +27,7 @@ export function render(tool) {
     <div id="scStats" class="stat-grid"></div>
     <div class="row-2">
       <div><label class="field-label">UTM Source</label><input id="scSrc" class="input" value="twitter" /></div>
-      <div><label class="field-label">Base URL</label><input id="scUrl" class="input" value="https://toolkraft.app" /></div>
+      <div><label class="field-label">Base URL</label><input id="scUrl" class="input" value="https://toolkraft.cc" /></div>
     </div>
     <div class="modal-actions">
       <input id="scUtm" class="input" readonly style="flex:1;" />
@@ -64,7 +64,7 @@ export function mount(el, tool, { copyText }) {
       <div class="stat-box"><span>Instagram (2200)</span><strong>${2200 - len} left</strong></div>
     `;
     try {
-      const u = new URL(url.value.trim() || 'https://toolkraft.app');
+      const u = new URL(url.value.trim() || 'https://toolkraft.cc');
       u.searchParams.set('utm_source', src.value.trim() || 'social');
       utm.value = u.toString();
     } catch { utm.value = 'Enter valid URL'; }

@@ -29,7 +29,7 @@ function modeForUtil(id) {
 export function render(tool, init) {
   const mode = modeForUtil(tool.id);
   if (mode === 'qr') {
-    const val = typeof init === 'string' && init.trim() ? init.trim() : (tool.id === 'wifi-qr' ? 'WIFI:T:WPA;S:MyNetwork;P:MyPassword;;' : 'https://toolkraft.app');
+    const val = typeof init === 'string' && init.trim() ? init.trim() : (tool.id === 'wifi-qr' ? 'WIFI:T:WPA;S:MyNetwork;P:MyPassword;;' : 'https://toolkraft.cc');
     return `
       <label class="field-label">Text, URL, or Wi-Fi String</label>
       <input id="utIn" class="input" value="${val.replace(/"/g, '&quot;')}" />

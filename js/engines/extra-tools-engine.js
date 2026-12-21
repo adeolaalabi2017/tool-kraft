@@ -77,7 +77,7 @@ export function render(tool, init) {
     case 'cors-header-generator':
       return `
         <div class="row-2">
-          <div><label class="field-label">Allowed Origin</label><input id="exOri" class="input" value="https://toolkraft.app" /></div>
+          <div><label class="field-label">Allowed Origin</label><input id="exOri" class="input" value="https://toolkraft.cc" /></div>
           <div><label class="field-label">Target</label><select id="exPlat" class="input"><option value="express">Express.js</option><option value="nginx">Nginx</option><option value="worker">Cloudflare Worker</option></select></div>
         </div>
         <div class="modal-actions"><button type="button" id="exCopy" class="btn btn-lavender">Copy Snippet</button></div>
@@ -91,14 +91,14 @@ export function render(tool, init) {
           <button type="button" id="exCopy" class="btn btn-lavender">Copy</button>
         </div>
         <label class="field-label">Sitemap URL</label>
-        <input id="rbMap" class="input" value="https://toolkraft.app/sitemap.xml" />
+        <input id="rbMap" class="input" value="https://toolkraft.cc/sitemap.xml" />
         <textarea id="exOut" class="textarea" readonly></textarea>
       `;
     case 'meta-tag-generator':
       return `
         <div class="row-2">
           <div><label class="field-label">Page Title</label><input id="mtT" class="input" value="Tool Kraft | 576 Free Tools" /></div>
-          <div><label class="field-label">Canonical URL</label><input id="mtU" class="input" value="https://toolkraft.app/" /></div>
+          <div><label class="field-label">Canonical URL</label><input id="mtU" class="input" value="https://toolkraft.cc/" /></div>
         </div>
         <label class="field-label">Description</label>
         <input id="mtD" class="input" value="Free 100% client-side developer, PDF, and image tools." />

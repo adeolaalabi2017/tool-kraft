@@ -9,7 +9,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent
-BASE_URL = "https://toolkraft.app"
+BASE_URL = "https://toolkraft.cc"
 
 # Content-Security-Policy applied to every generated page. Everything is
 # same-origin (app JS, vendored vendor libraries, self-hosted fonts); blob:

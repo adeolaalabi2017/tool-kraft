@@ -29,7 +29,7 @@ export function render(tool) {
   if (id.includes('hash') || id.includes('sha') || id.includes('hmac')) {
     return `
       <label class="field-label">Input Text</label>
-      <textarea id="secIn" class="textarea">toolkraft.app</textarea>
+      <textarea id="secIn" class="textarea">toolkraft.cc</textarea>
       <div class="modal-actions"><button type="button" id="secCopy" class="btn btn-lavender">Copy SHA-256</button></div>
       <label class="field-label">SHA-256</label><input id="sec256" class="input" readonly />
       <label class="field-label">SHA-512</label><input id="sec512" class="input" readonly />

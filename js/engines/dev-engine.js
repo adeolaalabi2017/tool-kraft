@@ -88,7 +88,7 @@ export function render(tool, init) {
   if (mode === 'hash') {
     return `
       <label class="field-label">Input Text</label>
-      <textarea id="dvIn" class="textarea">toolkraft.app</textarea>
+      <textarea id="dvIn" class="textarea">toolkraft.cc</textarea>
       <div class="modal-actions"><button type="button" id="dvC" class="btn btn-lavender">Copy SHA-256</button></div>
       <label class="field-label">SHA-256</label><input id="dv256" class="input" readonly />
       <label class="field-label">SHA-512</label><input id="dv512" class="input" readonly />
@@ -98,7 +98,7 @@ export function render(tool, init) {
   const initVal = typeof init === 'string' ? init : (
     mode === 'sql' ? 'select id, name from users where active = 1 order by name desc limit 20;' :
     mode === 'css' ? '.card { border: 2px solid #000; background: #ffe135; }' :
-    mode === 'url' ? 'https://toolkraft.app/?q=hello world&local=true' :
+    mode === 'url' ? 'https://toolkraft.cc/?q=hello world&local=true' :
     mode === 'entity' ? '<div class="box">Tool Kraft & Co.</div>' :
     mode === 'base64' ? 'Hello Tool Kraft!' :
     '{"name":"Tool Kraft","tools":576,"local":true}'
