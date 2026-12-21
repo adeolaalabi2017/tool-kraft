@@ -817,14 +817,23 @@ def main() -> None:
 
 
 def patch_adsense_index() -> None:
-    """Keep the hand-written root index.html in sync with the AdSense gate.
+    """Keep the hand-written root index.html in sync with the build.
 
-    Root index.html is not generated, so the build rewrites its loader block:
-    ADSENSE_CLIENT set -> the loader tag is present; unset -> it is stripped.
-    Idempotent either way, so the repo copy stays the untagged source of truth.
+    Root index.html is not generated, so the build rewrites it:
+    - its CSP meta is refreshed to the current CSP_POLICY (it would
+      otherwise drift when the policy changes);
+    - ADSENSE_CLIENT set -> the loader tag is present; unset -> stripped.
+    Idempotent either way, so the repo copy stays the untagged source of
+    truth and CI builds are reproducible.
     """
     index_path = ROOT / "index.html"
     page = index_path.read_text(encoding="utf-8")
+    page = re.sub(
+        r'<meta http-equiv="Content-Security-Policy" content="[^"]*" ?/>',
+        CSP_META,
+        page,
+        count=1,
+    )
     if ADSENSE_TAG:
         if ADSENSE_MARKER in page:
             return
