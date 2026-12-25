@@ -215,6 +215,7 @@ def footer_html(prefix: str, categories: list) -> str:
       <span class="footer-brand">TOOL KRAFT</span>
       <div class="footer-links">
         <a href="{prefix}guides/">Guides</a>
+        <a href="mailto:contact@toolkraft.cc">Contact</a>
         <a href="{prefix}llms.txt">llms.txt</a>
         <a href="{prefix}sitemap.xml">sitemap.xml</a>
         <a href="{prefix}robots.txt">robots.txt</a>
