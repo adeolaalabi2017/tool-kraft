@@ -168,6 +168,19 @@ def generate_og_png(out_path: Path, count: int) -> None:
     out_path.write_bytes(bytes(png))
 
 
+# Site-wide Support (donation) button: header + mobile menu, linking to the
+# owner's Paystack donation page. Plain anchor, no external assets; the
+# coffee-cup icon is inline SVG.
+SUPPORT_BTN = (
+    '<a href="https://paystack.shop/pay/j94nstc12k" target="_blank" rel="noopener" '
+    'class="support-btn" aria-label="Support Tool Kraft (opens Paystack donation page in a new tab)">'
+    '<svg class="support-icon" viewBox="0 0 24 24" aria-hidden="true">'
+    '<path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9Z" fill="#FFE135" stroke="#0f0f0f" stroke-width="2" stroke-linejoin="round"/>'
+    '<path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16" fill="none" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round"/>'
+    '<path d="M8.5 3.5c0 1.1.9 1.3.9 2.4M12 3.5c0 1.1.9 1.3.9 2.4" fill="none" stroke="#0f0f0f" stroke-width="1.8" stroke-linecap="round"/>'
+    '</svg>Support</a>'
+)
+
 def nav_html(prefix: str, active_cat: str = "") -> str:
     return f"""  <header class="navbar">
     <div class="nav-inner">
@@ -183,6 +196,7 @@ def nav_html(prefix: str, active_cat: str = "") -> str:
         <a href="{prefix}utilities/" class="nav-link">UTILITIES</a>
       </nav>
       <div class="nav-actions">
+        {SUPPORT_BTN}
         <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">MENU</button>
         <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">DARK</button>
         <div class="badge-starburst" aria-label="No signup required">
@@ -194,6 +208,7 @@ def nav_html(prefix: str, active_cat: str = "") -> str:
       </div>
     </div>
     <nav id="mobileNav" class="mobile-nav hidden" aria-label="Mobile navigation">
+      {SUPPORT_BTN}
       <a href="{prefix}" class="nav-link">ALL TOOLS</a>
       <a href="{prefix}pdf/" class="nav-link">PDF</a>
       <a href="{prefix}image/" class="nav-link">IMAGES</a>
@@ -496,7 +511,7 @@ def main() -> None:
   <link rel="manifest" href="../manifest.webmanifest" />
   {CSP_META}
   <link rel="stylesheet" href="../fonts/fonts.css" />
-  <link rel="stylesheet" href="../styles.css?v=13" />
+  <link rel="stylesheet" href="../styles.css?v=14" />
   <script src="../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
@@ -611,7 +626,7 @@ def main() -> None:
   <link rel="manifest" href="../../manifest.webmanifest" />
   {CSP_META}
   <link rel="stylesheet" href="../../fonts/fonts.css" />
-  <link rel="stylesheet" href="../../styles.css?v=13" />
+  <link rel="stylesheet" href="../../styles.css?v=14" />
   <script src="../../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body data-tool-id="{html.escape(tid)}">
@@ -700,7 +715,7 @@ def main() -> None:
   <script type="application/ld+json">{ld_art}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   {CSP_META}
-  <link rel="stylesheet" href="../../styles.css?v=13" />
+  <link rel="stylesheet" href="../../styles.css?v=14" />
   <script src="../../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
@@ -745,7 +760,7 @@ def main() -> None:
   <link rel="canonical" href="{BASE_URL}/guides/" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   {CSP_META}
-  <link rel="stylesheet" href="../styles.css?v=13" />
+  <link rel="stylesheet" href="../styles.css?v=14" />
   <script src="../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>

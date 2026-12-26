@@ -750,3 +750,27 @@ html[data-theme="dark"] .diff-rem { background: #7f1d1d; color: #fee2e2; }
 /* Contextual cross-site resource note under a tool's related-tools grid */
 .related-xref { margin: 14px 0 0; font-size: 0.84rem; color: var(--ink-muted); line-height: 1.45; }
 .related-xref a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Header Support (donation) button — same neo-brutalist language as the
+   theme toggle, in the brand yellow so it reads as an action, not an ad. */
+.support-btn {
+  min-height: 44px;
+  padding: 0 12px;
+  border: var(--border);
+  border-radius: 9px;
+  background: var(--yellow);
+  color: #0f0f0f;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow: var(--shadow-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.support-btn:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 #000; }
+.support-btn:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 #000; }
+.support-icon { width: 16px; height: 16px; flex-shrink: 0; }
+.mobile-nav .support-btn { width: 100%; justify-content: center; margin-bottom: 4px; }
