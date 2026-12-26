@@ -746,3 +746,7 @@ html[data-theme="dark"] .diff-rem { background: #7f1d1d; color: #fee2e2; }
   .featured-grid, .tools-grid, .privacy-grid, .faq-grid, .row-2 { grid-template-columns: 1fr; }
   .badge-starburst, .kbd-hint { display: none; }
 }
+
+/* Contextual cross-site resource note under a tool's related-tools grid */
+.related-xref { margin: 14px 0 0; font-size: 0.84rem; color: var(--ink-muted); line-height: 1.45; }
+.related-xref a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }

@@ -495,7 +495,7 @@ def main() -> None:
   <link rel="manifest" href="../manifest.webmanifest" />
   {CSP_META}
   <link rel="stylesheet" href="../fonts/fonts.css" />
-  <link rel="stylesheet" href="../styles.css?v=12" />
+  <link rel="stylesheet" href="../styles.css?v=13" />
   <script src="../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
@@ -571,6 +571,19 @@ def main() -> None:
             for r in related
         )
 
+        # Optional contextual cross-site resource link (sister site, curated
+        # per tool in the catalog; only rendered when the entry defines one).
+        xref = t.get("xref")
+        if xref and xref.get("url") and xref.get("text"):
+            xref_line = (
+                html.escape(xref["text"])
+                .replace("[[", f'<a href="{html.escape(xref["url"], quote=True)}">', 1)
+                .replace("]]", "</a>", 1)
+            )
+            xref_html = f'\n    <p class="related-xref">{xref_line}</p>'
+        else:
+            xref_html = ""
+
         page_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -597,7 +610,7 @@ def main() -> None:
   <link rel="manifest" href="../../manifest.webmanifest" />
   {CSP_META}
   <link rel="stylesheet" href="../../fonts/fonts.css" />
-  <link rel="stylesheet" href="../../styles.css?v=12" />
+  <link rel="stylesheet" href="../../styles.css?v=13" />
   <script src="../../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body data-tool-id="{html.escape(tid)}">
@@ -635,7 +648,7 @@ def main() -> None:
       <h2 class="section-heading">RELATED {html.escape(clabel.upper())} TOOLS</h2>
       <div class="related-grid">
 {rel_html}
-      </div>
+      </div>{xref_html}
     </section>
   </main>
 {footer_html("../../", categories)}
@@ -686,7 +699,7 @@ def main() -> None:
   <script type="application/ld+json">{ld_art}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   {CSP_META}
-  <link rel="stylesheet" href="../../styles.css?v=12" />
+  <link rel="stylesheet" href="../../styles.css?v=13" />
   <script src="../../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>
@@ -731,7 +744,7 @@ def main() -> None:
   <link rel="canonical" href="{BASE_URL}/guides/" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   {CSP_META}
-  <link rel="stylesheet" href="../styles.css?v=12" />
+  <link rel="stylesheet" href="../styles.css?v=13" />
   <script src="../js/vendor/posthog-init.js" defer></script>{ADSENSE_TAG}
 </head>
 <body>

@@ -5972,7 +5972,12 @@ export const CATALOG_551 = [
     "actionLabel": "UTILITIES",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/compound-interest/",
+      "anchor": "Centwise's compound-interest calculator",
+      "text": "Prefer a finance-focused view of the same numbers? [[Centwise's compound-interest calculator]] breaks down interest vs principal over the full schedule."
+    }
   },
   {
     "id": "cagr-calculator",
@@ -5985,7 +5990,12 @@ export const CATALOG_551 = [
     "actionLabel": "UTILITIES",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/average-return/",
+      "anchor": "average-return calculator",
+      "text": "CAGR smooths growth into one rate; if you also want the plain mean of yearly returns, Centwise's [[average-return calculator]] shows the difference."
+    }
   },
   {
     "id": "loan-calculator",
@@ -5998,7 +6008,12 @@ export const CATALOG_551 = [
     "actionLabel": "UTILITIES",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/loan/",
+      "anchor": "loan calculator with amortization",
+      "text": "For comparing lenders before you commit, the [[loan calculator with amortization]] on Centwise lays out payment schedules in a finance-friendly format."
+    }
   },
   {
     "id": "emi-calculator",
@@ -6024,7 +6039,12 @@ export const CATALOG_551 = [
     "actionLabel": "UTILITIES",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/discount/",
+      "anchor": "Centwise's discount calculator",
+      "text": "Stacked offers and coupon codes get messy fast \u2014 [[Centwise's discount calculator]] untangles stacked percentage and fixed discounts."
+    }
   },
   {
     "id": "tip-calculator",
@@ -6206,7 +6226,12 @@ export const CATALOG_551 = [
     "actionLabel": "UTILITIES",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/vat/",
+      "anchor": "Centwise's VAT calculator",
+      "text": "Need VAT broken out per rate or per line? [[Centwise's VAT calculator]] covers multi-rate VAT alongside this single-rate add/remove."
+    }
   },
   {
     "id": "average-calculator",
@@ -6375,7 +6400,12 @@ export const CATALOG_551 = [
     "actionLabel": "UTILITIES",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/mortgage/",
+      "anchor": "mortgage calculator on Centwise",
+      "text": "House math has extra moving parts \u2014 property tax, insurance, PMI. The [[mortgage calculator on Centwise]] folds those into the monthly payment."
+    }
   },
   {
     "id": "world-clock",
@@ -6817,7 +6847,12 @@ export const CATALOG_551 = [
     "actionLabel": "GENERATE",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/invoice/",
+      "anchor": "Centwise's invoice calculator",
+      "text": "Putting together a billable job? [[Centwise's invoice calculator]] adds line-item tax and totals on top of the PDF you export here."
+    }
   },
   {
     "id": "receipt-generator",
@@ -6869,7 +6904,12 @@ export const CATALOG_551 = [
     "actionLabel": "BUSINESS",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/budget/",
+      "anchor": "a monthly budget planner",
+      "text": "Reimbursements add up faster than they look. [[a monthly budget planner]] like Centwise's budget calculator helps you see where the reimbursed amounts actually go."
+    }
   },
   {
     "id": "packing-slip",
@@ -6895,7 +6935,12 @@ export const CATALOG_551 = [
     "actionLabel": "BUSINESS",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/margin/",
+      "anchor": "Centwise's margin calculator",
+      "text": "Once you know your margin here, [[Centwise's margin calculator]] is handy for stress-testing different sale prices side by side."
+    }
   },
   {
     "id": "markup-calculator",
@@ -6921,7 +6966,12 @@ export const CATALOG_551 = [
     "actionLabel": "BUSINESS",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/payback-period/",
+      "anchor": "payback-period calculator",
+      "text": "After you break even, the next question is when the investment pays itself back \u2014 Centwise's [[payback-period calculator]] answers exactly that."
+    }
   },
   {
     "id": "revenue-calculator",
@@ -6947,7 +6997,12 @@ export const CATALOG_551 = [
     "actionLabel": "BUSINESS",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/commission/",
+      "anchor": "Centwise's commission calculator",
+      "text": "If your deal is commission-based instead of flat pay, [[Centwise's commission calculator]] handles tiered rates and total earnings."
+    }
   },
   {
     "id": "salary-calculator",
@@ -6960,7 +7015,12 @@ export const CATALOG_551 = [
     "actionLabel": "BUSINESS",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/take-home-paycheck/",
+      "anchor": "take-home-paycheck calculator",
+      "text": "Gross pay is only half the story; the [[take-home-paycheck calculator]] on Centwise estimates what lands in your account after tax withholdings."
+    }
   },
   {
     "id": "roi-calculator",
@@ -6973,7 +7033,12 @@ export const CATALOG_551 = [
     "actionLabel": "BUSINESS",
     "tags": [
       "LOCAL"
-    ]
+    ],
+    "xref": {
+      "url": "https://centwise.cc/roi/",
+      "anchor": "ROI calculator on Centwise",
+      "text": "Want the same math against other asset types? The [[ROI calculator on Centwise]] compares returns across investments you don't control from code."
+    }
   },
   {
     "id": "roas-calculator",
