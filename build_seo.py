@@ -172,7 +172,7 @@ def generate_og_png(out_path: Path, count: int) -> None:
 # owner's Paystack donation page. Plain anchor, no external assets; the
 # coffee-cup icon is inline SVG.
 SUPPORT_BTN = (
-    '<a href="https://paystack.shop/pay/j94nstc12k" target="_blank" rel="noopener" '
+    '<a href="https://paystack.shop/pay/x71kpz8ayh" target="_blank" rel="noopener" '
     'class="support-btn" aria-label="Support Tool Kraft (opens Paystack donation page in a new tab)">'
     '<svg class="support-icon" viewBox="0 0 24 24" aria-hidden="true">'
     '<path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9Z" fill="#FFE135" stroke="#0f0f0f" stroke-width="2" stroke-linejoin="round"/>'
@@ -231,7 +231,7 @@ def footer_html(prefix: str, categories: list) -> str:
       <div class="footer-links">
         <a href="{prefix}guides/">Guides</a>
         <a href="mailto:contact@toolkraft.cc">Contact</a>
-        <a href="https://paystack.shop/pay/j94nstc12k" target="_blank" rel="noopener">Support</a>
+        <a href="https://paystack.shop/pay/x71kpz8ayh" target="_blank" rel="noopener">Support</a>
         <a href="{prefix}llms.txt">llms.txt</a>
         <a href="{prefix}sitemap.xml">sitemap.xml</a>
         <a href="{prefix}robots.txt">robots.txt</a>
