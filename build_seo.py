@@ -241,6 +241,14 @@ def footer_html(prefix: str, categories: list) -> str:
   </footer>"""
 
 
+_LINK_RE = re.compile(r"\[([^\]]+)\]\(t:([a-z0-9-]+)\)")
+
+
+def md_links(text: str, tool_base: str) -> str:
+    """Render [label](t:tool-id) inline links pointing at sibling tool pages."""
+    return _LINK_RE.sub(lambda m: f'<a href="{tool_base}{m.group(2)}/">{m.group(1)}</a>', text)
+
+
 GUIDES = [
     {
         "slug": "merge-pdf-offline",
@@ -249,11 +257,31 @@ GUIDES = [
         "tool_id": "pdf-merge",
         "tool_label": "Open Merge PDF",
         "extra_links": [("pdf-studio", "PDF Studio"), ("pdf-split", "Split PDF"), ("pdf-compress", "Compress PDF")],
-        "paragraphs": [
-            "Most online PDF mergers upload your contracts, tax forms, or scans to a remote server before stitching them together. If you handle private records, sending files across the wire just to reorder a few pages is an unnecessary risk.",
-            "Tool Kraft runs the entire merge inside your browser tab using pdf-lib and pdf.js. When you pick files in Merge PDF or PDF Studio, the browser reads their bytes straight from disk into memory, renders page thumbnails on a local canvas, and writes a new PDF blob when you click export.",
-            "To combine files, open Merge PDF, select two or more PDFs, and check the page range or order. If you want to drag individual pages into a different sequence or remove cover sheets first, open PDF Studio to see every page thumbnail before exporting.",
-            "Once you download the combined file and close the tab, nothing remains on any external machine because no network transfer took place."
+        "sections": [
+            {
+                "h": "Why online PDF mergers are a privacy risk",
+                "ps": [
+                    "Most online PDF mergers upload your contracts, tax forms, or scans to a remote server before stitching them together. If you handle private records, sending files across the wire just to reorder a few pages is an unnecessary risk."
+                ],
+            },
+            {
+                "h": "How the browser-only merge works",
+                "ps": [
+                    "[Merge PDF](t:pdf-merge) and [PDF Studio](t:pdf-studio) run the entire job inside your browser tab using pdf-lib and pdf.js. When you pick files, the browser reads their bytes straight from disk into memory, renders page thumbnails on a local canvas, and writes a new PDF blob when you click export."
+                ],
+            },
+            {
+                "h": "Merging step by step",
+                "ps": [
+                    "Open Merge PDF, select two or more PDFs, and check the page range or order. If you want to drag individual pages into a different sequence or remove cover sheets first, open PDF Studio to see every page thumbnail before exporting."
+                ],
+            },
+            {
+                "h": "After the download",
+                "ps": [
+                    "Once you download the combined file and close the tab, nothing remains on any external machine because no network transfer took place. Need the opposite operation later? [Split PDF](t:pdf-split) divides a document the same way, and [Compress PDF](t:pdf-compress) shrinks the result for email."
+                ],
+            },
         ],
     },
     {
@@ -263,10 +291,25 @@ GUIDES = [
         "tool_id": "image-compress",
         "tool_label": "Open Image Compressor",
         "extra_links": [("image-convert", "Image Converter"), ("photo-editor", "Photo Editor"), ("screenshot-studio", "Screenshot Studio")],
-        "paragraphs": [
-            "Large screenshots and camera photos slow down web pages and hit email attachment limits. Converting a 4 MB PNG screenshot to JPEG or WebP at 0.80 quality often cuts the file size by 70 percent with little visible difference.",
-            "The Image Compressor loads your photo onto an offscreen HTML5 Canvas and re-encodes it locally. You can switch between JPEG and WebP, adjust the quality slider, and compare the original kilobytes against the compressed output before saving.",
-            "For UI screenshots with sharp text, WebP usually keeps edges cleaner than JPEG at the same file size. If you need transparency around a logo or rounded corners, keep PNG and trim dimensions first in Image Resizer."
+        "sections": [
+            {
+                "h": "Why large images are a problem",
+                "ps": [
+                    "Large screenshots and camera photos slow down web pages and hit email attachment limits. Converting a 4 MB PNG screenshot to JPEG or WebP at 0.80 quality often cuts the file size by 70 percent with little visible difference."
+                ],
+            },
+            {
+                "h": "How local compression works",
+                "ps": [
+                    "The [Image Compressor](t:image-compress) loads your photo onto an offscreen HTML5 Canvas and re-encodes it locally. You can switch between JPEG and WebP, adjust the quality slider, and compare the original kilobytes against the compressed output before saving."
+                ],
+            },
+            {
+                "h": "Choosing the right format",
+                "ps": [
+                    "For UI screenshots with sharp text, WebP usually keeps edges cleaner than JPEG at the same file size. If you need transparency around a logo or rounded corners, keep PNG and trim dimensions first in the [Image Resizer](t:image-resize). For photos headed to the web, [Image Converter](t:image-convert) handles one-off format swaps."
+                ],
+            },
         ],
     },
     {
@@ -276,10 +319,25 @@ GUIDES = [
         "tool_id": "work-hours-calculator",
         "tool_label": "Open Work Hours Calculator",
         "extra_links": [("decimal-time-converter", "Decimal Time Converter"), ("time-calculator", "Time Calculator"), ("business-days-calculator", "Business Days Calculator")],
-        "paragraphs": [
-            "Payroll forms and client invoices usually ask for decimal hours like 7.75 instead of 7 hours and 45 minutes. Doing that conversion in your head across a five-day week leads to rounding mistakes.",
-            "In the Work Hours & Break Calculator, enter your shift start time, end time, and unpaid break in minutes. The tool subtracts the break, displays net hours and minutes, splits out anything over 8 hours as overtime, and multiplies by an optional hourly rate.",
-            "If you already have a sum like 02:45:00 from the Time Calculator and only need the billing figure, open the Decimal Time Converter to switch between HH:MM:SS and decimal hours in either direction."
+        "sections": [
+            {
+                "h": "Why timesheets ask for decimal hours",
+                "ps": [
+                    "Payroll forms and client invoices usually ask for decimal hours like 7.75 instead of 7 hours and 45 minutes. Doing that conversion in your head across a five-day week leads to rounding mistakes."
+                ],
+            },
+            {
+                "h": "Calculating a shift with breaks",
+                "ps": [
+                    "In the [Work Hours & Break Calculator](t:work-hours-calculator), enter your shift start time, end time, and unpaid break in minutes. The tool subtracts the break, displays net hours and minutes, splits out anything over 8 hours as overtime, and multiplies by an optional hourly rate."
+                ],
+            },
+            {
+                "h": "Converting a total you already have",
+                "ps": [
+                    "If you already have a sum like 02:45:00 from the [Time Calculator](t:time-calculator) and only need the billing figure, open the [Decimal Time Converter](t:decimal-time-converter) to switch between HH:MM:SS and decimal hours in either direction. Working across multiple days? The [Business Days Calculator](t:business-days-calculator) handles weekends and holidays."
+                ],
+            },
         ],
     },
     {
@@ -289,10 +347,25 @@ GUIDES = [
         "tool_id": "file-inspector",
         "tool_label": "Open File Inspector",
         "extra_links": [("hash-generator", "Hash Generator"), ("password-generator", "Password Generator"), ("json-formatter", "JSON Formatter")],
-        "paragraphs": [
-            "When you drop a file onto a Tool Kraft page, the browser hands JavaScript a local File handle. Reading that handle stays inside your computer's RAM, much like opening a file in a desktop text editor.",
-            "Cryptographic tools such as Hash Generator and File SHA-256 Verifier pass those local bytes to the browser's built-in Web Crypto API (crypto.subtle.digest). Image editors draw pixels onto a local Canvas element, and audio tools decode waveforms through Web Audio.",
-            "You can verify this yourself in your browser's Developer Tools Network tab: once the page scripts finish loading, running a hash, formatting JSON, or compressing a photo triggers zero outbound upload requests."
+        "sections": [
+            {
+                "h": "What happens when you drop a file",
+                "ps": [
+                    "When you drop a file onto a Tool Kraft page, the browser hands JavaScript a local File handle. Reading that handle stays inside your computer's RAM, much like opening a file in a desktop text editor."
+                ],
+            },
+            {
+                "h": "The browser APIs doing the work",
+                "ps": [
+                    "Tools such as the [Hash Generator](t:hash-generator) and [File Inspector](t:file-inspector) pass those local bytes to the browser's built-in Web Crypto API (crypto.subtle.digest). Image editors draw pixels onto a local Canvas element, and audio tools decode waveforms through Web Audio \\u2014 every one of these runs on standards your browser already ships."
+                ],
+            },
+            {
+                "h": "Verify it yourself",
+                "ps": [
+                    "You can verify this yourself in your browser's Developer Tools Network tab: once the page scripts finish loading, running a hash, formatting JSON, or compressing a photo triggers zero outbound upload requests."
+                ],
+            },
         ],
     },
 ]
@@ -545,8 +618,8 @@ def main() -> None:
         t_dir = ROOT / "tools" / tid
         t_dir.mkdir(parents=True, exist_ok=True)
         canonical = f"{BASE_URL}/tools/{tid}/"
-        title = f"{t['title']} | Free Local Browser Tool | TOOL KRAFT"
-        desc = f"{t['desc']} Runs 100% locally in your browser with zero uploads and no signup."
+        title = t.get("seoTitle") or f"{t['title']} | Free Local Browser Tool | TOOL KRAFT"
+        desc = t.get("seoDesc") or f"{t['desc']} Runs 100% locally in your browser with zero uploads and no signup."
         ld_app = json.dumps({
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
@@ -586,6 +659,24 @@ def main() -> None:
             f'        <a href="../{r["id"]}/" class="related-link"><strong>{html.escape(r["title"])}</strong><span>{html.escape(r["desc"])}</span></a>'
             for r in related
         )
+
+        # Optional keyword-targeted guide sections, curated per tool in the
+        # catalog (honest educational prose; rendered between FAQs and RELATED).
+        seo_secs_html = ""
+        for num, s in enumerate(t.get("seoSections") or [], 1):
+            if not s.get("h"):
+                continue
+            ps = "\n".join(
+                f'        <p>{md_links(html.escape(p), "../")}</p>' for p in s.get("ps", [])
+            )
+            seo_secs_html += f"""
+    <section class="about-strip" style="margin-top:28px;">
+      <div class="pillar-card">
+        <span class="pillar-num">{num:02d}</span>
+        <h2>{html.escape(s['h'])}</h2>
+{ps}
+      </div>
+    </section>"""
 
         # Optional contextual cross-site resource link (sister site, curated
         # per tool in the catalog; only rendered when the entry defines one).
@@ -659,7 +750,7 @@ def main() -> None:
       <div class="faq-grid">
 {faqs_html}
       </div>
-    </section>
+    </section>{seo_secs_html}
     <section class="about-strip" style="margin-top:28px;">
       <h2 class="section-heading">RELATED {html.escape(clabel.upper())} TOOLS</h2>
       <div class="related-grid">
@@ -692,7 +783,20 @@ def main() -> None:
             "url": g_canon,
             "publisher": {"@type": "Organization", "name": "Tool Kraft"},
         })
-        paras_html = "\n".join(f"      <p>{html.escape(p)}</p>" for p in g["paragraphs"])
+        if g.get("sections"):
+            paras_html = ""
+            for s in g["sections"]:
+                if not s.get("h"):
+                    continue
+                ps = "\n".join(
+                    f'      <p>{md_links(html.escape(p), "../../tools/")}</p>' for p in s.get("ps", [])
+                )
+                paras_html += (
+                    f'\n      <h2 class="section-heading" style="text-align:left;margin-top:22px;">'
+                    f'{html.escape(s["h"])}</h2>\n{ps}'
+                )
+        else:
+            paras_html = "\n".join(f"      <p>{html.escape(p)}</p>" for p in g["paragraphs"])
         extra_html = " ".join(
             f'<a href="../../tools/{eid}/" class="btn btn-white">{html.escape(elabel)}</a>'
             for eid, elabel in g["extra_links"]

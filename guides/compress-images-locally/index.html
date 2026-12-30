@@ -61,9 +61,13 @@
     <article class="guide-article">
       <h1 class="hero-title" style="text-align:left;margin-bottom:10px;">How to shrink PNG and JPEG files in your browser</h1>
       <p class="hero-sub" style="text-align:left;">Reduce image file size with HTML5 Canvas quality controls and format conversion before uploading to the web.</p>
+
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">Why large images are a problem</h2>
       <p>Large screenshots and camera photos slow down web pages and hit email attachment limits. Converting a 4 MB PNG screenshot to JPEG or WebP at 0.80 quality often cuts the file size by 70 percent with little visible difference.</p>
-      <p>The Image Compressor loads your photo onto an offscreen HTML5 Canvas and re-encodes it locally. You can switch between JPEG and WebP, adjust the quality slider, and compare the original kilobytes against the compressed output before saving.</p>
-      <p>For UI screenshots with sharp text, WebP usually keeps edges cleaner than JPEG at the same file size. If you need transparency around a logo or rounded corners, keep PNG and trim dimensions first in Image Resizer.</p>
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">How local compression works</h2>
+      <p>The <a href="../../tools/image-compress/">Image Compressor</a> loads your photo onto an offscreen HTML5 Canvas and re-encodes it locally. You can switch between JPEG and WebP, adjust the quality slider, and compare the original kilobytes against the compressed output before saving.</p>
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">Choosing the right format</h2>
+      <p>For UI screenshots with sharp text, WebP usually keeps edges cleaner than JPEG at the same file size. If you need transparency around a logo or rounded corners, keep PNG and trim dimensions first in the <a href="../../tools/image-resize/">Image Resizer</a>. For photos headed to the web, <a href="../../tools/image-convert/">Image Converter</a> handles one-off format swaps.</p>
       <div class="modal-actions" style="margin-top:20px;">
         <a href="../../tools/image-compress/" class="btn btn-yellow">Open Image Compressor</a>
         <a href="../../tools/image-convert/" class="btn btn-white">Image Converter</a> <a href="../../tools/photo-editor/" class="btn btn-white">Photo Editor</a> <a href="../../tools/screenshot-studio/" class="btn btn-white">Screenshot Studio</a>

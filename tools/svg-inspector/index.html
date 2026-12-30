@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SVG Inspector | Free Local Browser Tool | TOOL KRAFT</title>
-  <meta name="description" content="viewBox, dimensions, elements and safety report. Runs 100% locally in your browser with zero uploads and no signup." />
+  <title>SVG Checker — Validate and Inspect SVG Files Online | TOOL KRAFT</title>
+  <meta name="description" content="Check any SVG file in seconds: viewBox, dimensions, element breakdown and a safety report. Free SVG validation that runs entirely in your browser — no uploads." />
   <meta name="theme-color" content="#FFE135" />
   <link rel="canonical" href="https://toolkraft.cc/tools/svg-inspector/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tool Kraft" />
-  <meta property="og:title" content="SVG Inspector | Free Local Browser Tool | TOOL KRAFT" />
-  <meta property="og:description" content="viewBox, dimensions, elements and safety report. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta property="og:title" content="SVG Checker — Validate and Inspect SVG Files Online | TOOL KRAFT" />
+  <meta property="og:description" content="Check any SVG file in seconds: viewBox, dimensions, element breakdown and a safety report. Free SVG validation that runs entirely in your browser — no uploads." />
   <meta property="og:url" content="https://toolkraft.cc/tools/svg-inspector/" />
   <meta property="og:image" content="https://toolkraft.cc/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SVG Inspector | Free Local Browser Tool | TOOL KRAFT" />
-  <meta name="twitter:description" content="viewBox, dimensions, elements and safety report. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="twitter:title" content="SVG Checker — Validate and Inspect SVG Files Online | TOOL KRAFT" />
+  <meta name="twitter:description" content="Check any SVG file in seconds: viewBox, dimensions, element breakdown and a safety report. Free SVG validation that runs entirely in your browser — no uploads." />
   <meta name="twitter:image" content="https://toolkraft.cc/og-image.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SVG Inspector", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/svg-inspector/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "viewBox, dimensions, elements and safety report. Runs 100% locally in your browser with zero uploads and no signup."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SVG Inspector", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/svg-inspector/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Check any SVG file in seconds: viewBox, dimensions, element breakdown and a safety report. Free SVG validation that runs entirely in your browser \u2014 no uploads."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolkraft.cc/"}, {"@type": "ListItem", "position": 2, "name": "Design", "item": "https://toolkraft.cc/design/"}, {"@type": "ListItem", "position": 3, "name": "SVG Inspector", "item": "https://toolkraft.cc/tools/svg-inspector/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the generated CSS and SVG snippets ready to copy?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every rule uses standard CSS or SVG syntax with no framework lock-in."}}, {"@type": "Question", "name": "Does the color contrast tool check WCAG ratios?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Color contrast checks follow standard WCAG AA (4.5:1) and AAA (7:1) luminance formulas."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -92,6 +92,15 @@
       <div class="faq-grid">
         <div class="faq-card"><h3>Are the generated CSS and SVG snippets ready to copy?</h3><p>Yes. Every rule uses standard CSS or SVG syntax with no framework lock-in.</p></div>
         <div class="faq-card"><h3>Does the color contrast tool check WCAG ratios?</h3><p>Yes. Color contrast checks follow standard WCAG AA (4.5:1) and AAA (7:1) luminance formulas.</p></div>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <div class="pillar-card">
+        <span class="pillar-num">01</span>
+        <h2>How to check an SVG file for errors</h2>
+        <p>An SVG file is XML, so checking one means two things: is the markup well-formed, and will it actually render the way you expect? A file can parse without errors and still look broken because of a missing viewBox, absolute pixel sizes where relative ones were intended, or id attributes that clash when the file is inlined into a page.</p>
+        <p>The usual suspects: an unclosed tag or stray character that stops the whole file from parsing; a missing or mismatched viewBox, which makes the image scale unpredictably in different containers; oversized decimal coordinates that needlessly bloat the file; and embedded scripts or external references, which many contexts block for security reasons.</p>
+        <p>Paste or load an SVG into the checker and it reads the markup locally, reporting the viewBox, the rendered dimensions, an element-by-element breakdown, and a safety report that flags scripts and other risky parts — with no upload anywhere.</p>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">

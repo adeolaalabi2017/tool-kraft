@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LaTeX Editor | Free Local Browser Tool | TOOL KRAFT</title>
-  <meta name="description" content="Write LaTeX and compile real PDFs in your browser with TeX Live. Runs 100% locally in your browser with zero uploads and no signup." />
+  <title>LaTeX Editor — Compile LaTeX to PDF in Your Browser | TOOL KRAFT</title>
+  <meta name="description" content="Write LaTeX and compile it to a real PDF without installing a TeX distribution. The editor and compiler run entirely in your browser, free and with no signup." />
   <meta name="theme-color" content="#FFE135" />
   <link rel="canonical" href="https://toolkraft.cc/tools/latex-editor/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tool Kraft" />
-  <meta property="og:title" content="LaTeX Editor | Free Local Browser Tool | TOOL KRAFT" />
-  <meta property="og:description" content="Write LaTeX and compile real PDFs in your browser with TeX Live. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta property="og:title" content="LaTeX Editor — Compile LaTeX to PDF in Your Browser | TOOL KRAFT" />
+  <meta property="og:description" content="Write LaTeX and compile it to a real PDF without installing a TeX distribution. The editor and compiler run entirely in your browser, free and with no signup." />
   <meta property="og:url" content="https://toolkraft.cc/tools/latex-editor/" />
   <meta property="og:image" content="https://toolkraft.cc/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="LaTeX Editor | Free Local Browser Tool | TOOL KRAFT" />
-  <meta name="twitter:description" content="Write LaTeX and compile real PDFs in your browser with TeX Live. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="twitter:title" content="LaTeX Editor — Compile LaTeX to PDF in Your Browser | TOOL KRAFT" />
+  <meta name="twitter:description" content="Write LaTeX and compile it to a real PDF without installing a TeX distribution. The editor and compiler run entirely in your browser, free and with no signup." />
   <meta name="twitter:image" content="https://toolkraft.cc/og-image.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LaTeX Editor", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/latex-editor/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Write LaTeX and compile real PDFs in your browser with TeX Live. Runs 100% locally in your browser with zero uploads and no signup."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "LaTeX Editor", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/latex-editor/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Write LaTeX and compile it to a real PDF without installing a TeX distribution. The editor and compiler run entirely in your browser, free and with no signup."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolkraft.cc/"}, {"@type": "ListItem", "position": 2, "name": "Text", "item": "https://toolkraft.cc/text/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX Editor", "item": "https://toolkraft.cc/tools/latex-editor/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is pasted text stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Text stays in the active tab only and clears when you close or reload the page."}}, {"@type": "Question", "name": "How long can the input text be?", "acceptedAnswer": {"@type": "Answer", "text": "You can process articles, logs, or lists as large as your browser textarea comfortably handles."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -92,6 +92,15 @@
       <div class="faq-grid">
         <div class="faq-card"><h3>Is pasted text stored anywhere?</h3><p>No. Text stays in the active tab only and clears when you close or reload the page.</p></div>
         <div class="faq-card"><h3>How long can the input text be?</h3><p>You can process articles, logs, or lists as large as your browser textarea comfortably handles.</p></div>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <div class="pillar-card">
+        <span class="pillar-num">01</span>
+        <h2>What LaTeX compilation means</h2>
+        <p>LaTeX is not WYSIWYG: you describe a document in plain text with commands like \section{} and \begin{equation}, and a compiler turns that source into typeset output, normally a PDF. That compile step is what most people mean by a “LaTeX compiler” — the traditional ones are TeX Live, MiKTeX and friends, which usually mean a multi-gigabyte install.</p>
+        <p>This page keeps the same source-to-PDF flow but moves it into the browser: you write LaTeX in the editor and the compilation runs locally, so no document text or source files are sent to a server. It suits math homework, papers, CVs and other standard documents, while heavyweight packages may not all be available in the in-browser TeX environment.</p>
+        <p>If you only need the text of a document rather than its typeset PDF, the companion <a href="../markdown-to-pdf/">Markdown to PDF</a> tool is a lighter-weight option that skips LaTeX syntax entirely.</p>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">

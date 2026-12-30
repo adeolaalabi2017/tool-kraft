@@ -4412,7 +4412,18 @@ export const CATALOG_551 = [
     "title": "LaTeX Editor",
     "category": "text",
     "desc": "Write LaTeX and compile real PDFs in your browser with TeX Live.",
-    "icon": "TXT",
+    "seoTitle": "LaTeX Editor \u2014 Compile LaTeX to PDF in Your Browser | TOOL KRAFT",
+    "seoDesc": "Write LaTeX and compile it to a real PDF without installing a TeX distribution. The editor and compiler run entirely in your browser, free and with no signup.",
+    "seoSections": [
+      {
+        "h": "What LaTeX compilation means",
+        "ps": [
+          "LaTeX is not WYSIWYG: you describe a document in plain text with commands like \\section{} and \\begin{equation}, and a compiler turns that source into typeset output, normally a PDF. That compile step is what most people mean by a \u201cLaTeX compiler\u201d \u2014 the traditional ones are TeX Live, MiKTeX and friends, which usually mean a multi-gigabyte install.",
+          "This page keeps the same source-to-PDF flow but moves it into the browser: you write LaTeX in the editor and the compilation runs locally, so no document text or source files are sent to a server. It suits math homework, papers, CVs and other standard documents, while heavyweight packages may not all be available in the in-browser TeX environment.",
+          "If you only need the text of a document rather than its typeset PDF, the companion [Markdown to PDF](t:markdown-to-pdf) tool is a lighter-weight option that skips LaTeX syntax entirely."
+        ]
+      }
+    ],    "icon": "TXT",
     "theme": "",
     "btnClass": "btn-lavender",
     "actionLabel": "TEXT",
@@ -5335,7 +5346,18 @@ export const CATALOG_551 = [
     "title": "SVG Inspector",
     "category": "design",
     "desc": "viewBox, dimensions, elements and safety report.",
-    "icon": "SVG",
+    "seoTitle": "SVG Checker \u2014 Validate and Inspect SVG Files Online | TOOL KRAFT",
+    "seoDesc": "Check any SVG file in seconds: viewBox, dimensions, element breakdown and a safety report. Free SVG validation that runs entirely in your browser \u2014 no uploads.",
+    "seoSections": [
+      {
+        "h": "How to check an SVG file for errors",
+        "ps": [
+          "An SVG file is XML, so checking one means two things: is the markup well-formed, and will it actually render the way you expect? A file can parse without errors and still look broken because of a missing viewBox, absolute pixel sizes where relative ones were intended, or id attributes that clash when the file is inlined into a page.",
+          "The usual suspects: an unclosed tag or stray character that stops the whole file from parsing; a missing or mismatched viewBox, which makes the image scale unpredictably in different containers; oversized decimal coordinates that needlessly bloat the file; and embedded scripts or external references, which many contexts block for security reasons.",
+          "Paste or load an SVG into the checker and it reads the markup locally, reporting the viewBox, the rendered dimensions, an element-by-element breakdown, and a safety report that flags scripts and other risky parts \u2014 with no upload anywhere."
+        ]
+      }
+    ],    "icon": "SVG",
     "theme": "",
     "btnClass": "btn-lavender",
     "actionLabel": "DESIGN",
@@ -6264,7 +6286,19 @@ export const CATALOG_551 = [
     "title": "Prime Number Checker",
     "category": "utilities",
     "desc": "Is it prime? Prime factorization and the next prime.",
-    "icon": "UTL",
+    "seoTitle": "Prime Number Checker \u2014 Is This Number Prime? | TOOL KRAFT",
+    "seoDesc": "Paste any number to see instantly whether it is prime, with the prime factorization and the next prime after it. Free, no signup, runs entirely in your browser.",
+    "seoSections": [
+      {
+        "h": "How to check if a number is prime",
+        "ps": [
+          "A prime number is a whole number greater than 1 whose only divisors are 1 and itself: 2, 3, 5, 7, 11, 13, 17, 19, 23 and so on. By definition 1 is not prime, and 0 and negative numbers are excluded too.",
+          "The direct method is trial division: try dividing the number n by every whole number from 2 up to the square root of n. If none divides it evenly, n is prime. The square-root cutoff is enough because whenever n = a \u00d7 b, at least one of the two factors is at most \u221an, so anything beyond that would only repeat work you have already done.",
+          "Quick divisibility rules settle most small cases: an even last digit means divisible by 2; a digit sum divisible by 3 means divisible by 3; a last digit of 0 or 5 means divisible by 5. For 7, double the last digit, subtract it from the rest, and repeat until the result is small enough to judge \u2014 for example 203 becomes 20 \u2212 6 = 14, which is divisible by 7, so 203 is not prime.",
+          "Enter any number in the checker above and it runs these tests for you, reporting whether the number is prime, its prime factorization when it is not, and the next prime after it \u2014 all computed locally in your browser."
+        ]
+      }
+    ],    "icon": "UTL",
     "theme": "",
     "btnClass": "btn-lavender",
     "actionLabel": "UTILITIES",

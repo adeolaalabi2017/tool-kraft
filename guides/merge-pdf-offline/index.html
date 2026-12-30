@@ -61,10 +61,15 @@
     <article class="guide-article">
       <h1 class="hero-title" style="text-align:left;margin-bottom:10px;">How to merge PDF files without uploading them</h1>
       <p class="hero-sub" style="text-align:left;">Combine multiple PDFs on your own device using your browser, with control over page order and rotation.</p>
+
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">Why online PDF mergers are a privacy risk</h2>
       <p>Most online PDF mergers upload your contracts, tax forms, or scans to a remote server before stitching them together. If you handle private records, sending files across the wire just to reorder a few pages is an unnecessary risk.</p>
-      <p>Tool Kraft runs the entire merge inside your browser tab using pdf-lib and pdf.js. When you pick files in Merge PDF or PDF Studio, the browser reads their bytes straight from disk into memory, renders page thumbnails on a local canvas, and writes a new PDF blob when you click export.</p>
-      <p>To combine files, open Merge PDF, select two or more PDFs, and check the page range or order. If you want to drag individual pages into a different sequence or remove cover sheets first, open PDF Studio to see every page thumbnail before exporting.</p>
-      <p>Once you download the combined file and close the tab, nothing remains on any external machine because no network transfer took place.</p>
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">How the browser-only merge works</h2>
+      <p><a href="../../tools/pdf-merge/">Merge PDF</a> and <a href="../../tools/pdf-studio/">PDF Studio</a> run the entire job inside your browser tab using pdf-lib and pdf.js. When you pick files, the browser reads their bytes straight from disk into memory, renders page thumbnails on a local canvas, and writes a new PDF blob when you click export.</p>
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">Merging step by step</h2>
+      <p>Open Merge PDF, select two or more PDFs, and check the page range or order. If you want to drag individual pages into a different sequence or remove cover sheets first, open PDF Studio to see every page thumbnail before exporting.</p>
+      <h2 class="section-heading" style="text-align:left;margin-top:22px;">After the download</h2>
+      <p>Once you download the combined file and close the tab, nothing remains on any external machine because no network transfer took place. Need the opposite operation later? <a href="../../tools/pdf-split/">Split PDF</a> divides a document the same way, and <a href="../../tools/pdf-compress/">Compress PDF</a> shrinks the result for email.</p>
       <div class="modal-actions" style="margin-top:20px;">
         <a href="../../tools/pdf-merge/" class="btn btn-yellow">Open Merge PDF</a>
         <a href="../../tools/pdf-studio/" class="btn btn-white">PDF Studio</a> <a href="../../tools/pdf-split/" class="btn btn-white">Split PDF</a> <a href="../../tools/pdf-compress/" class="btn btn-white">Compress PDF</a>
