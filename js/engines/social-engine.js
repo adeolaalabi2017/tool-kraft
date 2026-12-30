@@ -37,6 +37,8 @@ export function render(tool) {
 }
 
 export function mount(el, tool, { copyText }) {
+  const custom = SCX[tool.id];
+  if (custom && custom.m) return custom.m(el, tool, { copyText });
   const c = el.querySelector('#scCanvas');
   if (c) {
     const sz = el.querySelector('#scSize'), bg = el.querySelector('#scBg'), hd = el.querySelector('#scHead'), dl = el.querySelector('#scDl');
@@ -73,3 +75,84 @@ export function mount(el, tool, { copyText }) {
   el.querySelector('#scCopy').onclick = () => copyText(utm.value);
   run();
 }
+
+/* ==========================================================================
+   Per-tool implementations for the social text tools that previously got
+   the generic counter/UTM UI. Checked before the legacy dispatch.
+   ========================================================================== */
+const SCX = {};
+const scArea = (id, label, val = '') =>
+  `<label class="field-label">${label}</label><textarea id="${id}" class="textarea">${String(val).replace(/</g, '&lt;')}</textarea>`;
+const scOut = '<label class="field-label">Output</label><textarea id="scOut" class="textarea" readonly></textarea>';
+const scCopyBtn = '<div class="modal-actions"><button type="button" id="scCopy" class="btn btn-lavender">Copy Output</button></div>';
+const scSt = '<div id="scStats" class="stat-grid"></div>';
+const scBoxes = (items) => items.map(([l, v]) => `<div class="stat-box"><span>${l}</span><strong>${v}</strong></div>`).join('');
+function scWire(el, { copyText }, run) {
+  const inp = el.querySelector('#scTxt') || el.querySelector('#scIn');
+  const out = el.querySelector('#scOut');
+  const apply = () => { const r = run(inp.value); out.value = r.text; el.querySelector('#scStats').innerHTML = r.stats; };
+  inp.addEventListener('input', apply);
+  el.querySelector('#scCopy').onclick = () => copyText(out.value);
+  apply();
+}
+const SC = SCX;
+
+const PLATFORM_LIMITS = [['X (Twitter)', 280], ['X premium', 25000], ['Instagram caption', 2200], ['Instagram comment', 300], ['LinkedIn post', 3000], ['LinkedIn headline', 220], ['Facebook post', 63206], ['TikTok caption', 2200], ['YouTube title', 100], ['YouTube description', 5000], ['Threads', 500], ['Bluesky', 300]];
+SC['social-character-counter'] = {
+  r: () => `${scArea('scIn', 'Your post text', 'Writing once, posting everywhere — here are the exact limits.')}${scSt}`,
+  m: (el, tool, ctx) => {
+    const inp = el.querySelector('#scIn'), st = el.querySelector('#scStats');
+    const run = () => {
+      const len = inp.value.length;
+      st.innerHTML = `<div class="stat-box"><span>Length</span><strong>${len} chars</strong></div><div class="stat-box"><span>Words</span><strong>${inp.value.trim() ? inp.value.trim().split(/\s+/).length : 0}</strong></div>` +
+        PLATFORM_LIMITS.map(([p, lim]) => `<div class="stat-box"><span>${p} (${lim})</span><strong style="color:${len > lim ? '#b00' : 'inherit'}">${len > lim ? 'over by ' + (len - lim) : lim - len + ' left'}</strong></div>`).join('');
+    };
+    inp.addEventListener('input', run); run();
+  }
+};
+SC['caption-formatter'] = {
+  r: () => `${scArea('scIn', 'Raw caption', 'my new product   launch!!!   #launch #local #tools check it out at toolkraft.cc #Local')}${scOut}${scCopyBtn}${scSt}`,
+  m: (el, tool, ctx) => scWire(el, ctx, (v) => {
+    const tags = [...new Set((v.match(/#[A-Za-z0-9_]+/g) || []).map((t) => t.toLowerCase()))];
+    const tagsLine = tags.join(' ');
+    let body = v.replace(/#[A-Za-z0-9_]+/g, '').replace(/\s+/g, ' ').replace(/\s+([,.!?])/g, '$1').replace(/([!.?])\1+/g, '$1').trim();
+    body = body.charAt(0).toUpperCase() + body.slice(1);
+    const text = body + (tagsLine ? '\n\n' + tagsLine : '');
+    return { text, stats: scBoxes([['Hashtags', tags.length], ['Caption chars', body.length], ['Total chars', text.length]]) };
+  })
+};
+SC['line-break-formatter'] = {
+  r: () => `${scArea('scIn', 'Text with wall-of-words or odd breaks', 'Line one. Line two. Line three. Line four should probably be its own line in an IG caption.')}${scOut}${scCopyBtn}${scSt}`,
+  m: (el, tool, ctx) => scWire(el, ctx, (v) => {
+    const sentences = v.replace(/\n+/g, ' ').split(/(?<=[.!?])\s+/).filter(Boolean);
+    const text = sentences.join('\n');
+    return { text, stats: scBoxes([['Lines out', sentences.length], ['Chars', text.length]]) };
+  })
+};
+SC['hashtag-formatter'] = {
+  r: () => `${scArea('scIn', 'Hashtags (any casing, any order)', '#LocalTools #localtools #Web_Dev   #tools #100%local')}${scOut}${scCopyBtn}${scSt}`,
+  m: (el, tool, ctx) => scWire(el, ctx, (v) => {
+    const raw = v.match(/#?[A-Za-z0-9_]+/g) || [];
+    const cleaned = [...new Set(raw.map((t) => t.replace(/^#+/, '')).filter(Boolean).map((t) => '#' + t))];
+    const pascal = cleaned.map((t) => '#' + t.slice(1).replace(/[_-]?([a-z0-9])/gi, (m, c) => c.toUpperCase()));
+    const text = cleaned.join(' ') + '\n\nReadable (CamelCase):\n' + pascal.join(' ');
+    return { text, stats: scBoxes([['Unique hashtags', cleaned.length], ['Duplicates removed', raw.length - cleaned.length]]) };
+  })
+};
+SC['thread-splitter'] = {
+  r: () => `${scArea('scIn', 'Long text to split into a thread', 'Point one: client-side tools keep data private. Point two: no uploads means no breach risk. Point three: offline still works. Point four: zero server costs.')}${scArea('scLimit', 'Max characters per post', '280')}${scOut}${scCopyBtn}${scSt}`,
+  m: (el, tool, ctx) => scWire(el, ctx, (v) => {
+    const limit = Math.max(20, +el.querySelector('#scLimit').value || 280);
+    const words = v.split(/\s+/);
+    const posts = [];
+    let cur = '';
+    for (const w of words) {
+      if ((cur + ' ' + w).trim().length > limit - 8) { if (cur) posts.push(cur.trim()); cur = w; }
+      else cur = (cur + ' ' + w).trim();
+    }
+    if (cur) posts.push(cur.trim());
+    const text = posts.map((p, i) => `${i + 1}/${posts.length} ${p}`).join('\n\n---\n\n');
+    return { text, stats: scBoxes([['Posts', posts.length], ['Longest post', Math.max(...posts.map((p) => p.length)) + ' chars'], ['Limit', limit]]) };
+  })
+};
+const SOCIAL_ENGINE_CUSTOM = SCX;

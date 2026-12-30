@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tool-kraft-v14';
+const CACHE_NAME = 'tool-kraft-v15';
 const ASSETS = [
   './',
   './index.html',
