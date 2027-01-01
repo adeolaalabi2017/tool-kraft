@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tool-kraft-v15';
+const CACHE_NAME = 'tool-kraft-v16';
 const ASSETS = [
   './',
   './index.html',
@@ -23,6 +23,7 @@ const ASSETS = [
   './js/engines/social-engine.js',
   './js/engines/security-engine.js',
   './js/engines/media-engine.js',
+  './js/engines/depth-helpers.js',
   './js/engines/extra-tools-engine.js',
   './js/engines/time-engine.js',
   './js/vendor/pdf-lib.esm.min.js',

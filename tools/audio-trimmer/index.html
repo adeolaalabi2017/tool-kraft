@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Audio Trimmer | Free Local Browser Tool | TOOL KRAFT</title>
-  <meta name="description" content="Cut a section of audio and save it as WAV. Runs 100% locally in your browser with zero uploads and no signup." />
+  <title>Audio Trimmer — Cut MP3 &amp; WAV Files Online | TOOL KRAFT</title>
+  <meta name="description" content="Cut a clip from any audio file with a visual waveform: set the start and end, preview the selection, and export as WAV. All in your browser, no upload." />
   <meta name="theme-color" content="#FFE135" />
   <link rel="canonical" href="https://toolkraft.cc/tools/audio-trimmer/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tool Kraft" />
-  <meta property="og:title" content="Audio Trimmer | Free Local Browser Tool | TOOL KRAFT" />
-  <meta property="og:description" content="Cut a section of audio and save it as WAV. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta property="og:title" content="Audio Trimmer — Cut MP3 &amp; WAV Files Online | TOOL KRAFT" />
+  <meta property="og:description" content="Cut a clip from any audio file with a visual waveform: set the start and end, preview the selection, and export as WAV. All in your browser, no upload." />
   <meta property="og:url" content="https://toolkraft.cc/tools/audio-trimmer/" />
   <meta property="og:image" content="https://toolkraft.cc/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Audio Trimmer | Free Local Browser Tool | TOOL KRAFT" />
-  <meta name="twitter:description" content="Cut a section of audio and save it as WAV. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="twitter:title" content="Audio Trimmer — Cut MP3 &amp; WAV Files Online | TOOL KRAFT" />
+  <meta name="twitter:description" content="Cut a clip from any audio file with a visual waveform: set the start and end, preview the selection, and export as WAV. All in your browser, no upload." />
   <meta name="twitter:image" content="https://toolkraft.cc/og-image.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Audio Trimmer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/audio-trimmer/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Cut a section of audio and save it as WAV. Runs 100% locally in your browser with zero uploads and no signup."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Audio Trimmer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/audio-trimmer/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Cut a clip from any audio file with a visual waveform: set the start and end, preview the selection, and export as WAV. All in your browser, no upload."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolkraft.cc/"}, {"@type": "ListItem", "position": 2, "name": "Media", "item": "https://toolkraft.cc/media/"}, {"@type": "ListItem", "position": 3, "name": "Audio Trimmer", "item": "https://toolkraft.cc/tools/audio-trimmer/"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does video or audio upload to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Playback, metadata checks, and frame extraction use local browser object URLs."}}, {"@type": "Question", "name": "Which subtitle formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "You can shift SubRip (.srt) timestamps and convert between WebVTT (.vtt) and SRT."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What format is the export?", "acceptedAnswer": {"@type": "Answer", "text": "16-bit PCM WAV \u2014 a lossless copy of exactly the samples you selected, with no extra compression artifacts."}}, {"@type": "Question", "name": "Can it save MP3?", "acceptedAnswer": {"@type": "Answer", "text": "No \u2014 MP3 encoding is not done here, and the page says so honestly. Export WAV and re-encode in your audio app if you need a smaller file."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com https://pagead2.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google https://www.google.com; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com; connect-src 'self' https://*.posthog.com https://pagead2.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://*.doubleclick.net; object-src 'none'; base-uri 'none'; form-action 'none'" />
@@ -81,17 +81,26 @@
         <span class="pillar-num">HOW TO USE</span>
         <h2>How to use Audio Trimmer</h2>
         <ol class="steps-list">
-          <li>Select a local audio, video, or subtitle file in Audio Trimmer (or adjust frequency/recorder controls).</li>
-          <li>Preview playback, capture a video frame, or shift subtitle timestamps.</li>
-          <li>Download the exported PNG, audio recording, or updated subtitle text.</li>
+          <li>Load an audio file; its waveform is drawn locally after decoding.</li>
+          <li>Drag the Start and End sliders to cover the section you want, watching the yellow selection band.</li>
+          <li>Preview the selection, then export it as a WAV download.</li>
         </ol>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">
       <h2 class="section-heading">Common questions</h2>
       <div class="faq-grid">
-        <div class="faq-card"><h3>Does video or audio upload to a server?</h3><p>No. Playback, metadata checks, and frame extraction use local browser object URLs.</p></div>
-        <div class="faq-card"><h3>Which subtitle formats are supported?</h3><p>You can shift SubRip (.srt) timestamps and convert between WebVTT (.vtt) and SRT.</p></div>
+        <div class="faq-card"><h3>What format is the export?</h3><p>16-bit PCM WAV — a lossless copy of exactly the samples you selected, with no extra compression artifacts.</p></div>
+        <div class="faq-card"><h3>Can it save MP3?</h3><p>No — MP3 encoding is not done here, and the page says so honestly. Export WAV and re-encode in your audio app if you need a smaller file.</p></div>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <div class="pillar-card">
+        <span class="pillar-num">01</span>
+        <h2>How to cut a song or voice recording</h2>
+        <p>Load a file and its waveform appears — loud passages rise, quiet ones fall — so you can see verse boundaries, silence and speech gaps instead of guessing from numbers. The yellow band marks your selection: drag the Start and End sliders to cover the part you want to keep.</p>
+        <p>Preview the selection before exporting to check the cut points, then export. The result is a 16-bit WAV built from the decoded samples, which is lossless for the region you selected — no extra compression artifacts on top of the ones your source file already has.</p>
+        <p>WAV is uncompressed, so long clips make big files. If you need a smaller MP3 or M4A afterwards, re-encode it in your usual audio app — doing that honestly requires an MP3 encoder, which this page deliberately does not pretend to be.</p>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">

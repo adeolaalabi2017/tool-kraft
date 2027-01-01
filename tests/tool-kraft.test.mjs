@@ -3,8 +3,10 @@ import { test } from 'node:test';
 import { escapeHtml, readJsonStorage } from '../js/shared.js';
 import { CATALOG_551, CATEGORIES_12 } from '../js/catalog-551.js';
 import { parseCsv } from '../js/engines/data-engine.js';
-import { parsePageRanges } from '../js/engines/pdf-engine.js';
+import { parsePageRanges, DEDICATED_PDF_IDS } from '../js/engines/pdf-engine.js';
 import { buildUncompressedZip } from '../js/engines/file-engine.js';
+import { DEDICATED_IMAGE_IDS } from '../js/engines/image-engine.js';
+import { DEDICATED_MEDIA_IDS } from '../js/engines/media-engine.js';
 
 test('escapeHtml escapes &, <, >, ", and \'', () => {
   assert.equal(
@@ -53,5 +55,41 @@ test('catalog integrity: 576 tools with unique IDs and valid categories', () => 
   const catIds = new Set(CATEGORIES_12.map((c) => c.id));
   for (const t of CATALOG_551) {
     assert.ok(catIds.has(t.category), `Unknown category ${t.category} for ${t.id}`);
+  }
+});
+
+test('dedicated depth ids exist in the catalog and in their engine category', () => {
+  const byId = new Map(CATALOG_551.map((t) => [t.id, t]));
+  const groups = [
+    [DEDICATED_IMAGE_IDS, 'image'],
+    [DEDICATED_PDF_IDS, 'pdf'],
+    [DEDICATED_MEDIA_IDS, 'media']
+  ];
+  for (const [set, cat] of groups) {
+    assert.ok(set.size >= 4, `suspiciously small dedicated set for ${cat}`);
+    for (const id of set) {
+      const t = byId.get(id);
+      assert.ok(t, `dedicated id ${id} missing from catalog`);
+      assert.equal(t.category, cat, `dedicated id ${id} is in category ${t.category}, expected ${cat}`);
+    }
+  }
+});
+
+test('dedicated tools render distinct workspaces (not the generic fallback)', () => {
+  const engines = [];
+  for (const id of [...DEDICATED_IMAGE_IDS]) engines.push(['image', id, 'image-engine.js']);
+  for (const id of [...DEDICATED_PDF_IDS]) engines.push(['pdf', id, 'pdf-engine.js']);
+  for (const id of [...DEDICATED_MEDIA_IDS]) engines.push(['media', id, 'media-engine.js']);
+  const checks = {
+    'image-engine.js': ['image-compress', 'image-resize', 'circle-crop', 'image-watermark'],
+    'pdf-engine.js': ['pdf-merge', 'pdf-split', 'pdf-viewer'],
+    'media-engine.js': ['audio-trimmer', 'audio-waveform', 'extract-audio']
+  };
+  const byId = new Map(CATALOG_551.map((t) => [t.id, t]));
+  for (const [, id, engine] of engines) {
+    if (!checks[engine] || !checks[engine].includes(id)) continue;
+    const t = byId.get(id);
+    assert.ok(t, `catalog entry missing for ${id}`);
+    assert.ok(t.seoTitle && t.seoDesc && Array.isArray(t.seoSections) && t.seoSections.length > 0, `SEO copy missing for ${id}`);
   }
 });

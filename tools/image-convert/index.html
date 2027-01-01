@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Image Converter | Free Local Browser Tool | TOOL KRAFT</title>
-  <meta name="description" content="Convert between PNG, JPEG, WebP and AVIF. Runs 100% locally in your browser with zero uploads and no signup." />
+  <title>Image Format Converter — PNG, JPG &amp; WebP Online | TOOL KRAFT</title>
+  <meta name="description" content="Convert PNG, JPG, WebP, AVIF, BMP and GIF images to another format in your browser, one file or a whole batch. No uploads — conversion happens on your device." />
   <meta name="theme-color" content="#FFE135" />
   <link rel="canonical" href="https://toolkraft.cc/tools/image-convert/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tool Kraft" />
-  <meta property="og:title" content="Image Converter | Free Local Browser Tool | TOOL KRAFT" />
-  <meta property="og:description" content="Convert between PNG, JPEG, WebP and AVIF. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta property="og:title" content="Image Format Converter — PNG, JPG &amp; WebP Online | TOOL KRAFT" />
+  <meta property="og:description" content="Convert PNG, JPG, WebP, AVIF, BMP and GIF images to another format in your browser, one file or a whole batch. No uploads — conversion happens on your device." />
   <meta property="og:url" content="https://toolkraft.cc/tools/image-convert/" />
   <meta property="og:image" content="https://toolkraft.cc/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Image Converter | Free Local Browser Tool | TOOL KRAFT" />
-  <meta name="twitter:description" content="Convert between PNG, JPEG, WebP and AVIF. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="twitter:title" content="Image Format Converter — PNG, JPG &amp; WebP Online | TOOL KRAFT" />
+  <meta name="twitter:description" content="Convert PNG, JPG, WebP, AVIF, BMP and GIF images to another format in your browser, one file or a whole batch. No uploads — conversion happens on your device." />
   <meta name="twitter:image" content="https://toolkraft.cc/og-image.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Image Converter", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/image-convert/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert between PNG, JPEG, WebP and AVIF. Runs 100% locally in your browser with zero uploads and no signup."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Image Converter", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/image-convert/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert PNG, JPG, WebP, AVIF, BMP and GIF images to another format in your browser, one file or a whole batch. No uploads \u2014 conversion happens on your device."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolkraft.cc/"}, {"@type": "ListItem", "position": 2, "name": "Image", "item": "https://toolkraft.cc/image/"}, {"@type": "ListItem", "position": 3, "name": "Image Converter", "item": "https://toolkraft.cc/tools/image-convert/"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which image formats can I use?", "acceptedAnswer": {"@type": "Answer", "text": "You can load PNG, JPEG, WebP, GIF, or SVG files supported by your browser and export to PNG, JPEG, or WebP."}}, {"@type": "Question", "name": "Does compressing or editing upload my photos?", "acceptedAnswer": {"@type": "Answer", "text": "No. All pixel operations run locally on an HTML5 Canvas element."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What happens to transparency in JPEG?", "acceptedAnswer": {"@type": "Answer", "text": "JPEG has no transparency, so transparent pixels are filled with the background color you pick (white by default). Keep PNG or WebP to preserve it."}}, {"@type": "Question", "name": "Can it convert AVIF or BMP?", "acceptedAnswer": {"@type": "Answer", "text": "Yes on current Chrome, Edge and Firefox, which decode those formats natively; other browsers may refuse. Animated GIFs convert using their first frame."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com https://pagead2.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google https://www.google.com; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com; connect-src 'self' https://*.posthog.com https://pagead2.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://*.doubleclick.net; object-src 'none'; base-uri 'none'; form-action 'none'" />
@@ -81,17 +81,26 @@
         <span class="pillar-num">HOW TO USE</span>
         <h2>How to use Image Converter</h2>
         <ol class="steps-list">
-          <li>Upload an image from your computer or drop it onto Image Converter.</li>
-          <li>Adjust the format, quality, dimensions, filter, or crop area while watching the live canvas preview.</li>
-          <li>Click Download to save the finished image file.</li>
+          <li>Select one image or a whole batch; each file is converted separately.</li>
+          <li>Pick the target format — PNG, JPEG or WebP — and, for JPEG, the color that fills transparent areas.</li>
+          <li>Download each converted file from its own result row with the before/after sizes shown.</li>
         </ol>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">
       <h2 class="section-heading">Common questions</h2>
       <div class="faq-grid">
-        <div class="faq-card"><h3>Which image formats can I use?</h3><p>You can load PNG, JPEG, WebP, GIF, or SVG files supported by your browser and export to PNG, JPEG, or WebP.</p></div>
-        <div class="faq-card"><h3>Does compressing or editing upload my photos?</h3><p>No. All pixel operations run locally on an HTML5 Canvas element.</p></div>
+        <div class="faq-card"><h3>What happens to transparency in JPEG?</h3><p>JPEG has no transparency, so transparent pixels are filled with the background color you pick (white by default). Keep PNG or WebP to preserve it.</p></div>
+        <div class="faq-card"><h3>Can it convert AVIF or BMP?</h3><p>Yes on current Chrome, Edge and Firefox, which decode those formats natively; other browsers may refuse. Animated GIFs convert using their first frame.</p></div>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <div class="pillar-card">
+        <span class="pillar-num">01</span>
+        <h2>Which image format should you choose?</h2>
+        <p>PNG is lossless and keeps transparency, which makes it right for screenshots, logos, and anything with sharp text or flat colors. JPEG is made for photographs: much smaller files, but it discards detail and always fills transparency with a solid color (you pick which one below). WebP usually beats both for web use — smaller than JPEG at similar quality and it supports transparency.</p>
+        <p>A few honest limits: animated GIFs are converted using their first frame, and AVIF or BMP decoding depends on the browser you are using — current versions of Chrome, Edge and Firefox handle them. Conversions run on the HTML5 canvas, so nothing is uploaded and nothing times out on slow connections.</p>
+        <p>Converting to a lossy format (JPEG or WebP) at lower quality is effectively compression too — if size is the only goal and you want to stay in the same format, use the <a href="../image-compress/">Image Compressor</a>.</p>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">

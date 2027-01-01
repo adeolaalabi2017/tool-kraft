@@ -371,10 +371,177 @@ GUIDES = [
 ]
 
 
+# Hand-written steps and FAQs for the tools that got dedicated per-tool
+# workspaces (image / pdf / media "depth" increment). Copy describes the
+# dedicated UI, not the generic category behavior.
+DEDICATED_TOOL_COPY: dict = {
+    "image-compress": {
+        "steps": [
+            "Choose the image you want to shrink; it is read straight from your device.",
+            "Pick an output format (WebP, JPEG or PNG), set the quality slider and optionally cap the width.",
+            "Compare the compressed size with the original in the stats row, then download the smaller file."
+        ],
+        "faqs": [
+            ("Which format compresses most?", "WebP usually produces the smallest files at good quality, JPEG is the universal runner-up, and PNG stays lossless — with PNG most savings come from capping the width instead."),
+            ("Does compression upload my photo?", "No. The image is re-encoded on an HTML5 canvas inside your browser and downloaded directly.")
+        ]
+    },
+    "image-resize": {
+        "steps": [
+            "Select the image; its original size is shown so you can see what you are scaling from.",
+            "Enter exact width and height with the aspect lock keeping proportions, or pick a quick scale like 50%.",
+            "Choose the output format and download the resized image."
+        ],
+        "faqs": [
+            ("Will my image get stretched?", "Not with the aspect lock on: changing one side recalculates the other so the proportions never change."),
+            ("Can I upscale an image?", "Yes, but expect some softness above about 150% — upscaling invents pixels that were never captured. Downscaling looks clean.")
+        ]
+    },
+    "image-convert": {
+        "steps": [
+            "Select one image or a whole batch; each file is converted separately.",
+            "Pick the target format — PNG, JPEG or WebP — and, for JPEG, the color that fills transparent areas.",
+            "Download each converted file from its own result row with the before/after sizes shown."
+        ],
+        "faqs": [
+            ("What happens to transparency in JPEG?", "JPEG has no transparency, so transparent pixels are filled with the background color you pick (white by default). Keep PNG or WebP to preserve it."),
+            ("Can it convert AVIF or BMP?", "Yes on current Chrome, Edge and Firefox, which decode those formats natively; other browsers may refuse. Animated GIFs convert using their first frame.")
+        ]
+    },
+    "circle-crop": {
+        "steps": [
+            "Choose the photo you want as a round avatar or icon.",
+            "Set the output size and use the focus sliders to center a face or logo inside the circle.",
+            "Download the square PNG with transparent corners."
+        ],
+        "faqs": [
+            ("Why a square image with a circle?", "Platforms mask avatars into circles inside square frames; a PNG with transparent corners looks right everywhere without re-cropping."),
+            ("Is the result really transparent?", "Yes — the corners are transparent PNG, so the circle survives on any background.")
+        ]
+    },
+    "image-watermark": {
+        "steps": [
+            "Select the image and type your watermark text.",
+            "Tune position, size, opacity, color and outline while watching the live preview.",
+            "Download the watermarked PNG."
+        ],
+        "faqs": [
+            ("What opacity should a watermark use?", "Around 0.4–0.7 is the sweet spot: visible without shouting. The dark outline keeps light text readable on bright photos."),
+            ("Can I watermark many photos?", "This page handles one image at a time with full control; run it per photo or use a batch tool for identical settings across a folder.")
+        ]
+    },
+    "pdf-merge": {
+        "steps": [
+            "Select two or more PDF files; each shows its page count in the ordered list.",
+            "Reorder with the arrows until the sequence is right.",
+            "Click Merge and download the combined PDF."
+        ],
+        "faqs": [
+            ("Is there a file or page limit?", "No artificial cap — merging happens in your browser's memory, so the practical limit is your device's RAM."),
+            ("Do my files get uploaded?", "No. pdf-lib copies pages between in-memory documents inside your tab.")
+        ]
+    },
+    "pdf-split": {
+        "steps": [
+            "Select the PDF; its total page count is shown after reading.",
+            "Choose every-page mode or enter custom ranges like 1-3, 4-6, 7.",
+            "Download each split piece from its own link, named by page range."
+        ],
+        "faqs": [
+            ("How do I split into chapters?", "Use custom ranges: type each chapter's pages as a comma-separated range (1-12, 13-40, 41-58) and each becomes its own PDF."),
+            ("Does splitting change quality?", "No — pages are copied losslessly between PDFs with pdf-lib; no rendering or re-encoding happens.")
+        ]
+    },
+    "pdf-to-jpg": {
+        "steps": [
+            "Select the PDF to convert.",
+            "Pick the resolution (1× screen, 2× recommended, 3× print) and the Convert button.",
+            "Download each page as its own JPG (or PNG/WebP) from the results list."
+        ],
+        "faqs": [
+            ("Which resolution should I pick?", "2× (~144 DPI) is right for sharing and screens; 3× when the image will be printed or zoomed; 1× for quick previews."),
+            ("Can I get PNG or WebP instead?", "Yes — the same converter powers the PDF to PNG and PDF to WebP pages; this one defaults to JPG.")
+        ]
+    },
+    "pdf-viewer": {
+        "steps": [
+            "Open the PDF; it renders on a local canvas through pdf.js.",
+            "Move between pages with the buttons or your keyboard's arrow keys.",
+            "Zoom between 60% and 200% for dense pages."
+        ],
+        "faqs": [
+            ("Is viewing here more private than the browser's default viewer?", "The file is read from your disk and rendered inside this tab — there is no upload step, so sensitive documents stay local."),
+            ("Can I navigate with the keyboard?", "Yes, the left and right arrow keys flip pages once the viewer area has focus.")
+        ]
+    },
+    "audio-trimmer": {
+        "steps": [
+            "Load an audio file; its waveform is drawn locally after decoding.",
+            "Drag the Start and End sliders to cover the section you want, watching the yellow selection band.",
+            "Preview the selection, then export it as a WAV download."
+        ],
+        "faqs": [
+            ("What format is the export?", "16-bit PCM WAV — a lossless copy of exactly the samples you selected, with no extra compression artifacts."),
+            ("Can it save MP3?", "No — MP3 encoding is not done here, and the page says so honestly. Export WAV and re-encode in your audio app if you need a smaller file.")
+        ]
+    },
+    "audio-waveform": {
+        "steps": [
+            "Select any audio file; it is decoded and drawn as a waveform.",
+            "Read the stats: duration, channels, sample rate, peak level and sample count.",
+            "Download the waveform drawing as a PNG if you want it for notes or slides."
+        ],
+        "faqs": [
+            ("What does the peak level mean?", "It is the loudest sample in dBFS — 0 dB touches digital full scale, a very low peak means the file will need volume normalization."),
+            ("Does it work on long files?", "Yes, decoding is local; only your device's memory sets the practical limit.")
+        ]
+    },
+    "audio-converter": {
+        "steps": [
+            "Select an audio file (MP3, M4A, OGG, WAV and more are decoded by your browser).",
+            "Choose a sample rate — keep the original, or resample to 48, 44.1 or 22.05 kHz.",
+            "Convert and download the 16-bit PCM WAV."
+        ],
+        "faqs": [
+            ("Does converting to WAV improve quality?", "No — it prevents further loss by giving editors uncompressed PCM, but it cannot restore what a lossy source already discarded."),
+            ("Why is the WAV bigger than my MP3?", "Because it is uncompressed audio; that size is the point, not a bug.")
+        ]
+    },
+    "extract-audio": {
+        "steps": [
+            "Select a video (MP4, WebM and other browser-decodable formats).",
+            "Click Extract — the audio track is decoded locally, video frames untouched.",
+            "Download the audio as a WAV file."
+        ],
+        "faqs": [
+            ("Does the video quality change?", "The video is not modified at all — only its audio track is decoded and saved; the source file stays exactly as it is."),
+            ("Which videos work?", "Ones your browser can decode: MP4 with AAC and WebM with Opus/Vorbis are the reliable cases; DRM-protected streams will not decode.")
+        ]
+    },
+    "video-thumbnails": {
+        "steps": [
+            "Select a video; it is read and decoded locally.",
+            "Choose how many frames to grab (1–12) and the capture width.",
+            "Download the frames you like as PNGs from the result grid."
+        ],
+        "faqs": [
+            ("How are frames chosen?", "Evenly spaced across the whole timeline, so you see the video's arc without scrubbing through it."),
+            ("What resolution are the PNGs?", "The width you pick (480/720/1080 px) with the video's own aspect ratio, captured losslessly as PNG.")
+        ]
+    }
+}
+
 def build_tool_copy(t: dict, clabel: str) -> tuple[list[str], list[tuple[str, str]]]:
     tid = t["id"]
     title = t["title"]
     cat = t["category"]
+
+    # Hand-written steps/FAQs for tools with dedicated workspaces (the
+    # per-tool "depth" layer in the JS engines). These describe what the
+    # dedicated UI actually does, instead of the generic category copy.
+    dedicated = DEDICATED_TOOL_COPY.get(tid)
+    if dedicated:
+        return dedicated["steps"], dedicated["faqs"]
 
     if cat == "pdf":
         if "merge" in tid or "studio" in tid or "organizer" in tid:

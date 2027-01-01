@@ -107,6 +107,18 @@ export const CATALOG_551 = [
     "title": "Image Compressor",
     "category": "image",
     "desc": "Make images smaller with a live quality preview.",
+    "seoTitle": "Image Compressor — Compress JPG, PNG & WebP in Your Browser | TOOL KRAFT",
+    "seoDesc": "Shrink JPG, PNG and WebP files with a live quality slider and see the saved percentage before you download. Compression runs entirely in your browser — no uploads, no signup.",
+    "seoSections": [
+          {
+                "h": "How image compression works here",
+                "ps": [
+                      "Photographs compress well because they tolerate small, invisible losses. This tool re-encodes your image on the spot at the quality you choose: lower quality numbers mean smaller files with more visible artifacts, higher numbers keep detail but save less space. The compressed size is compared with the original before you download anything.",
+                      "For the smallest results at good quality, WebP is usually the best pick; JPEG is the safe universal choice that opens anywhere. PNG is lossless, so it keeps every pixel and transparency but compresses far less — for PNG, most of the savings come from the optional max-width downscale rather than the quality slider.",
+                      "Need a different format as well as a smaller size? The same workspace covers it, or use the companion [Image Format Converter](t:image-convert) to switch formats without changing quality."
+                ]
+          }
+    ],
     "icon": "IMG",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -124,6 +136,18 @@ export const CATALOG_551 = [
     "title": "Image Converter",
     "category": "image",
     "desc": "Convert between PNG, JPEG, WebP and AVIF.",
+    "seoTitle": "Image Format Converter — PNG, JPG & WebP Online | TOOL KRAFT",
+    "seoDesc": "Convert PNG, JPG, WebP, AVIF, BMP and GIF images to another format in your browser, one file or a whole batch. No uploads — conversion happens on your device.",
+    "seoSections": [
+          {
+                "h": "Which image format should you choose?",
+                "ps": [
+                      "PNG is lossless and keeps transparency, which makes it right for screenshots, logos, and anything with sharp text or flat colors. JPEG is made for photographs: much smaller files, but it discards detail and always fills transparency with a solid color (you pick which one below). WebP usually beats both for web use — smaller than JPEG at similar quality and it supports transparency.",
+                      "A few honest limits: animated GIFs are converted using their first frame, and AVIF or BMP decoding depends on the browser you are using — current versions of Chrome, Edge and Firefox handle them. Conversions run on the HTML5 canvas, so nothing is uploaded and nothing times out on slow connections.",
+                      "Converting to a lossy format (JPEG or WebP) at lower quality is effectively compression too — if size is the only goal and you want to stay in the same format, use the [Image Compressor](t:image-compress)."
+                ]
+          }
+    ],
     "icon": "IMG",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -141,6 +165,18 @@ export const CATALOG_551 = [
     "title": "Image Resizer",
     "category": "image",
     "desc": "Resize by pixels or percentage with aspect lock.",
+    "seoTitle": "Image Resizer — Resize Images Online Without Uploading | TOOL KRAFT",
+    "seoDesc": "Resize images by exact pixels or quick percentages with an aspect-ratio lock and live preview. Everything runs in your browser — your photos are never uploaded.",
+    "seoSections": [
+          {
+                "h": "How to resize an image without stretching it",
+                "ps": [
+                      "Stretching happens when width and height are changed independently. With the aspect lock on, editing the width automatically recalculates the height (or the other way round), so the picture keeps its original proportions. The quick-scale presets (25%, 50%, 75%, 150%, 200%) are the fastest way to hit a relative size.",
+                      "Common pixel targets: 1920×1080 for a desktop wallpaper, 1080×1080 for a square social post, 1280×720 for a presentation slide. If you only know one side, set it and let the lock fill in the other.",
+                      "Downscaling almost always looks clean; upscaling beyond about 150% starts to soften detail because the browser is inventing pixels that were never captured. For shrinking file size rather than dimensions, use the [Image Compressor](t:image-compress) instead."
+                ]
+          }
+    ],
     "icon": "IMG",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -450,6 +486,18 @@ export const CATALOG_551 = [
     "title": "Image Watermark",
     "category": "image",
     "desc": "Stamp text across one or many images.",
+    "seoTitle": "Watermark Images Online — Add Text Watermarks Free | TOOL KRAFT",
+    "seoDesc": "Add a text watermark to any photo with position, size, opacity and outline controls, previewed live and saved locally. No uploads, free, no signup.",
+    "seoSections": [
+          {
+                "h": "How to watermark photos without ruining them",
+                "ps": [
+                      "A watermark should be legible but not loud. In practice that means: place it in a corner, keep opacity around 0.4–0.7, and size it to roughly 4–8% of the image width — big enough to read, small enough not to fight the photo. The dark outline keeps white text visible on light skies and pale text visible on dark ground.",
+                      "Positioning matters if the watermark is there to deter uncredited reuse: bottom corners survive most social-media crops better than the center, though a center mark is harder to clone out. One modest mark per image is the norm — tiling or oversized marks read as spam.",
+                      "Every watermark is drawn on the HTML5 canvas locally, so client photos never leave the device — worth mentioning if you watermark work you have not published yet."
+                ]
+          }
+    ],
     "icon": "IMG",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -979,6 +1027,18 @@ export const CATALOG_551 = [
     "title": "Circle Crop",
     "category": "image",
     "desc": "Crop to a circle, for avatars and profile photos.",
+    "seoTitle": "Circle Crop Tool — Round Profile Pictures Online | TOOL KRAFT",
+    "seoDesc": "Crop any photo into a perfect circle with transparent corners, pick the focus point and export a square PNG for avatars. Runs 100% in your browser.",
+    "seoSections": [
+          {
+                "h": "Why avatars are circle-cropped squares",
+                "ps": [
+                      "Almost every platform — Slack, Discord, GitHub, LinkedIn — masks profile photos into a circle inside a square frame. Supplying a square image with a circular subject and transparent corners means it looks right everywhere, without the platform guessing where to crop.",
+                      "The horizontal and vertical focus sliders choose which part of the photo sits at the center of the circle: center them for portraits, slide them toward a face or logo as needed. The exported PNG keeps the corners transparent, so the circle survives on any background.",
+                      "For a non-circular cut with rounded corners or a frame, the generic [Image Workspace](t:image-effects) covers those shapes; this page is specialized for the avatar circle."
+                ]
+          }
+    ],
     "icon": "IMG",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -1610,6 +1670,18 @@ export const CATALOG_551 = [
     "title": "PDF Viewer",
     "category": "pdf",
     "desc": "Fast, private PDF reading with zoom and search.",
+    "seoTitle": "PDF Viewer — Read PDFs in Your Browser, Privately | TOOL KRAFT",
+    "seoDesc": "Open and read PDF files directly in your browser with page navigation and zoom. Documents render locally through pdf.js — nothing is uploaded.",
+    "seoSections": [
+          {
+                "h": "Why view a PDF here instead of the default viewer",
+                "ps": [
+                      "The browser opens PDFs in its built-in viewer, which is fine — until you are reviewing a document you would rather not keep in your download history or send through a preview service. Here the file is read straight from your disk and rendered page by page through pdf.js inside this tab: no upload, no copy in a cache you did not choose.",
+                      "Navigation is keyboard-friendly: the ◀ ▶ buttons or your arrow keys move between pages, and the zoom selector steps from 60% to 200% for dense documents. Page position shows as current/total so you always know where you are in the document.",
+                      "Once you have found the pages you need, extract them with the [PDF Splitter](t:pdf-split) or pull the text with [PDF to Text](t:pdf-to-text)."
+                ]
+          }
+    ],
     "icon": "PDF",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -1646,6 +1718,18 @@ export const CATALOG_551 = [
     "title": "Merge PDF",
     "category": "pdf",
     "desc": "Combine multiple PDFs in any order.",
+    "seoTitle": "Merge PDF — Combine PDF Files Online Free | TOOL KRAFT",
+    "seoDesc": "Combine multiple PDFs into one document in any order, with page counts shown per file. Merging runs in your browser with pdf-lib — files never leave your device.",
+    "seoSections": [
+          {
+                "h": "How to combine PDF files in the right order",
+                "ps": [
+                      "Select two or more PDFs and they appear as an ordered list with page counts, so you can sanity-check the line-up before merging. The arrows move each file up or down, and the merged document is built in exactly the order shown.",
+                      "Merging copies pages with pdf-lib inside your browser tab: the source files are read locally and the combined PDF is assembled in memory, then handed to you as a download. There is no upload step, so confidential contracts, invoices or medical documents stay on your machine.",
+                      "Need the opposite operation — one PDF divided into parts? The [PDF Splitter](t:pdf-split) produces a separate file per page or per range."
+                ]
+          }
+    ],
     "icon": "PDF",
     "theme": "theme-coral",
     "btnClass": "btn-coral",
@@ -1664,6 +1748,18 @@ export const CATALOG_551 = [
     "title": "Split PDF",
     "category": "pdf",
     "desc": "Split by ranges, every page or every N pages.",
+    "seoTitle": "Split PDF — Extract Pages Into Separate PDFs | TOOL KRAFT",
+    "seoDesc": "Split a PDF into separate files — one PDF per page or custom ranges like 1-3, 4-6. Runs locally in your browser with pdf-lib, no uploads.",
+    "seoSections": [
+          {
+                "h": "When to split a PDF",
+                "ps": [
+                      "Typical jobs: sending someone just one chapter instead of a whole book, separating the pages of a scanned stack, extracting a signed agreement from a combined contract, or archiving sections as standalone files. Every-page mode gives you one PDF per page; custom ranges group pages the way you list them (1-3, 4-6, 7).",
+                      "Each piece is created by copying pages with pdf-lib directly in your browser — the original file is read locally and each output PDF gets its own download link with its page range in the filename.",
+                      "If you want pages removed from a copy of the original document (rather than separate files), the [PDF Organizer](t:pdf-organizer) deletes and reorders pages in one pass."
+                ]
+          }
+    ],
     "icon": "PDF",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -2456,6 +2552,18 @@ export const CATALOG_551 = [
     "title": "PDF to JPG",
     "category": "pdf",
     "desc": "Render pages as JPEG images.",
+    "seoTitle": "PDF to JPG — Convert PDF Pages to Images Online | TOOL KRAFT",
+    "seoDesc": "Turn every PDF page into a JPG, PNG or WebP image at 1×–3× resolution, right in your browser. No page limits, no uploads.",
+    "seoSections": [
+          {
+                "h": "PDF to JPG vs PDF to PNG",
+                "ps": [
+                      "JPG is the practical pick for sharing: photos and mixed pages become small files that open everywhere. PNG is lossless and keeps sharp text and flat color crisp — better for pages that are mostly typography or screenshots. WebP usually gives JPG-like size with good quality and is accepted by most modern sites.",
+                      "Resolution follows the scale you choose: 1× is roughly screen resolution (72–96 DPI), 2× is a good default for readable shared images, 3× suits printing or zooming. Pages render through pdf.js on a local canvas, so a 200-page PDF simply takes 200 downloads rather than a queue on someone else's server.",
+                      "Going the other way — images into a PDF — is the [Images to PDF](t:images-to-pdf) tool."
+                ]
+          }
+    ],
     "icon": "PDF",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -7730,6 +7838,18 @@ export const CATALOG_551 = [
     "title": "Waveform Viewer",
     "category": "media",
     "desc": "Render a waveform image for any audio file.",
+    "seoTitle": "Audio Waveform Generator — Visualize Sound Online | TOOL KRAFT",
+    "seoDesc": "Visualize any audio file as a waveform with duration, channels, sample rate and peak level, then download the waveform as a PNG. Runs locally in your browser.",
+    "seoSections": [
+          {
+                "h": "What a waveform tells you",
+                "ps": [
+                      "A waveform is the amplitude of your audio over time. Tall sections are loud passages, flat sections are silence, and the overall shape shows structure: song intros, speech pauses, applause at the end of a recording. Producers use it to spot clipping or dead air at a glance.",
+                      "Alongside the drawing, the tool reports the real facts of the file: duration, mono or stereo, sample rate in kHz, sample count, and the peak level in dBFS — a peak at 0 dB means the file touches digital full scale, while a very low peak means it will need volume normalization.",
+                      "The waveform image downloads as a PNG, handy for podcast show notes, presentations or documentation. To cut a clip based on what you see, use the [Audio Trimmer](t:audio-trimmer)."
+                ]
+          }
+    ],
     "icon": "MED",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -7747,6 +7867,18 @@ export const CATALOG_551 = [
     "title": "Audio Trimmer",
     "category": "media",
     "desc": "Cut a section of audio and save it as WAV.",
+    "seoTitle": "Audio Trimmer — Cut MP3 & WAV Files Online | TOOL KRAFT",
+    "seoDesc": "Cut a clip from any audio file with a visual waveform: set the start and end, preview the selection, and export as WAV. All in your browser, no upload.",
+    "seoSections": [
+          {
+                "h": "How to cut a song or voice recording",
+                "ps": [
+                      "Load a file and its waveform appears — loud passages rise, quiet ones fall — so you can see verse boundaries, silence and speech gaps instead of guessing from numbers. The yellow band marks your selection: drag the Start and End sliders to cover the part you want to keep.",
+                      "Preview the selection before exporting to check the cut points, then export. The result is a 16-bit WAV built from the decoded samples, which is lossless for the region you selected — no extra compression artifacts on top of the ones your source file already has.",
+                      "WAV is uncompressed, so long clips make big files. If you need a smaller MP3 or M4A afterwards, re-encode it in your usual audio app — doing that honestly requires an MP3 encoder, which this page deliberately does not pretend to be."
+                ]
+          }
+    ],
     "icon": "MED",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -7798,6 +7930,18 @@ export const CATALOG_551 = [
     "title": "Video Thumbnails",
     "category": "media",
     "desc": "A grid of evenly spaced thumbnails from a video.",
+    "seoTitle": "Video Thumbnail Maker — Grab Frames as PNG | TOOL KRAFT",
+    "seoDesc": "Grab evenly spaced frames from any video as PNG thumbnails — perfect for YouTube thumbnails, previews and storyboards. Runs locally in your browser.",
+    "seoSections": [
+          {
+                "h": "Choosing good thumbnail frames",
+                "ps": [
+                      "A single frame rarely captures a video at its best, so this tool grabs several — one, four, six, up to twelve — evenly spaced across the timeline. You pick the sharpest, best-lit one and delete the rest, instead of scrubbing through the whole video hunting for a moment.",
+                      "Frames are captured at the resolution you choose (480, 720 or 1080 px wide) straight from the decoded video, so what you download is exactly what the camera recorded at that moment, as a lossless PNG. Everything happens locally: the video is read from your disk and drawn onto a canvas, never uploaded.",
+                      "For editing or resizing the picked frame, the [Image Resizer](t:image-resize) handles dimensions and the [Image Compressor](t:image-compress) shrinks it for the web."
+                ]
+          }
+    ],
     "icon": "MED",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -7866,6 +8010,18 @@ export const CATALOG_551 = [
     "title": "Extract Audio from Video",
     "category": "media",
     "desc": "Save a video’s soundtrack as WAV (trim and fade optional).",
+    "seoTitle": "Extract Audio from Video — Save Sound as WAV | TOOL KRAFT",
+    "seoDesc": "Pull the audio track out of MP4, WebM and other video files and save it as a WAV, entirely in your browser. No uploads, free, no signup.",
+    "seoSections": [
+          {
+                "h": "How audio extraction works here",
+                "ps": [
+                      "Your browser already knows how to decode the audio track inside video containers like MP4 (AAC audio) and WebM (Opus or Vorbis). This tool feeds the video file to the browser's decoder, keeps only the audio samples, and writes them to an uncompressed 16-bit WAV — the video frames are simply never touched.",
+                      "That means the whole job runs on your device: a confidential recording, a client interview or a lecture video can be turned into audio without a byte of it reaching a server. The output quality matches the source track — a 128 kbps AAC soundtrack stays exactly as detailed as it was, no more.",
+                      "If the browser cannot decode the track (rare codecs, DRM-protected streams), the tool says so rather than producing a silent file. For trimming the extracted audio, the [Audio Trimmer](t:audio-trimmer) works directly on the WAV."
+                ]
+          }
+    ],
     "icon": "MED",
     "theme": "",
     "btnClass": "btn-lavender",
@@ -8206,6 +8362,18 @@ export const CATALOG_551 = [
     "title": "Audio to WAV Converter",
     "category": "media",
     "desc": "Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate).",
+    "seoTitle": "Audio Converter to WAV — Convert Audio Online Free | TOOL KRAFT",
+    "seoDesc": "Convert MP3, M4A, OGG and more to 16-bit WAV, with optional resampling to 48/44.1/22 kHz. Decoding happens in your browser — no uploads.",
+    "seoSections": [
+          {
+                "h": "Why convert to WAV",
+                "ps": [
+                      "WAV is uncompressed PCM: every editing app, DAW, and most hardware accepts it, and there is no second generation of lossy compression stacked on your source file. Converting MP3 or M4A to WAV does not restore quality the encoder threw away — but it gives editors a clean, artifact-free container to work from.",
+                      "Sample rate matters at the edges of the pipeline: 48 kHz is the video and podcast standard, 44.1 kHz is CD and most music distribution, and 22.05 kHz suits voice memos. Resampling happens through the browser's high-quality offline audio context, and the output is 16-bit PCM.",
+                      "Expect the WAV to be much larger than the source — that is the point of losing compression. To visualize or cut the result, the [Audio Waveform](t:audio-waveform) and [Audio Trimmer](t:audio-trimmer) tools work on the same decoded audio."
+                ]
+          }
+    ],
     "icon": "MED",
     "theme": "",
     "btnClass": "btn-lavender",

@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Waveform Viewer | Free Local Browser Tool | TOOL KRAFT</title>
-  <meta name="description" content="Render a waveform image for any audio file. Runs 100% locally in your browser with zero uploads and no signup." />
+  <title>Audio Waveform Generator — Visualize Sound Online | TOOL KRAFT</title>
+  <meta name="description" content="Visualize any audio file as a waveform with duration, channels, sample rate and peak level, then download the waveform as a PNG. Runs locally in your browser." />
   <meta name="theme-color" content="#FFE135" />
   <link rel="canonical" href="https://toolkraft.cc/tools/audio-waveform/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Tool Kraft" />
-  <meta property="og:title" content="Waveform Viewer | Free Local Browser Tool | TOOL KRAFT" />
-  <meta property="og:description" content="Render a waveform image for any audio file. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta property="og:title" content="Audio Waveform Generator — Visualize Sound Online | TOOL KRAFT" />
+  <meta property="og:description" content="Visualize any audio file as a waveform with duration, channels, sample rate and peak level, then download the waveform as a PNG. Runs locally in your browser." />
   <meta property="og:url" content="https://toolkraft.cc/tools/audio-waveform/" />
   <meta property="og:image" content="https://toolkraft.cc/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Waveform Viewer | Free Local Browser Tool | TOOL KRAFT" />
-  <meta name="twitter:description" content="Render a waveform image for any audio file. Runs 100% locally in your browser with zero uploads and no signup." />
+  <meta name="twitter:title" content="Audio Waveform Generator — Visualize Sound Online | TOOL KRAFT" />
+  <meta name="twitter:description" content="Visualize any audio file as a waveform with duration, channels, sample rate and peak level, then download the waveform as a PNG. Runs locally in your browser." />
   <meta name="twitter:image" content="https://toolkraft.cc/og-image.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Waveform Viewer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/audio-waveform/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Render a waveform image for any audio file. Runs 100% locally in your browser with zero uploads and no signup."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Waveform Viewer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://toolkraft.cc/tools/audio-waveform/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Visualize any audio file as a waveform with duration, channels, sample rate and peak level, then download the waveform as a PNG. Runs locally in your browser."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolkraft.cc/"}, {"@type": "ListItem", "position": 2, "name": "Media", "item": "https://toolkraft.cc/media/"}, {"@type": "ListItem", "position": 3, "name": "Waveform Viewer", "item": "https://toolkraft.cc/tools/audio-waveform/"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does video or audio upload to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Playback, metadata checks, and frame extraction use local browser object URLs."}}, {"@type": "Question", "name": "Which subtitle formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "You can shift SubRip (.srt) timestamps and convert between WebVTT (.vtt) and SRT."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the peak level mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is the loudest sample in dBFS \u2014 0 dB touches digital full scale, a very low peak means the file will need volume normalization."}}, {"@type": "Question", "name": "Does it work on long files?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, decoding is local; only your device's memory sets the practical limit."}}]}</script>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="../../manifest.webmanifest" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.posthog.com https://pagead2.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google https://www.google.com; media-src 'self' blob:; font-src 'self'; worker-src 'self' blob:; frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com; connect-src 'self' https://*.posthog.com https://pagead2.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://*.doubleclick.net; object-src 'none'; base-uri 'none'; form-action 'none'" />
@@ -81,17 +81,26 @@
         <span class="pillar-num">HOW TO USE</span>
         <h2>How to use Waveform Viewer</h2>
         <ol class="steps-list">
-          <li>Select a local audio, video, or subtitle file in Waveform Viewer (or adjust frequency/recorder controls).</li>
-          <li>Preview playback, capture a video frame, or shift subtitle timestamps.</li>
-          <li>Download the exported PNG, audio recording, or updated subtitle text.</li>
+          <li>Select any audio file; it is decoded and drawn as a waveform.</li>
+          <li>Read the stats: duration, channels, sample rate, peak level and sample count.</li>
+          <li>Download the waveform drawing as a PNG if you want it for notes or slides.</li>
         </ol>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">
       <h2 class="section-heading">Common questions</h2>
       <div class="faq-grid">
-        <div class="faq-card"><h3>Does video or audio upload to a server?</h3><p>No. Playback, metadata checks, and frame extraction use local browser object URLs.</p></div>
-        <div class="faq-card"><h3>Which subtitle formats are supported?</h3><p>You can shift SubRip (.srt) timestamps and convert between WebVTT (.vtt) and SRT.</p></div>
+        <div class="faq-card"><h3>What does the peak level mean?</h3><p>It is the loudest sample in dBFS — 0 dB touches digital full scale, a very low peak means the file will need volume normalization.</p></div>
+        <div class="faq-card"><h3>Does it work on long files?</h3><p>Yes, decoding is local; only your device&#x27;s memory sets the practical limit.</p></div>
+      </div>
+    </section>
+    <section class="about-strip" style="margin-top:28px;">
+      <div class="pillar-card">
+        <span class="pillar-num">01</span>
+        <h2>What a waveform tells you</h2>
+        <p>A waveform is the amplitude of your audio over time. Tall sections are loud passages, flat sections are silence, and the overall shape shows structure: song intros, speech pauses, applause at the end of a recording. Producers use it to spot clipping or dead air at a glance.</p>
+        <p>Alongside the drawing, the tool reports the real facts of the file: duration, mono or stereo, sample rate in kHz, sample count, and the peak level in dBFS — a peak at 0 dB means the file touches digital full scale, while a very low peak means it will need volume normalization.</p>
+        <p>The waveform image downloads as a PNG, handy for podcast show notes, presentations or documentation. To cut a clip based on what you see, use the <a href="../audio-trimmer/">Audio Trimmer</a>.</p>
       </div>
     </section>
     <section class="about-strip" style="margin-top:28px;">

@@ -1,4 +1,4 @@
-import { ALL_TOOLS } from './registry.js?v=11';
+import { ALL_TOOLS } from './registry.js?v=12';
 import {
   REC_KEY, readJsonStorage, initThemeToggle,
   toggleMobileNav as toggleNavEl, showToast as showToastEl,
